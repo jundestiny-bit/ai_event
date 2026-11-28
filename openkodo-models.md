@@ -1,21 +1,24 @@
-# 附录 A：OpenKodo 全量模型价目（快照 2026-11-28）
+# 📋 附录 A：OpenKodo 全量模型价目
 
-> **数据源**：`https://api.openkodo.dev/api/public/plans`（官网定价页自身调用的公开接口）。接口 `updated_at` = **2026-11-26T12:58Z**；页面套餐表为 JS 渲染、HTML 为空，故一切数值以接口为准。
-> 平台机制、杠杆分层、与 OpenCode Go 的对标见 [AI_PRICING_MASTER_2026-11-28.md](./AI_PRICING_MASTER_2026-11-28.md) 第 2.9 节。
+![Snapshot](https://img.shields.io/badge/快照日期-2026--11--28-blue)
+![API Updated](https://img.shields.io/badge/接口更新-2026--11--26%2012:58Z-informational)
+![Models](https://img.shields.io/badge/模型总数-79%20款-brightgreen)
 
-**读法**
-- 聊天价格 = **标准时段 输入 / 输出（USD / 1M token）**。DeepSeek 三款峰时价 = 本表 ×2（峰时：工作日 UTC 01:00–04:00、06:00–10:00），其余模型全天同价。
-- `cache 读` / `cache 写` 单独计价，`—` 表示不单独收费。
-- `月上限` / `5h 次` 为 **Go** 档，**Pro 全部 ×2**。
-- 视频按秒、图像按张计费。
-- 目录合计 **79 款** = 40 聊天 + 33 视频 + 4 图像 + 2 嵌入。
+> **快速跳转**：[1. 聊天模型（40）](#1-聊天模型40-款) · [2. 图像模型（4）](#2-图像模型4-款) · [3. 视频模型（33）](#3-视频模型33-款) · [4. 嵌入模型（2）](#4-嵌入模型2-款) · [5. 更新与巡检提示](#5-更新与巡检提示) · [↩ 返回主总纲](./AI_PRICING_MASTER.md#29-openkodoopenkododev全模型订阅按官方刊例价扣额度)
+
+> [!NOTE]
+> **数据源与读法**
+> - **数据源**：`https://api.openkodo.dev/api/public/plans`（官网定价页自身调用的公开接口；页面表格为 JS 渲染、HTML 为空，一切数值以接口为准）。
+> - **聊天价格**：标准时段 `输入 / 输出（USD / 1M token）`。**仅 DeepSeek 三款**在峰时（工作日 UTC 01:00–04:00、06:00–10:00）翻倍（×2），其余模型全天同价。
+> - **缓存与限额**：`cache 读` / `cache 写` 单独计价（`—` 表示不单独收费）；`月上限` / `5h 次` 均为 **Go** 档，**Pro 全部 ×2**。
+> - **目录构成**：合计 **79 款** = 40 聊天 + 33 视频 + 4 图像 + 2 嵌入。
 
 ---
 
 ## 1. 聊天模型（40 款）
 
 | 模型 ID | 厂商 | 输入/输出 ($/M) | cache 读 | cache 写 | 上下文 | Go 月上限 | Go 5h 次 |
-|---|---|---:|---:|---:|---:|---:|---:|
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | `claude-fable-5-1` | Claude | 10 / 50 | 0.25 | 12.5 | 1,000,000 | 10 | 700 |
 | `claude-fable-5-2` | Claude | 8 / 40 | 0.2 | 10 | 1,000,000 | 10 | 700 |
 | `claude-haiku-4-5-20251001` | Claude | 1 / 5 | 0.1 | 1.25 | 500,000 | 50 | 4,000 |
@@ -57,7 +60,7 @@
 | `qwen3.8-flash` | Qwen | 0.16 / 0.47 | 0.016 | — | 1,000,000 | 33 | 6,490 |
 | `qwen3.8-max` | Qwen | 2 / 6 | 0.25 | — | 1,000,000 | 17 | 198 |
 
-**厂商分布**：Claude 12 / GPT 8 / Qwen 5 / GLM 4 / MiniMax 4 / DeepSeek 3 / Kimi 3 / 混元 1。
+> **厂商分布**：Claude 12 / GPT 8 / Qwen 5 / GLM 4 / MiniMax 4 / DeepSeek 3 / Kimi 3 / 混元 1。
 
 ---
 
@@ -66,7 +69,7 @@
 > 每张 USD；`输入图` 为以图生图时的输入图附加费；`2K 增强` 为开启 2K 输出时的单价。
 
 | 模型 ID | 厂商 | 每张 | 2K 增强 | 输入图 | 文本输入 ($/M) |
-|---|---|---:|---:|---:|---:|
+| :--- | :--- | ---: | ---: | ---: | ---: |
 | `wan2.7-image` | Alibaba | $0.030 | — | — | 0.18 |
 | `wan2.7-image-pro` | Alibaba | $0.075 | — | — | 0.18 |
 | `qwen-image-3.0` | Qwen | $0.027 | — | $0.003 | 0.18 |
@@ -79,7 +82,7 @@
 > USD / 秒；`分档` 为对应分辨率单价；`soundExtra` 为加音效附加费。
 
 | 模型 ID | 厂商 | 基准 ($/s) | 分档 ($/s) |
-|---|---|---:|---|
+| :--- | :--- | ---: | :--- |
 | `wan3.0-video` | Alibaba | 0.090 | 1080P 0.180, 480P 0.045, 720P 0.090 |
 | `wan3.0-video-prime` | Alibaba | 0.135 | 1080P 0.270, 480P 0.067, 720P 0.135 |
 | `doubao-seedance-2-0-260128` | ByteDance | 0.149 | 1080P 0.372, 480P 0.067, 4K 0.758, 720P 0.149 |
@@ -114,7 +117,7 @@
 | `viduq3-turbo-r2v` | Vidu | 0.028 | 1080P 0.037, 540P 0.011, 720P 0.028 |
 | `viduq3-turbo-start-end` | Vidu | 0.034 | 1080P 0.037, 540P 0.020, 720P 0.034 |
 
-**厂商分布**：Vidu 10 / HappyHorse 7 / Kling 6 / ByteDance Seedance 4 / MiniMax 4 / Alibaba 2（合计 33 款）。
+> **厂商分布**：Vidu 10 / HappyHorse 7 / Kling 6 / ByteDance Seedance 4 / MiniMax 4 / Alibaba 2（合计 33 款）。
 
 ---
 
@@ -123,14 +126,15 @@
 > USD / 1M token。
 
 | 模型 ID | 厂商 | 输入 | 输出 |
-|---|---|---:|---:|
+| :--- | :--- | ---: | ---: |
 | `qwen3-vl-embedding` | Qwen | 0.105 | 0.720 |
 | `qwen3.7-text-embedding` | Qwen | 0.075 | 0.720 |
 
 ---
 
-## 5. 更新提示
+## 5. 更新与巡检提示
 
-- 本表为 2026-11-28 快照，接口 `updated_at` 未变（2026-11-26T12:58Z）。
-- 下架记录：`claude-fable-5`、`claude-opus-4-5-20251101`、`claude-sonnet-4-5-20250929`（11/26 下架，目录 82→79）。
-- 复核建议：直接拉 `api.openkodo.dev/api/public/plans`，比对 `updated_at` 与 `models[].id` 集合，不必逐行核价。
+> [!TIP]
+> - **当前状态**：本表为 `2026-11-28` 快照，接口 `updated_at` 未变（`2026-11-26T12:58Z`）。
+> - **近期下架**：`claude-fable-5`、`claude-opus-4-5-20251101`、`claude-sonnet-4-5-20250929`（11/26 下架，目录 82→79）。
+> - **快捷复核**：定时巡检时直接拉取 `api.openkodo.dev/api/public/plans`，比对 `updated_at` 与 `models[].id` 集合即可，不必逐行人工核价。
