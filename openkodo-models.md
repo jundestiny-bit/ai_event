@@ -1,35 +1,27 @@
 # 📋 附录 A：OpenKodo 全量模型价目
 
-![Snapshot](https://img.shields.io/badge/快照日期-2026--11--28-blue)
-![API Updated](https://img.shields.io/badge/接口更新-2026--11--26%2012:58Z-informational)
-![Models](https://img.shields.io/badge/模型总数-79%20款-brightgreen)
+![Snapshot](https://img.shields.io/badge/快照日期-2026--11--29-blue)
+![API Updated](https://img.shields.io/badge/接口更新-2026--11--28%2009:44Z-informational)
+![Models](https://img.shields.io/badge/模型总数-71%20款-brightgreen)
 
-> **快速跳转**：[1. 聊天模型（40）](#1-聊天模型40-款) · [2. 图像模型（4）](#2-图像模型4-款) · [3. 视频模型（33）](#3-视频模型33-款) · [4. 嵌入模型（2）](#4-嵌入模型2-款) · [5. 更新与巡检提示](#5-更新与巡检提示) · [↩ 返回主总纲](./AI_PRICING_MASTER.md#29-openkodoopenkododev全模型订阅按官方刊例价扣额度)
+> **快速跳转**：[1. 聊天模型（32）](#1-聊天模型32-款) · [2. 图像模型（4）](#2-图像模型4-款) · [3. 视频模型（33）](#3-视频模型33-款) · [4. 嵌入模型（2）](#4-嵌入模型2-款) · [5. 更新与巡检提示](#5-更新与巡检提示) · [↩ 返回主总纲](./AI_PRICING_MASTER.md#29-openkodoopenkododev全模型订阅按官方刊例价扣额度)
 
 > [!NOTE]
 > **数据源与读法**
 > - **数据源**：`https://api.openkodo.dev/api/public/plans`（官网定价页自身调用的公开接口；页面表格为 JS 渲染、HTML 为空，一切数值以接口为准）。
 > - **聊天价格**：标准时段 `输入 / 输出（USD / 1M token）`。**仅 DeepSeek 三款**在峰时（工作日 UTC 01:00–04:00、06:00–10:00）翻倍（×2），其余模型全天同价。
 > - **缓存与限额**：`cache 读` / `cache 写` 单独计价（`—` 表示不单独收费）；`月上限` / `5h 次` 均为 **Go** 档，**Pro 全部 ×2**。
-> - **目录构成**：合计 **79 款** = 40 聊天 + 33 视频 + 4 图像 + 2 嵌入。
+> - **目录构成**：合计 **71 款** = 32 聊天 + 33 视频 + 4 图像 + 2 嵌入。
 
 ---
 
-## 1. 聊天模型（40 款）
+## 1. 聊天模型（32 款）
 
 | 模型 ID | 厂商 | 输入/输出 ($/M) | cache 读 | cache 写 | 上下文 | Go 月上限 | Go 5h 次 |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `claude-fable-5-1` | Claude | 10 / 50 | 0.25 | 12.5 | 1,000,000 | 10 | 700 |
 | `claude-fable-5-2` | Claude | 8 / 40 | 0.2 | 10 | 1,000,000 | 10 | 700 |
-| `claude-haiku-4-5-20251001` | Claude | 1 / 5 | 0.1 | 1.25 | 500,000 | 50 | 4,000 |
 | `claude-haiku-5-5` | Claude | 0.1 / 0.5 | 0.01 | 0.125 | 1,000,000 | 50 | 5,000 |
-| `claude-opus-4-6` | Claude | 5 / 25 | 0.5 | 6.25 | 1,000,000 | 17 | 900 |
-| `claude-opus-4-7` | Claude | 5 / 25 | 0.5 | 6.25 | 1,000,000 | 17 | 900 |
-| `claude-opus-4-8` | Claude | 5 / 25 | 0.5 | 6.25 | 1,000,000 | 17 | 900 |
-| `claude-opus-5` | Claude | 5 / 25 | 0.5 | 6.25 | 1,000,000 | 17 | 900 |
 | `claude-opus-5-5` | Claude | 4 / 20 | 0.2 | 5 | 1,000,000 | 17 | 1,100 |
-| `claude-sonnet-4-6` | Claude | 3 / 15 | 0.3 | 3.75 | 1,000,000 | 17 | 1,200 |
-| `claude-sonnet-5` | Claude | 2 / 10 | 0.2 | 2.5 | 1,000,000 | 17 | 1,200 |
 | `claude-sonnet-5-5` | Claude | 2 / 10 | 0.1 | 2.5 | 1,000,000 | 17 | 1,200 |
 | `deepseek-v4-pro-0813` | DeepSeek | 0.66 / 1.98 | 0.044 | — | 1,000,000 | 17 | 1,210 |
 | `deepseek-v4.1-flash-1017` | DeepSeek | 0.15 / 0.6 | 0.006 | — | 1,000,000 | 100 | 56,400 |
@@ -60,7 +52,7 @@
 | `qwen3.8-flash` | Qwen | 0.16 / 0.47 | 0.016 | — | 1,000,000 | 33 | 6,490 |
 | `qwen3.8-max` | Qwen | 2 / 6 | 0.25 | — | 1,000,000 | 17 | 198 |
 
-> **厂商分布**：Claude 12 / GPT 8 / Qwen 5 / GLM 4 / MiniMax 4 / DeepSeek 3 / Kimi 3 / 混元 1。
+> **厂商分布**：Claude 4 / GPT 8 / Qwen 5 / GLM 4 / MiniMax 4 / DeepSeek 3 / Kimi 3 / 混元 1。
 
 ---
 
@@ -135,6 +127,7 @@
 ## 5. 更新与巡检提示
 
 > [!TIP]
-> - **当前状态**：本表为 `2026-11-28` 快照，接口 `updated_at` 未变（`2026-11-26T12:58Z`）。
-> - **近期下架**：`claude-fable-5`、`claude-opus-4-5-20251101`、`claude-sonnet-4-5-20250929`（11/26 下架，目录 82→79）。
-> - **快捷复核**：定时巡检时直接拉取 `api.openkodo.dev/api/public/plans`，比对 `updated_at` 与 `models[].id` 集合即可，不必逐行人工核价。
+> - **当前状态**：本表为 `2026-11-29` 快照；Pro 计划 `updated_at` = `2026-11-28T07:48Z`，模型最新 = 2026-11-28T09:44Z，Go 计划仍为 2026-11-26T12:58Z。
+> - **11-28 变更**：聊天模型 40 → **32**、目录 79 → **71**；下架 `claude-fable-5-1`、`claude-haiku-4-5-20251001`、`claude-opus-4-6`、`claude-opus-4-7`、`claude-opus-4-8`、`claude-opus-5`、`claude-sonnet-4-6`、`claude-sonnet-5`。**Pro 月度池 $200 → $250**（Go 仍 $100）；单模型月上限、5h / 周上限、单价均未变。
+> - **早前下架**：`claude-fable-5`、`claude-opus-4-5-20251101`、`claude-sonnet-4-5-20250929`（11/26，仍以 0 用量形式残留在 `model_limits` 里，勿据此判断在售）。
+> - **快捷复核**：定时巡检时直接拉取 `api.openkodo.dev/api/public/plans`，比对 `plans[].updated_at` 与 `models[].code` 集合即可，不必逐行人工核价。
