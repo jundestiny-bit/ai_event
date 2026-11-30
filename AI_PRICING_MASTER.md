@@ -327,7 +327,7 @@
 | **Mistral AI** | Batch ≈5 折；学生 Pro $5.99/月；年付常规折扣 | 无黑五 | 官方页无黑五字样 |
 | **Cohere** | 按量计费；Enterprise 需谈 | 未发现黑五 | — |
 | **Amazon Bedrock / AWS** | Provisioned Throughput 预留、承诺消费折扣；初创 credits | 无黑五 | 无季节性 API 折扣 |
-| **Microsoft Azure / AI Foundry** | Microsoft for Startups：约 $2,500 Azure OpenAI credits + 限时 $1,000；终身上限 **$150K vs $350K 待核** | 无黑五 | 仅限符合条件初创（融资 <$10M、非 Series C+） |
+| **Microsoft Azure / AI Foundry** | [Microsoft for Startups](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application)：无投资方推荐码起步 **$200**，有推荐码起步 **$1,000**；符合条件的初创最高可获 **$150K Startup credits** | 无黑五 | 申请条件含历史累计获赠免费 Azure credits 不超过 **$350K**、尚未获 Series C 或更后轮融资 |
 | **Perplexity** | Pro 年付 $17/月（$200/年）+ 赠 $40 Computer credits | 无明确截止 | 属赠送额度非折扣 |
 | **Poe（Quora）** | Basic $49.99/年（月付 $4.99/月） | 无黑五 | 仅常规年付差价 |
 | **Hugging Face** | 免费 $0.10/月 inference credit；PRO $9/月（20× credits、8× ZeroGPU） | 无黑五 | — |
@@ -668,7 +668,7 @@
 ## 十二、待核清单
 
 <details>
-<summary><b>🔍 展开查看：22 项待复核与口径冲突项（截至 2026-11-30，含 1 项已解除）</b></summary>
+<summary><b>🔍 展开查看：22 项待复核与口径冲突项（截至 2026-11-30，含 2 项已解除）</b></summary>
 
 | # | 待核项 | 现状 |
 | :---: | :--- | :--- |
@@ -685,7 +685,7 @@
 | 11 | **智谱 GLM-5.4 API 价** | Coding Plan 已全量开放（1.5× GLM-5.3 额度），API 仍待评估 |
 | 12 | **Amazon Q 停售传闻** | **未证实，官方仍售卖**；直接影响 10.3 首选结论 |
 | 13 | **Cursor / X Subscription 价格** | 待核 |
-| 14 | **Azure 初创额度** | $150K vs $350K 待核 |
+| ~~14~~ | ~~Azure 初创额度~~ | **已解除**：$150K 为可获 Startup credits 上限；$350K 为历史累计获赠免费 Azure credits 的申请资格门槛。[微软申请指南](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application) |
 | 15 | **Together 注册 credit** | 约 $25 待核 |
 | 16 | **硅基流动生图价** | Qwen-Image / MOSS-Image ¥0.30/张待核 |
 | 17 | **OpenCode Go Gemini 4 Argon 50% off** | 官方 pricing 页无促销 / 日期，待核 |
