@@ -350,7 +350,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **Google（Gemini API）** | **12/01 起恢复标准价 `$4 / $20`**（per 1M tokens）；促销期 `$2/$10` 与净消费 50% 返积分已于 11/30 结束 | Gemini 4 Argon 促销 `⚫ 11/30 已结束`；Gemini 3.8/3.7/3.6 Flash 50% 返积分 `🟢 至 12/31` | 仅特定型号参与返积分，Cyber Permissive 版不参与 |
 | **Google（Vertex AI）** | Batch ≈5 折；Prompt Caching 缓存输入 ≈75% off；年付 ≈省 14% | 常年 | 折扣通常不可叠加 |
 | **OpenAI** | [官方加量](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)：`11/23–11/30` 新建的 ChatGPT Business 工作区，符合条件的 Standard / Premium 席位至 12/31 享 **2 倍 Work / Codex 每周内含额度**。Standard $20/月、Premium $100/月（均年付） | 新建窗口 `⚫ 11/30 已截止`；已建工作区每周额度加倍 `🟢 至 12/31` | 窗口内新建的工作区在 12/31 前新增的符合条件席位也适用；现有或重新激活的工作区不享加倍，Standard 的 5 小时限制仍有效。另有独立的 **Fast mode 优惠**（`🟢 至 12/31`）：Business Standard / Premium 在 Work / Codex 使用支持的模型时按标准速度计用量，适用于新建、现有及重新激活的工作区。[条款详情](https://help.openai.com/en/articles/8980713-sign-up-for-chatgpt-business) |
-| **Anthropic（Claude）** | **1 次免费全量额度重置**（覆盖全部模型与 5h/周限额），Settings → Usage → Reset for free；Pro $20/月或 $200/年、Max $100/月、Ultra $200/月 | 须在 `🟢 12/10 14:00 PT` 前领取 | 无黑五降价；Claude Code 含在订阅内不单卖；Batch 5 折、Prompt Caching |
+| **Anthropic（Claude）** | **1 次免费全量额度重置**（覆盖全部模型与 5h/周限额），Settings → Usage → Reset for free；Pro $20/月或 $200/年、Max $100/月、Ultra $200/月 | 须在 `🟢 12/10 14:00 PT` 前领取 | 无黑五降价；Claude Code 含在订阅内不单卖；Batch 5 折、Prompt Caching；自 `12/07` 起[新购额外用量点数](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)通常于购买 12 个月后到期（含用量点数包与自动充值，部分地区例外） |
 | **xAI（Grok）** | Grok Plus $8/月、Premium $30/月（年付按 10 个月 ≈省 17%）；Batch 8 折、缓存输入 1/4 价 | 无 2026 黑五 | 10/12 起并入「The X Subscription」；仅常态首月 5 折 |
 | **Mistral AI** | Batch ≈5 折；学生 Pro $5.99/月；年付常规折扣 | 无黑五 | 官方页无黑五字样 |
 | **Cohere** | 按量计费；Enterprise 需谈 | 未发现黑五 | — |
@@ -373,7 +373,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | :--- | :--- | :--- | :--- |
 | **DeepSeek 官方** | API：Flash 低档 $0.003/$0.15/$0.6、高档 $0.006/$0.3/$1.2；V4-Pro 低档 $0.022/$0.66/$1.98、高档 $0.044/$1.32/$3.96（缓存读 / 输入 / 输出） | 搜索 / 抓取免费自 11/18 12:00 | 峰时周一至周五 01:00–04:00、06:00–10:00 UTC（价为低档 2 倍）；节假日 / 周末全低档；11/13 开放 App 全套工具 API |
 | **阿里云百炼（Qwen）** | 新客 Token Plan 低至 5 折；150+ 模型节省计划 4.5 折；实名送 7000 万+ Token（每模型 100 万 / 90 天）；个人版 Lite ¥39/20,000、Essential ¥79/45,000、Standard ¥139/80,000、Pro ¥499→**¥312**/200,000；夜间 22:00–08:00 5 折 | 双 11 档；新客 5 折 `⚫ 11/30 已到期` | 限华北 2（北京）等地域；Token Plan 价格页显示「询价中」 |
-| **阿里云百炼（Qwen4-Max）** | 正式版 `qwen4-max`：输入 ¥10/百万、输出 ¥30、缓存命中 ¥0.5（1M 上下文，兼容 OpenAI 与 Anthropic API）；qwen3.8-max 12/36；qwen3.7-flash 0.2/0.8；kimi-k3.1-pro 托管 13/68 | 预览版 `qwen4-max-preview` **11/25 10:00 实际下线并路由 `qwen4-max`**（产品文档仍写 24:00，口径差异保留） | 调用预览版会失败，请迁移；须按 10:00 实际时间做切换窗口 |
+| **阿里云百炼（Qwen4-Max）** | 正式版 `qwen4-max`：输入 ¥10/百万、输出 ¥30、缓存命中 ¥0.5（1M 上下文，兼容 OpenAI 与 Anthropic API）；qwen3.8-max 12/36；qwen3.7-flash 0.2/0.8；kimi-k3.1-pro 托管 13/68 | 预览期于 **11/25 10:00（北京时间）**结束 | [旧 ID 仍可调用](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)，自动路由至 `qwen4-max` 并按正式版标准价计费；建议更新配置为正式版 ID |
 | **智谱 / Z.ai（GLM）** | Coding Plan 季付 8 折 / 年付 7 折 `✅ 官方确认`，Lite 年付 ≈$12.60/月；**GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度）**；**GLM-5.3-Flash 抵扣 5 折（限 Coding Plan）**；文档价 GLM-5.3 ¥8/¥28、-Flash ¥0.8/¥2.8、-FlashX ¥2/¥7、GLM-5.1 ¥6/¥24（≥32K ¥8/¥28）；海外 GLM-5.3 $1.4/$4.4、-Flash $0.15/$0.50、-FlashX $0.37/$1.25 | 常年 + GLM-5.3-Flash 5 折 `🟢 11/24–12/24` | 缓存存储限时免费；Batch 5 折；GLM-5.4 API 价仍待评估 |
 | **Moonshot Kimi** | kimi-k3.1-pro 13/68；-highspeed 26/136；kimi-k3 20/100；k2.7-code 6.5/27；k2.6 6.5/27；Batch 6 折 | 无黑五 | **K2 系列 10/31 起停止向新用户开放（已生效）、计划 12 月底全部下线**；无通用免费 token |
 | **MiniMax** | M3.1-Flash 1/4；M3 4.2/16.8（「永久五折」→ 约 2.1/8.4）；4K 生图限时 5 折 | M Plan 首月 5 折已于 10/14 结束 | 无通用 token 赠送；视频前 5 张输入图免费 |
@@ -443,7 +443,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **Hyperbolic** | 推理目录**已无 Llama**；GPU **H100 SXM $3.19/GPU/hr、H200 $3.99、B200 $5.99**；删除「H100 约 $2/hr」 | 默认零留存 |
 | **Parasail** | 已有公开 serverless 价：GLM-5.3 Flash **$0.15 / $0.50**、DS V4.1 Flash **$0.30 / $1.20**、Llama 3.3 70B FP8 **$0.22 / $0.50** | 按量计费 |
 | **Portkey** | 无公开价 | 已被 Palo Alto 收购 |
-| **Wafer / Lepton / STACKIT** | **待核**（未取得公开价） | Wafer ZDR 默认且不可关；STACKIT 需销售 |
+| **Wafer Serverless（直连）** | [Flash 1017](https://app.wafer.ai/pricing) 每百万 token：未缓存输入 **$0.13**、缓存输入 **$0.008**、输出 **$0.50** | 预充值按量、无需订阅；按 12K 输入 / 99% 缓存 + 600 输出约 **$4.11 / 万次**（标价估算）；[默认且不可关闭 ZDR](https://docs.wafer.ai/serverless/zero-data-retention) |
+| **Lepton / STACKIT** | **待核**（未取得公开价） | STACKIT 需销售 |
 | **fal.ai** | H100 $2.49–4.50/hr；H200 $2.99–6.00/hr；FLUX.1 schnell $0.003/MP；Wan 3.0 $0.05/s；Kokoro TTS $0.02/1k 字符 | 图像 / 视频低价；ZDR 需销售开通，默认留 90 天 |
 | **RunPod** | RTX 3090 $0.22/hr（社区云）；RTX 4090 $0.34/hr；H100 PCIe $1.99/hr；Serverless L4 $0.75/hr | 最便宜 GPU 之一；存储 $0.10/GB/月 |
 | **Lambda** | A100 40GB $1.99/hr；A6000 $1.09/hr；H100 $3.79–4.89/hr；B200 $7.69–9.86/hr | 无 token 价、无免费层 |
@@ -452,8 +453,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **Stability AI** | 1 credit = $0.01；SDXL 从 $0.009/图；SD3.5 Flash $0.025；Medium $0.035；Large Turbo $0.04；Large $0.065；Ultra $0.08 | 25 免费 credits（$0.25）；Stable Audio 3.0 $0.08；无 ZDR |
 | **HeyGen** | Creator $29/月 600 credits；Pro $49/月 1,000；Business $149/月 1,500 | Free 3 条带水印视频；API 价格未公开；ZDR 仅 Enterprise |
 | **Leonardo AI** | 按 credit，约 $0.01–0.02/credit，标准图 $0.01–0.06/图 | 定价页 403，**API 价待核**；无 ZDR，免费内容默认公开可训练 |
-| **Vercel AI Gateway** | **0 markup**；ZDR 每请求免费，团队级 $0.10/1k 请求；区域端点 +5%；BYOK 无 fallback $0.20/1k | 免费层仅部分模型；Audited ZDR 首批 Baseten/Modal/Wafer |
-| **Cloudflare AI Gateway** | 推理 **0 markup**；Unified Billing 充值收 **5%**；核心功能免费 | BYOK 不覆盖 ZDR；日志默认开需单独关 |
+| **Vercel AI Gateway** | **0 markup**；ZDR 每请求免费，团队级 $0.10/1k 请求；区域端点 +5%；BYOK 无 fallback $0.20/1k | 免费层仅部分模型；Audited ZDR 首批 Baseten/Modal/Wafer；[Token Pass](https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens) 为 Pro 团队抢先体验附加项，自 11/13 起 $30/团队/月，含 $150 指定模型额度、不结转；[用尽后普通 Key / OIDC 转扣团队余额，专用 Key 停止](https://vercel.com/changelog/token-pass-credit-now-applies-automatically-across-ai-gateway) |
+| **Cloudflare AI Gateway** | 推理 **0 markup**；Unified Billing 充值收 **5%**；核心功能免费 | BYOK 不覆盖 ZDR；日志默认开启；[Unified Billing / x402 关日志仍记元数据和账单信息，不含正文](https://developers.cloudflare.com/ai-gateway/observability/logging/)；另行启用的 [Logpush 任务](https://developers.cloudflare.com/ai-gateway/observability/logging/logpush/) 仍可导出加密的请求与响应正文 |
 | **DigitalOcean GenAI** | 推理最低 **Jev $0.042/M**（$0.05 为营销口径）；GPU H100 on-demand **$4.41/GPU/hr**、12 月 reserved **$1.91**；RTX 4000 Ada **$0.76/hr** | 自托管模型不存输入输出 |
 | **OVHcloud AI Endpoints** | **$200 免费试用**；Batch 为 Base 价 5 折（**待核**） | 未列逐模型单价；AI Assistant 聊天留 6 个月 |
 | **Scaleway Generative APIs** | 改逐模型价：gpt-oss-120b **€0.15 / €0.60**、llama-3.3-70b **€0.90 / €0.90**、gemma-4-26b **€0.25 / €0.50**、deepseek-v4.1-flash **€0.60 / €1.80**、qwen3.8-27b **€0.60 / €3.30** | 默认 ZDR，batch 24h、滥用调查 2 周例外 |
@@ -527,7 +528,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 🟡 | **12/03** | **HiAPI** 返利到账；**CometAPI** 结束（05:00 UTC，日常折扣改 10%–20% + 额外折上折）；**DeepAI** `BLACKFRIDAY` 30% off 结束（23:59Z / 北京 12/04 07:59） |
 | 🟡 | **12/05 00:00（北京）** | **OpenDesign** 黑五：官方 HTML 常量 `blackFridayEnd`，可见文案仍 `🔍 待核`；年付首年折扣矛盾仍在 |
 | 🟡 | **12/06** | **Adobe Firefly** 折扣结束（页面 403，`🔍 待核`） |
-| 🟡 | **12/07** | 腾讯云 `Hy4-preview` 下线；[Grok Build](https://grok.com/news/cursor-is-now-grok-build) 集成提及由 `@Cursor` 改用 `@Build`；火山方舟 GLM-5.4 8 折抵扣截止 |
+| 🟡 | **12/07** | 腾讯云 `Hy4-preview` 下线；[Grok Build](https://grok.com/news/cursor-is-now-grok-build) 集成提及由 `@Cursor` 改用 `@Build`；火山方舟 GLM-5.4 8 折抵扣截止；**Claude** 自当天起[新购额外用量点数](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)通常于购买 12 个月后到期（含用量点数包与自动充值，部分地区例外） |
 | 🟢 | **12/09 12:00** | **DMXAPI** Agnes Video 2.5 五折结束 |
 | 🟢 | **12/10 14:00（PT）** | **Anthropic（Claude）** 1 次免费全量额度重置领取截止 |
 | 🟢 | **12/14** | **Together AI** B200 后训练 $9/GPU 时截止 |
@@ -688,7 +689,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 厂商 | 变化 | 生效 |
 | :--- | :--- | :--- |
 | **Grok Build（原 Cursor）** | 品牌统一为 Grok Build；12/07 起集成提及由 `@Cursor` 改用 `@Build` | 11/30 官宣 / 12/07 生效 |
-| **阿里云百炼** | `qwen4-max-preview` 2 折预览下线，正式版上线（1M 上下文，兼容 OpenAI / Anthropic API） | 11/25 10:00（产品文档仍写 24:00，待核） |
+| **阿里云百炼** | [预览折扣结束](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)；`qwen4-max-preview` 仍可调用，转至 `qwen4-max` 并按正式版标准价计费 | 11/25 10:00（北京时间） |
 | **OpenAI** | ChatGPT **与 Codex 共享额度**（Plus/Pro/Business），按 token 计量；Instant 聊天不占额度；免费层不受影响 | 2026 年 12 月起 |
 | **DeepSeek** | 11/18 起免除服务端搜索、抓取费；11/13 开放 App 全套工具 API | 11/13 / 11/18 |
 | **xAI** | Grok 并入「The X Subscription」（Grok + Cursor/Grok Build + X Premium） | 10/12 |
