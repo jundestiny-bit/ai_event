@@ -4,8 +4,8 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--01-2563eb?style=flat-square)](./changelog.md)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-PR%20%231~%233%20+%2012%2F01%20实测-16a34a?style=flat-square)](#2026-12-01-复核)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--02-2563eb?style=flat-square)](./changelog.md)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-PR%20%231~%235%20+%2012%2F02%20实测-16a34a?style=flat-square)](#2026-12-02-复核)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -15,6 +15,19 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+## 2026-12-02 复核
+
+> 覆盖：OpenKodo 接口 `12/01 17:09Z` 目录大精简实时同步 · `12/01` 窗口到期结转 · 核心厂商 `12/02` 官网实测
+
+| 状态 | 平台 / 主题 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| ⚠️ | **OpenKodo（接口实时精简 68 → 37）** | `api.openkodo.dev/api/public/plans` 最新模型更新时间 `2026-12-01T17:09:29Z`：在售总数 **68 → 37 款（-31）**。聊天 `29 → 19`（下架全部 5 款 Qwen、全部 3 款 Kimi、`deepseek-v4.1-flash-economy` 与 `MiniMax-M3.1-Flash`）；图像 `4 → 0`（全部下架）；嵌入 `2 → 0`（全部下架）；视频 `33 → 18`（下架全部 4 款 Seedance、全部 7 款 HappyHorse、全部 4 款 MiniMax-H3）。`glm-5.3-flashx` 涨价至 `0.3944 / 1.3803`（cache 读 `0.1124`）；单模型月上限由 8 档缩为 6 档（取消 `$33 / $22` 档）。Go/Pro 计划价格与并发（Go `20` / Pro `40`）不变 | 不再推荐用于 Qwen / Kimi / 图像 / 嵌入需求；仅余 5 家聊天厂商（GPT/GLM/MiniMax/DeepSeek/Hunyuan）与 3 家视频厂商（Vidu/Kling/Wan）；单价仅 `glm-5.3-flashx` 上调 |
+| 🔴 | **今日（12/02）截止窗口** | **AppSumo**（`12/01 12:00 CT` = 北京 **`12/02 02:00`** 即将收官）；**LinkModel**（`12/02 23:59 PST` = 北京 `12/03 15:59`，8 款模型降价 + Build Fund）；**Swarms Cloud**（`12/02 PT` 兑换截止，`SWARMSFLASH` `$15+$5`） | LinkModel 与 Swarms 今日为最后截止日，AppSumo 北京凌晨两点截止 |
+| ⚫ | **12/01 已结束活动结转** | **HiAPI** 官网标题已显式标出 **`（已结束）`**（`12/01 15:59` 北京截止，图像/视频/音频消费返利预计 `12/03` 到账）；**Magnific**（`12/01 08:00 CET` 已结束）；**ElevenLabs**（`12/01` 首月试用窗口收官） | 以上三家移入时间线「已结束归档」 |
+| 🔍 | **12/02 实时页面核验补充** | 实测 `deepai.org/pricing` 仍保留 `BLACKFRIDAY`（`data-ends=2026-12-03T23:59:00Z`）；`open-design.ai/pricing` 仍保留 HTML 常量 `blackFridayEnd="2026-12-05T00:00:00+08:00"`；`opencode.ai/pricing` 仍未渲染 Gemini 4 Argon 50% off；`linkmodel.ai` 与 `cometapi.com` 黑五专题页保持正常在线 | 维持 DeepAI 明日（12/03Z）截止、OpenDesign 可见文案待核、OpenCode 50% off 待核的严谨口径 |
 
 ---
 
