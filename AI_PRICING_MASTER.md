@@ -38,12 +38,13 @@
 
 | 维度 | 核心结论（截至 2026-12-02） |
 | :--- | :--- |
+| **AWS re:Invent 2026 新模型与工具（12/01 发布）** | **Amazon Ergo** 开源权重 MoE 推理/编码模型上线 Bedrock（1.1T 总参 / 55B 激活、1M 上下文、Trainium3 `400+ tok/s`），按量 **`$1.00` 输入 / `$0.03` 缓存 / `$3.00` 输出**（per 1M tokens），权重同步开源至 Hugging Face；新增 **Bedrock Gateway** 预算硬上限与智能路由；**AWS Kiro** 提供永久免费 50 credits/月 + 首升 Pro 赠当月剩余免费及 500 trial credits（12 个月内有效）。 |
 | **大厂官方降价口径仍集中 Google（🔍 多数待核）** | Google 计划页现标 **AI Plus `$9.99/月 / $99.99/年`**、**AI Pro `$19.99/月 / $199.99/年`**；**AI Pro `$99.99` 首年黑五价未显示、待核**（`$99.99` 为 AI Plus 年付价）。老用户 11/20–26 抢先 `⚫ 已结束`，新用户窗口以结算页为准。 |
 | **OpenAI / Anthropic / xAI / Mistral 订阅不降价** | 无官方黑五订阅折扣。OpenAI [官方加量](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)：`11/23–11/30` 新建工作区窗口 `⚫ 已结束`；此前窗口内新建且符合条件的 Standard / Premium 席位至 `12/31` 仍享 **2 倍 Work / Codex 每周内含额度**；另有独立的 **Fast mode 优惠**（`🟢 至 12/31`，支持模型按标准速度计用量，适用新建/现有/重激活工作区）。Anthropic 自 `12/07` 起新购额外用量点数通常 12 个月后到期。 |
 | **API / 模型费用侧少数折扣延续至 12 月** | 付费 GitHub Copilot 方案使用 Fusion 模型费 **30% off**（`🟢 至 2026/12/31`，[官方说明](https://docs.github.com/en/copilot/concepts/models/copilot-fusion)）；Gemini 4 Argon API `$2/$10` + 50% 返积分 `⚫ 已于 11/30 结束`，**12/01 起已恢复 `$4/$20`**（Gemini 3.8/3.7/3.6 Flash 50% 返积分仍至 `12/31`）；OpenCode Go Gemini 4 Argon 50% off `🔍 官方页未见、待核`；CometAPI 日常折扣改 **10%–20%**（`🟡 黑五至 12/03 05:00 UTC`）。 |
-| **第三方中转站进入「12/02–12/03 最后收尾」** | **HiAPI** `⚫ 12/01 15:59 已结束`（返利预计 `12/03` 到账）；`🔴 今日截止（12/02）` **AppSumo**（北京 `12/02 02:00`）、**LinkModel**（`12/02 23:59 PST`）与 **Swarms** 兑换（`12/02 PT`，免费 token 日已止）；`🟡 明日截止（12/03）` **CometAPI**（`05:00 UTC`）与 **DeepAI** `BLACKFRIDAY`（`23:59Z`）。 |
+| **第三方中转站与客户端进入「12/02–12/03 最后收尾」** | **HiAPI**（12/01 15:59 北京，返利 `12/03` 到账）与 **AppSumo**（12/02 `02:00` 北京）`⚫ 已结束`；`🔴 今日截止（12/02）` **LinkModel**（`12/02 23:59 PST`）与 **Swarms** 兑换（`12/02 PT`，免费 token 日已止）；`🟡 明日截止（12/03）` **CometAPI**（`05:00 UTC`）与 **DeepAI** `BLACKFRIDAY`（`23:59Z`）。另有 **TypingMind** BYOK 客户端买断优惠（官网现标 50% off / Cyber Week 码 `BLACKFRIDAY2026` 6 折约 `$79`，非 API token 折扣）。 |
 | **Coding Plan 黑五加码 & 常年折扣** | OpenDesign 黑五截止 `12/05 00:00（北京）`（12/02 实测 HTML 常量仍在，可见文案仍 `🔍 待核`，年付首年折扣矛盾仍在）；Z.ai GLM Coding Plan 季付 8 折 / 年付 7 折 `✅ 官方确认`，GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度），API 仍待评估。 |
-| **⚠️ OpenKodo 目录大幅精简（68 → 37 款）** | Go `$9.90/月`（年付 `$99`）/ Pro `$19.90/月`（年付 `$199`），并发维持 Go `20` / Pro `40`。**12/02 实时核验（接口 `12/01 17:09Z`）**：目录由 68 款缩至 **37 款（19 聊天 + 18 视频，图像 4 款与嵌入 2 款全清零）**，下架全部 Qwen、全部 Kimi、`deepseek-v4.1-flash-economy`、`MiniMax-M3.1-Flash` 及 15 款视频模型；`glm-5.3-flashx` 上调至 `0.3944 / 1.3803`。 |
+| **⚠️ OpenKodo 目录大幅精简（68 → 37 款）** | Go `$9.90/月`（年付 `$99`）/ Pro `$19.90/月`（年付 `$199`），并发维持 Go `20` / Pro `40`。**12/02 实时核验（接口最新 `12/01 23:15Z`）**：目录由 68 款缩至 **37 款（19 聊天 + 18 视频，图像 4 款与嵌入 2 款全清零）**，下架全部 Qwen、全部 Kimi、`deepseek-v4.1-flash-economy`、`MiniMax-M3.1-Flash` 及 15 款视频模型；`glm-5.3-flashx` 上调至 `0.3944 / 1.3803`。 |
 | **国内平台转战双 12 与年终窗口** | 百度千帆闲时 2 折 `⚫ 11/30 已到期`、腾讯云 Token Plan 活动 1/4/5 `⚫ 11/30 12:00 已到期`、SCNet 客户端不限量 `⚫ 11/30 已到期`；当前活跃为千帆双十二新客 5 折 / 老客首续 6 折（`🟢 11/23–12/21`）、Mini ¥4.9 5 折（`🟢 至 12/31`）、腾讯云 TokenHub 按量 5 折（`🟢 至 12/31`）、SCNet MaaS（`🟢 至 12/31`）。 |
 
 ---
@@ -231,7 +232,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 ### 2.9 OpenKodo（openkodo.dev）—「全模型订阅，按官方刊例价扣额度」
 
-`复核 2026-12-02` · `数据源：api.openkodo.dev/api/public/plans`（Go `updated_at=2026-11-30T01:50:42Z`，Pro `updated_at=2026-11-30T16:34:16Z`，最新模型 `2026-12-01T17:09:29Z`）
+`复核 2026-12-02` · `数据源：api.openkodo.dev/api/public/plans`（Go `updated_at=2026-11-30T01:50:42Z`，Pro `updated_at=2026-11-30T16:34:16Z`，最新模型 `2026-12-01T23:15:44Z`）
 
 **计量**：**1 credit = $1 官方刊例价**（无倍率、无 markup），按实际用量扣 micro-dollar；cache 读 / 写分别计价；套餐额度不结转，用完转钱包（1:1、不过期），两者皆空才 `402`。触单模型月上限 → `429 model_monthly_limit`；触 5h 上限 → `429 model_five_hour_limit`。峰时 / 谷时定义接口仍未返回；此前「工作日 UTC 01:00–04:00、06:00–10:00」仅作历史参考 / 🔍 待核，勿据此自动切换。
 
@@ -310,7 +311,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 ## 三、编程工具 / 国内 Coding Plan
 
-`复核 2026-12-01` · `Amazon Q Developer IDE / GitHub App 已公布生命周期；Grok Build（原 Cursor）订阅价格仍 🔍 待核`
+`复核 2026-12-02` · `Amazon Q Developer IDE / GitHub App 已公布生命周期，AWS 建议新用户转看 Kiro；新增 TypingMind BYOK 客户端折扣；Grok Build（原 Cursor）订阅价格仍 🔍 待核`
 
 | 平台 | 价格 / 活动 | 备注 |
 | :--- | :--- | :--- |
@@ -319,6 +320,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **Windsurf / Codeium** | Free $0；Pro $20；Max $200；Teams $80 + $40/席 | 券站称 5 折未验证 |
 | **JetBrains** | 券站称 25% / 20% off | 官方无 2026 黑五公告 |
 | **Amazon Q Developer** | Free：50 agentic requests/月 + 1,000 行 Java 转换；Pro **$19/用户/月**，4,000 行/月 | [IDE 插件](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/genai-guide.html) 2026-05-15 停新注册、2027-04-30 停止支持；[GitHub App](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/github-register-app-install.html) 2026-11-18 停新安装、2027-01-30 停止支持。并非整个 Q Developer 停售；超量 $0.003/行；Free 可能用数据改进服务，可 opt-out |
+| **AWS Kiro** | Free **$0**（**50 credits/月**，免绑卡）；Pro **$20**/月（1,000 credits）；Pro+ **$40**（2,000）；Pro Max **$100**（5,000）；Power **$200**（10,000）；Teams **$20/席·月**（2 席起共享池，500 credits/席，加购 `$0.04/credit`）；**`🟢 首升 Pro 送当月剩余免费 + 500 trial credits`**（12 个月内有效） | [kiro.dev/pricing](https://kiro.dev/pricing/) 12/02 复核；支持按秒折算升级；含开源权重模型与限量 Claude Sonnet；AWS 官方建议 Amazon Q IDE 新用户看此工具 |
+| **TypingMind（BYOK 客户端）** | 官网当前标 **Lifetime 买断 50% off**；Cyber Week 码 `BLACKFRIDAY2026` 曾享 6 折（原 $198 → 约 **$79**，`🟢 截止以结账页为准`） | 纯 BYOK 多模型前端（支持 GPT / Claude / Gemini / DeepSeek + MCP / Artifacts / Canvas + 本地缓存省 90%），**不含 API token 额度** |
 | **Tabnine** | 未公开 | 定价页已跳转 Tricentis，需联系销售；不训练、不保留代码 |
 | **Cline** | **开源免费**，只付推理 credits | Enterprise 定制；BYOK，ZDR 取决于上游 |
 | **Sourcegraph Cody / Amp** | Enterprise 最低 $16K/年 | Amp Enterprise 强制 ZDR/MDR |
@@ -333,7 +336,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 ## 四、大厂官方订阅与 API
 
-`复核 2026-12-01`
+`复核 2026-12-02`
 
 | 厂商 | 活动 / 价格 | 时间窗口 | 限制 / 备注 |
 | :--- | :--- | :--- | :--- |
@@ -345,7 +348,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **xAI（Grok）** | Grok Plus $8/月、Premium $30/月（年付按 10 个月 ≈省 17%）；Batch 8 折、缓存输入 1/4 价 | 无 2026 黑五 | 10/12 起并入「The X Subscription」；仅常态首月 5 折 |
 | **Mistral AI** | Batch ≈5 折；学生 Pro $5.99/月；年付常规折扣 | 无黑五 | 官方页无黑五字样 |
 | **Cohere** | 按量计费；Enterprise 需谈 | 未发现黑五 | — |
-| **Amazon Bedrock / AWS** | Provisioned Throughput 预留、承诺消费折扣；初创 credits | 无黑五 | 无季节性 API 折扣 |
+| **Amazon Bedrock / AWS** | **🆕 Amazon Ergo（12/01 re:Invent 发布）**：开源权重 1.1T/55B MoE（1M 上下文 / 128K 输出），Bedrock 按量 **`$1.00` 输入 / `$0.03` 缓存输入 / `$3.00` 输出**（per 1M tokens），Trainium3 **400+ tok/s**（另有 Trainium3SR Turbo 档）；**Amazon Nova**（Micro 约 `$0.035/$0.14`、Lite/Premier、Nova Act 约 `$4.75/agent-hour`）；Batch 5 折、Flex 异步折扣、Priority、Provisioned Throughput 预留 | 12/01 上线（无黑五） | Ergo 权重同步开源至 Hugging Face（支持 vLLM / SGLang / SageMaker）；跨区推理约 +10%；re:Invent 新增 **Bedrock Gateway**（Okta/Entra ID 预算硬上限与智能路由）及 AgentCore 成本可视化（内置评测降价 3–10×） |
 | **Microsoft Azure / AI Foundry** | [Microsoft for Startups](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application)：无投资方推荐码起步 **$200**，有推荐码起步 **$1,000**；符合条件的初创最高可获 **$150K Startup credits** | 无黑五 | 申请条件含历史累计获赠免费 Azure credits 不超过 **$350K**、尚未获 Series C 或更后轮融资（`✅ 待核 #14 已解除`） |
 | **Perplexity** | Pro 年付 $17/月（$200/年）+ 赠 $40 Computer credits | 无明确截止 | 属赠送额度非折扣 |
 | **Poe（Quora）** | Basic $49.99/年（月付 $4.99/月） | 无黑五 | 仅常规年付差价 |
@@ -411,7 +414,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **lmuai** | 统一网关套餐 | 常年 | **国际站 156 在售模型 / 35 套餐；国内站 29 / 17**；¥99 起不变 | 无黑五 |
 | **PrimeRouter.ai** | 长期低价 | 常年 | 「1–3 折」为**宣传口径**（未核实） | 宣传口径，未核实 |
 | **SCNet（国家超算）** | 11.11 年终（非黑五） | 客户端 `⚫ 11/30 已结束`；MaaS `🟢 至 12/31` | 客户端：新用户 1 亿词元；MaaS：注册送 1000 万、首单 0.1 元 5000 万（可开 API Key）；11.11 秒杀 11/14 已止 | 两场需分开看 |
-| **AppSumo** | 黑五 Lifetime Deal | `🔴 今日截止` **11/16–12/01 12:00 CT**（北京 `12/02 02:00`） | 全场 AI / 自动化工具 **10% off**；Plus **19%**；**VIP 🔍 待核** | 多为 SaaS 工具，非 LLM API credits |
+| **AppSumo** | 黑五 Lifetime Deal | `⚫ 11/16–12/01 12:00 CT（北京 12/02 02:00）已结束` | 曾全场 AI / 自动化工具 **10% off**；Plus **19%**；VIP 未核 | 多为 SaaS 工具，非 LLM API credits |
 | **AiHubMix** | 结构性省钱 | 常年 | 不收 5.5% 充值手续费；免费模型 67 个；$1 充值即解锁 | 平台自述 |
 
 ---
@@ -478,6 +481,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **CommandCode** | Glyph Cluster / Flint，各 up to 1,000 req/天 |
 | **Charm Hyper** | 100 credits/月（注册赠 ≈$5，存续性待核） |
 | **GitHub Copilot** | Free 2,000 次补全/月 |
+| **AWS Kiro** | **50 credits/月**永久免费（免绑卡，含开源权重与限量 Claude Sonnet）；**首升 Pro 赠当月剩余免费 + 500 trial credits**（12 个月内有效） |
 | **通义灵码** | 体验版 300 credits/月 |
 | **文心快码 Comate** | 标准版永久免费 |
 | **OpenKodo** | [官方新手指南](https://openkodo.dev/docs/getting-started)：新账号不再送体验额度，API 需订阅 Go / Pro；不是长期免费层 |
@@ -514,7 +518,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 | 状态 | 截止时间（2026） | 平台与活动事件 |
 | :---: | :--- | :--- |
-| 🔴 | **12/02 今日截止** | **AppSumo**（12/01 `12:00 CT` = 北京 **`12/02 02:00`** 收官，10% off / Plus 19%）；**LinkModel**（**`12/02 23:59 PST`**，8 款模型降价 + Build Fund 截止）；**Swarms Cloud**（**`12/02 PT`** 兑换截止，`SWARMSFLASH` $15+$5，免费 token 日已止） |
+| 🔴 | **12/02 今日截止** | **LinkModel**（**`12/02 23:59 PST`**，8 款模型降价 + Build Fund 截止）；**Swarms Cloud**（**`12/02 PT`** 兑换截止，`SWARMSFLASH` $15+$5，免费 token 日已止） |
 | 🟡 | **12/03** | **HiAPI** 返利到账（仅图像 / 视频 / 音频）；**CometAPI** 结束（`05:00 UTC`，日常折扣改 10%–20% + 额外折上折）；**DeepAI** `BLACKFRIDAY` 30% off 结束（`23:59Z` / 北京 `12/04 07:59`） |
 | 🟡 | **12/05 00:00（北京）** | **OpenDesign** 黑五：12/02 实测官方 HTML 常量 `blackFridayEnd` 仍在，可见文案仍 `🔍 待核`；年付首年折扣矛盾仍在 |
 | 🟡 | **12/06** | **Adobe Firefly** 折扣结束（页面 403，`🔍 待核`） |
@@ -527,9 +531,10 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 🟢 | **12/24** | **智谱 / Z.ai** Coding Plan GLM-5.3-Flash 抵扣 5 折结束 |
 | 🟢 | **12/25–12/26** | **CodingPass** 早鸟 12/25 截止，12/26 起涨价生效（Go $20、Plus $40、Studio $299） |
 | 🟢 | **12/31** | 已建 ChatGPT Business 每周加量及全工作区 Fast mode 优惠结束；**Copilot Fusion 30% off 结束**；**APIXO**（07:59 PT）、**SCNet MaaS**、**腾讯云 TokenHub 按量 5 折**、**百度 Mini ¥4.9 5 折**（23:59）结束；**Gemini 3.8/3.7/3.6 Flash** 50% 返积分结束 |
+| 🟢 | **12 月持续 / 结账页为准** | **AWS Kiro**（首升 Pro 送当月剩余免费 + 500 trial credits，12 个月内有效）；**TypingMind**（官网标买断 50% off / Cyber Week 码 `BLACKFRIDAY2026` 6 折约 $79，纯 BYOK 客户端） |
 
 <details>
-<summary><b>⚫ 展开查看：已结束活动归档（11/05 – 12/01）</b></summary>
+<summary><b>⚫ 展开查看：已结束活动归档（11/05 – 12/02 02:00）</b></summary>
 
 | 日期（2026） | 已结束事件 |
 | :--- | :--- |
@@ -537,7 +542,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **11/18 – 11/25** | 11/18 DeepSeek 搜索抓取免费生效；11/20–11/26 Google AI Plus/Pro 老用户抢先结束；11/23 Muapi Wan 3.0 / Prime 结束；11/25 10:00 阿里百炼 `qwen4-max-preview` 预览期结束（旧 ID 自动路由 `qwen4-max` 按标准价计费）；Together Qwen4 Max 7 折到期 |
 | **11/27 – 11/29** | 11/27 Black Friday；11/28 OpenDesign 撤 BF 文案；11/29 OpenKodo Pro 池涨至 $250、DeepAI 上线黑五、Copilot Fusion 延长至 12/31 |
 | **11/30（Cyber Monday）** | ChatGPT Business 2× 每周加量新建注册截止；Gemini 4 Argon API `$2/$10` + 50% 返积分结束；Muapi、Autom、PoYo、ImagineArt、Runway、SCNet 客户端不限量、千帆闲时 2 折券包、腾讯云 Token Plan 活动 1/4/5（12:00）、阿里百炼新客 5 折、Atlas Seedance 2.5 Flash 35% off、Fireworks Muse Glimmer 训练免费、InVideo（08:00 UTC）、Swarms 免费 token 日均已结束；OpenCode Gemini 4 Argon 50% off（官网未见，待核） |
-| **12/01** | **Higgsfield**（00:00 UTC）、**Magnific**（08:00 CET）、**HiAPI**（15:59 北京，官网已标「已结束」，返利 12/03 到账）、**ElevenLabs** 首月试用已结束；Gemini 4 Argon API 正式恢复 **$4 / $20** |
+| **12/01 – 12/02 02:00** | **Higgsfield**（12/01 00:00 UTC）、**Magnific**（12/01 08:00 CET）、**HiAPI**（12/01 15:59 北京，返利 12/03 到账）、**ElevenLabs** 首月试用、**AppSumo**（12/01 12:00 CT = 北京 12/02 02:00）已结束；Gemini 4 Argon API 恢复 **$4 / $20** |
 
 </details>
 
@@ -596,7 +601,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | GPU 短任务 | RunPod 社区云（3090 $0.22/hr） | Modal T4、Baseten T4 | Modal、Baseten（默认 ZDR） |
 | GPU 长任务 / 训练 | Lambda A6000、RunPod H100（$1.99/hr） | Modal H100（$3.95/hr）、Baseten H100 | Modal、Baseten、Wafer |
 | AI 网关 | Vercel（0 markup） | Cloudflare（0 markup，充值 5% 费） | Vercel ZDR（$0.10/1k）、Cloudflare Unified Billing |
-| 编程助手 | Cline；Amazon Q Developer IDE 插件已停新注册，AWS 建议新用户看 Kiro | Tabnine、Amp Enterprise | Amp Enterprise、Tabnine 本地/VPC |
+| 编程助手 | Cline；**AWS Kiro**（50 credits 免费 + 首升赠 500 credits；Amazon Q IDE 插件已停新注册） | Tabnine、Amp Enterprise | Amp Enterprise、Tabnine 本地/VPC |
 
 <details>
 <summary><b>🧮 展开查看：10.4 月度成本估算示例（10M+2M 文本 / 100h 音频 / 10k 图像 / 100h GPU）</b></summary>
@@ -630,10 +635,11 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 > 3. **ZDR 优先**：文本/GPU 用 Baseten、Modal、Wafer、Cerebras、SambaNova、DeepInfra、Scaleway、OVHcloud、Nebius；语音用 Deepgram、Soniox、Gladia Enterprise；图像/视频只有 BFL 专属实例、HeyGen Enterprise 等少数选项。
 > 4. **不要为了低价牺牲 ZDR**：DeepInfra 第三方模型、Novita 第三方 Model Provider、fal.ai 90 天默认、Replicate 1 小时默认、RunPod 无正式 ZDR，都不等于全链路零留存。
 
-- **🔴 今日截止窗口（12/02）**：**AppSumo**（12/01 `12:00 CT` = 北京 `12/02 02:00` 收官）；**LinkModel**（`12/02 23:59 PST`）；**Swarms Cloud**（兑换至 `12/02 PT`，免费 token 日已结束）。
+- **🔴 今日截止窗口（12/02）**：**LinkModel**（`12/02 23:59 PST`）；**Swarms Cloud**（兑换至 `12/02 PT`，免费 token 日已结束）。
 - **🟡 明日/本周内截止（12/03–12/06）**：**CometAPI** 黑五（至 `12/03 05:00 UTC`）；**DeepAI** 黑五码 `BLACKFRIDAY` **30% off**（至 `12/03 23:59Z`，北京 `12/04 07:59`）；**OpenDesign** 黑五（HTML 常量 `12/05 00:00` 北京，可见文案待核）。
+- **🆕 AWS re:Invent 2026 新模型与工具（12/01 发布）**：**Amazon Ergo**（1.1T/55B MoE 开源权重，Bedrock `$1.00 / $3.00`、缓存 `$0.03`、Trainium3 `400+ tok/s`，Hugging Face 可下载）+ **Bedrock Gateway** 预算控制；**AWS Kiro** 永久免费 50 credits/月 + 首升 Pro 赠当月剩余免费与 500 trial credits（12 个月内有效）；BYOK 前端用户可看 **TypingMind**（官网 50% off / `BLACKFRIDAY2026` 6 折约 `$79`）。
 - **🟢 12 月仍在进行的官方 / 高确定性选择**：Copilot 付费方案 Fusion **30% off**（至 `12/31`）；Anthropic 1 次免费全量重置（**`12/10 14:00 PT` 前领取**，注意 `12/07` 起新购额外用量点数 12 个月到期）；OpenAI 已在 11/23–30 新建的 Business 享 2× 每周额度至 `12/31`，且全工作区 Fast mode 按标准计费优惠至 `12/31`；APIXO（至 `12/31 07:59 PT`）。
-- **⚫ 11/30 – 12/01 已截止（勿再按旧价预算）**：**HiAPI**（12/01 15:59 北京已结束，返利 12/03 到账）、**Magnific**（12/01 08:00 CET）、**ElevenLabs** 首月试用、**Higgsfield**（12/01 00:00Z）、**Gemini 4 Argon API `$2/$10`**（12/01 起恢复 `$4/$20`）、ChatGPT Business 新建工作区加量窗口、Muapi、Autom、PoYo、Atlas Seedance 2.5 Flash 35% off、Fireworks Muse Glimmer 训练免费、SCNet 客户端、千帆闲时 2 折、腾讯云 Token Plan 活动 1/4/5、InVideo。
+- **⚫ 11/30 – 12/02 02:00 已截止（勿再按旧价预算）**：**AppSumo**（北京 `12/02 02:00` 已结束）、**HiAPI**（12/01 15:59 北京已结束，返利 12/03 到账）、**Magnific**（12/01 08:00 CET）、**ElevenLabs** 首月试用、**Higgsfield**（12/01 00:00Z）、**Gemini 4 Argon API `$2/$10`**（12/01 起恢复 `$4/$20`）、ChatGPT Business 新建工作区加量窗口、Muapi、Autom、PoYo、Atlas Seedance 2.5 Flash 35% off、Fireworks Muse Glimmer 训练免费、SCNet 客户端、千帆闲时 2 折、腾讯云 Token Plan 活动 1/4/5、InVideo。
 - **⚠️ 订阅型平台变动（OpenKodo）**：OpenKodo Go `$9.90` / Pro `$19.90`（年付 `$99 / $199`，Go 20 / Pro **40 并发**），**12/02 实测目录已由 68 款缩减为 37 款**（19 聊天 + 18 视频，Qwen / Kimi / 图像 / 嵌入全部下架）；跑 DeepSeek Flash / GLM-5.3-Flash 仍可考虑，需要 Qwen / Kimi 改选 **OpenCode Go**；旗舰单模型月上限仍只给 `$10–17`，跑 GPT Astra / 高价 GPT-6 档不划算。
 - **首选风险**：Amazon Q Developer IDE 插件已停新注册、2027-04-30 停止支持；Pro 仍有标价，不能据此推定 IDE 插件对新用户开放，10.3 首选已调整为 Cline / Kiro。
 - **长期可薅**：火山方舟 `kimi-k3.1-pro` 5 折抵扣（至 2027-01-31）；腾讯云 TokenHub 按量 5 折（至 12/31）；百度千帆双十二新客 5 折 / 老客首续 6 折（至 12/21）；智谱 GLM-5.3-Flash 抵扣 5 折（至 12/24）；Wafer Serverless Flash 1017 直连 `$0.13 / $0.50`（cached `$0.008`，默认 ZDR）。
@@ -679,6 +685,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 | 厂商 | 变化 | 生效 |
 | :--- | :--- | :--- |
+| **Amazon AWS（re:Invent 2026）** | 发布开源权重前沿推理/编码模型 **Amazon Ergo**（1.1T/55B MoE，1M 上下文，Bedrock `$1/$3`、缓存 `$0.03`、400+ tok/s）+ **Bedrock Gateway** 预算管控；**AWS Kiro** 首升 Pro 赠当月剩余免费 + 500 trial credits | 12/01 官宣上线 |
 | **Grok Build（原 Cursor）** | 品牌统一为 Grok Build；12/07 起集成提及由 `@Cursor` 改用 `@Build` | 11/30 官宣 / 12/07 生效 |
 | **阿里云百炼** | [预览折扣结束](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)；`qwen4-max-preview` 仍可调用，转至 `qwen4-max` 并按正式版标准价计费 | 11/25 10:00（北京时间） |
 | **OpenAI** | ChatGPT **与 Codex 共享额度**（Plus/Pro/Business），按 token 计量；Instant 聊天不占额度；免费层不受影响 | 2026 年 12 月起 |
@@ -819,7 +826,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 11.30 | 推理云 | Cerebras / Novita 去 Llama 锚点；Nebius 改名 Nemotron 3.5；Hyperbolic GPU 价更新；Parasail 公开 serverless 价 |
 | 12.01 | OpenKodo | Pro 接口并发更新为 **40**（与官网一致）；`deepseek-v4.1-flash-1017` `offpeak_*` 清零；新手指南取消体验金 |
 | 12.01 | Google / 11-30 窗口收官 | Gemini 4 Argon API 恢复 **$4 / $20**（50% 返积分结束）；Cursor 统一更名为 **Grok Build**；11/30 多家黑五/网一窗口到期归档 |
-| 12.02 | OpenKodo | 接口 `12-01 17:09Z` 目录大精简 **68 → 37 款**（聊天 29→19、视频 33→18、图像 4→0、嵌入 2→0）；下架全部 Qwen/Kimi；`glm-5.3-flashx` 上调至 0.3944/1.3803 |
-| 12.02 | 12-01 窗口收官 | HiAPI（15:59 北京，官网标已结束）、Magnific（08:00 CET）、ElevenLabs 首月试用结束；PR #5 同步 Wafer/Vercel Token Pass/Cloudflare 日志边界/Claude 点数 12 个月到期 |
+| 12.02 | OpenKodo | 接口 `12-01 17:09Z` 目录大精简 **68 → 37 款**（聊天 29→19、视频 33→18、图像 4→0、嵌入 2→0）；下架全部 Qwen/Kimi；`glm-5.3-flashx` 上调至 0.3944/1.3803（`23:15Z` 复核无再变） |
+| 12.02 | 12-01 窗口收官 | HiAPI（15:59 北京，官网标已结束）、Magnific（08:00 CET）、ElevenLabs 首月试用、AppSumo（北京 12/02 02:00）结束；PR #5 同步 Wafer/Vercel Token Pass/Cloudflare 日志边界/Claude 点数 12 个月到期 |
+| 12.02 | Amazon AWS / 12 月新优惠 | 收录 **Amazon Ergo**（re:Invent 2026 1.1T/55B 开源权重 MoE，Bedrock `$1/$3`、缓存 `$0.03`、400+ tok/s）、**Bedrock Gateway**、**AWS Kiro** 完整档位与首升送 500 trial credits，以及 **TypingMind** BYOK 买断折扣 |
 
 </details>
