@@ -9,7 +9,7 @@
 [![Models](https://img.shields.io/badge/在售模型-37%20款-16a34a?style=flat-square)](#1-聊天模型19-款)
 [![Concurrency](https://img.shields.io/badge/并发配额-Go%2020%20%2F%20Pro%2040-7c3aed?style=flat-square)](#5-更新与巡检提示)
 
-[🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 专节](./AI_PRICING_MASTER.md#29-openkodoopenkododev全模型订阅按官方刊例价扣额度)
+[🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 专节](./AI_PRICING_MASTER.md#29-openkodoopenkododev全模型订阅按官方刊例价扣额度-80--40)
 
 ---
 

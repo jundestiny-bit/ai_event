@@ -30,7 +30,7 @@
 
 | 文档 | 最后复核 | 核心内容 |
 | :--- | :---: | :--- |
-| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-02` | **主总纲**：本轮变更入口 · 9 家订阅制 Coding Plan · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
+| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-02` | **主总纲**：本轮变更入口 · **13 家订阅制 Coding Plan（5 维度 100 分制评分 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
 | **[📝 changelog.md](./changelog.md)** | `2026-12-02` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
 | **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-02` | **附录 A**：OpenKodo **37 款**全量模型价目表（19 聊天 / 18 视频，图像与嵌入已于 12/01 清零），直取公开接口 `api/public/plans` |
 
@@ -42,7 +42,7 @@
 | :--- | :--- |
 | **只看本期变了什么** | [changelog.md · 2026-12-02 复核](./changelog.md#2026-12-02-复核)（带复核时间，只列真实变动） |
 | **只想看结论 / 值不值得买** | [总纲 · 一、快速结论（TL;DR）](./AI_PRICING_MASTER.md#一快速结论tldr) + [10.5 选型结论](./AI_PRICING_MASTER.md#105-选型结论--一句话判断1202) |
-| **查 9 家 Coding Plan 横向对比** | [总纲 · 二、订阅制 Coding Plan](./AI_PRICING_MASTER.md#二订阅制-coding-plan9-家) · [2.10 横向推荐总表](./AI_PRICING_MASTER.md#210-订阅制横向推荐总表) |
+| **查 13 家 Coding Plan 评分与对比** | [总纲 · 二、订阅制 Coding Plan](./AI_PRICING_MASTER.md#二订阅制-coding-plan13-家) · [2.14 5 维度评分总表](./AI_PRICING_MASTER.md#214-订阅制横向推荐与-5-维度评分总表) · [10 秒决策树](./AI_PRICING_MASTER.md#101-横向选型订阅制) |
 | **查某个官方 / 中转 / 国内平台价格** | [三、编程工具](./AI_PRICING_MASTER.md#三编程工具--国内-coding-plan) · [四、大厂官方](./AI_PRICING_MASTER.md#四大厂官方订阅与-api) · [五、国内平台](./AI_PRICING_MASTER.md#五国内大模型平台) · [六、API 中转](./AI_PRICING_MASTER.md#六api-中转--聚合平台) |
 | **盯紧哪些活动今日 / 本周到期** | [总纲 · 9.1 今日截止与近期活跃窗口](./AI_PRICING_MASTER.md#91-今日截止与近期活跃窗口) |
 | **年付前查平台有没有「缩水黑历史」** | [总纲 · 附录 B：历史变更记录](./AI_PRICING_MASTER.md#附录-b历史变更记录) |
