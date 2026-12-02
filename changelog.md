@@ -24,6 +24,7 @@
 
 | 状态 | 平台 / 主题 | 本轮变动与官方口径 | 对选型与预算的影响 |
 | :---: | :--- | :--- | :--- |
+| ✅ | **OpenDesign Go（额度口径修正）** | [官方计费说明](https://open-design.ai/help/billing/)：Go 同时有 5 小时和 7 天用量窗口，常规 Flash 1017 最高 $10 / 5h、$30 / 7d，Flash Eco 最高 $18 / 5h、$55 / 7d；站内和 API 共用额度 | 原表只写 7 天窗口；比较短时集中用量时也要看 5 小时上限，不额外增加月额度 |
 | ⚠️ | **OpenKodo（接口实时精简 68 → 37）** | `api.openkodo.dev/api/public/plans` 最新模型更新时间 `2026-12-01T17:09:29Z`：在售总数 **68 → 37 款（-31）**。聊天 `29 → 19`（下架全部 5 款 Qwen、全部 3 款 Kimi、`deepseek-v4.1-flash-economy` 与 `MiniMax-M3.1-Flash`）；图像 `4 → 0`（全部下架）；嵌入 `2 → 0`（全部下架）；视频 `33 → 18`（下架全部 4 款 Seedance、全部 7 款 HappyHorse、全部 4 款 MiniMax-H3）。`glm-5.3-flashx` 涨价至 `0.3944 / 1.3803`（cache 读 `0.1124`）；单模型月上限由 8 档缩为 6 档（取消 `$33 / $22` 档）。Go/Pro 计划价格与并发（Go `20` / Pro `40`）不变 | 不再推荐用于 Qwen / Kimi / 图像 / 嵌入需求；仅余 5 家聊天厂商（GPT/GLM/MiniMax/DeepSeek/Hunyuan）与 3 家视频厂商（Vidu/Kling/Wan）；单价仅 `glm-5.3-flashx` 上调 |
 | 🔴 | **今日（12/02）截止窗口** | **AppSumo**（`12/01 12:00 CT` = 北京 **`12/02 02:00`** 即将收官）；**LinkModel**（`12/02 23:59 PST` = 北京 `12/03 15:59`，8 款模型降价 + Build Fund）；**Swarms Cloud**（`12/02 PT` 兑换截止，`SWARMSFLASH` `$15+$5`） | LinkModel 与 Swarms 今日为最后截止日，AppSumo 北京凌晨两点截止 |
 | ⚫ | **12/01 已结束活动结转** | **HiAPI** 官网标题已显式标出 **`（已结束）`**（`12/01 15:59` 北京截止，图像/视频/音频消费返利预计 `12/03` 到账）；**Magnific**（`12/01 08:00 CET` 已结束）；**ElevenLabs**（`12/01` 首月试用窗口收官） | 以上三家移入时间线「已结束归档」 |
