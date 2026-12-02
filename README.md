@@ -14,11 +14,12 @@
 </div>
 
 > [!IMPORTANT]
-> **当前窗口速报（`2026-12-02` 实时复核）**
-> - 🔴 **今日截止（12/02）**：**AppSumo**（12/01 `12:00 CT` = 北京 **`12/02 02:00`** 收官，10% off / Plus 19%）；**LinkModel**（**`12/02 23:59 PST`**，8 款模型降价 + Build Fund）；**Swarms Cloud** 兑换（**`12/02 PT`**，`SWARMSFLASH` `$15+$5`，免费 token 日已止）。
+> **当前窗口速报（`2026-12-02` 午后实时复核）**
+> - 🆕 **AWS re:Invent 2026 重磅上新（12/01 发布）**：**Amazon Ergo** 开源权重 MoE 推理/编码模型上线 Bedrock（1.1T/55B、1M 上下文、Trainium3 `400+ tok/s`，按量 **`$1.00 / $3.00`**、缓存 **`$0.03`**，权重同步开源至 Hugging Face）+ **Bedrock Gateway** 预算硬上限；**AWS Kiro** 永久免费 `50 credits/月` + 首升 Pro 赠当月剩余免费与 `500 trial credits`。另有 **TypingMind** BYOK 客户端买断优惠（官网 50% off / Cyber Week 码 `BLACKFRIDAY2026` 6 折约 `$79`）。
+> - 🔴 **今日截止（12/02）**：**LinkModel**（**`12/02 23:59 PST`**，8 款模型降价 + Build Fund）；**Swarms Cloud** 兑换（**`12/02 PT`**，`SWARMSFLASH` `$15+$5`，免费 token 日已止）。
 > - 🟡 **明日及本周截止（12/03–12/07）**：**CometAPI**（12/03 `05:00 UTC`）；**DeepAI** 官方码 `BLACKFRIDAY` 30% off（12/03 `23:59Z` / 北京 12/04 `07:59`）；**OpenDesign** 黑五（HTML 常量 `12/05 00:00` 北京，可见文案待核）；**Claude** 新购额外用量点数自 `12/07` 起通常 12 个月后到期；**Grok Build**（原 Cursor）`12/07` 起集成提及改用 `@Build`。
 > - ⚠️ **重大平台变动（12/02 接口实测）**：**OpenKodo 在售目录由 68 款大幅精简至 37 款**（19 聊天 + 18 视频，图像 4 款与嵌入 2 款全清零；下架全部 Qwen/Kimi、`deepseek-v4.1-flash-economy`、`MiniMax-M3.1-Flash` 及 15 款视频模型）；`glm-5.3-flashx` 上调至 `0.3944 / 1.3803`。另已同步 PR #5（Wafer Serverless 公开价、Vercel Token Pass `$30` 含 `$150`、Cloudflare 日志/Logpush 边界、阿里 `qwen4-max-preview` 旧 ID 自动路由正式版）。
-> - ⚫ **12/01 已截止（勿再按旧价预算）**：**HiAPI** 官网已标「已结束」（12/01 `15:59` 北京，图像/视频/音频消费返利预计 12/03 到账）；**Magnific**（12/01 `08:00 CET`）；**ElevenLabs** 首月试用；**Higgsfield**（12/01 `00:00Z`）；**Google Gemini 4 Argon API** 已恢复 `$4/$20`。
+> - ⚫ **12/01 – 12/02 02:00 已截止（勿再按旧价预算）**：**AppSumo**（北京 `12/02 02:00` 已收官）；**HiAPI** 官网已标「已结束」（12/01 `15:59` 北京，图像/视频/音频消费返利预计 12/03 到账）；**Magnific**（12/01 `08:00 CET`）；**ElevenLabs** 首月试用；**Higgsfield**（12/01 `00:00Z`）；**Google Gemini 4 Argon API** 已恢复 `$4/$20`。
 > - 🟢 **12 月中下旬仍活跃**：Anthropic 免费全量重置（`12/10 14:00 PT` 前领取）、百度千帆双 12（`12/21`）、智谱 GLM-5.3-Flash 5 折（`12/24`）、CodingPass 早鸟（`12/25`）、GitHub Copilot 付费方案 Fusion 30% off & OpenAI Fast mode 按标准计费 & APIXO & 腾讯云 TokenHub 5 折 & SCNet MaaS（`12/31`）。
 
 ---

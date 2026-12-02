@@ -20,14 +20,16 @@
 
 ## 2026-12-02 复核
 
-> 覆盖：OpenKodo 接口 `12/01 17:09Z` 目录大精简实时同步 · `12/01` 窗口到期结转 · 核心厂商 `12/02` 官网实测
+> 覆盖：AWS re:Invent 2026 新模型 **Amazon Ergo** 与 **AWS Kiro** 收录 · 12 月初新优惠排查 · OpenKodo 接口 `12/01 17:09Z` 精简 & `23:15Z` 复核 · `12/01–12/02 02:00` 窗口结转
 
 | 状态 | 平台 / 主题 | 本轮变动与官方口径 | 对选型与预算的影响 |
 | :---: | :--- | :--- | :--- |
+| 🆕 | **Amazon Ergo & Bedrock（re:Invent 2026）** | 12/01 AWS re:Invent 正式发布开源权重前沿推理/编码模型 **Amazon Ergo**（1.1T 总参 / 55B 激活 MoE，1M 上下文 / 128K 输出）：Bedrock 按量 **`$1.00` 输入 / `$0.03` 缓存输入 / `$3.00` 输出**（per 1M tokens），Trainium3 实测 **`400+ tok/s`**（另有 Trainium3SR Turbo 档），权重同步开源至 Hugging Face（支持 vLLM / SGLang / SageMaker）；同步收录 **Bedrock Gateway**（Okta/Entra ID 预算硬上限与智能路由）、**Amazon Nova**（Micro 约 `$0.035/$0.14`、Nova Act 约 `$4.75/agent-hour`）及 Standard / Flex / Priority / Batch（5 折）计费体系 | 补充 1M 长上下文开源权重高性价比选项（`$1/$3` + `$0.03` 缓存）与官方预算管控能力 |
+| 🟢 | **AWS Kiro & TypingMind（12 月新福利）** | [kiro.dev/pricing](https://kiro.dev/pricing/) 实测收录 **AWS Kiro** 完整档位：永久免费 `$0`（**50 credits/月**，免绑卡）、Pro `$20`（1,000 credits）、Pro+ `$40`（2,000）、Pro Max `$100`（5,000）、Power `$200`（10,000）、Teams `$20/席·月`（500 共享 credits/席，加购 `$0.04/credit`），且**首升 Pro 赠当月剩余免费 + 500 trial credits（12 个月内有效）**；补录 **TypingMind**（纯 BYOK 客户端，官网现标买断 50% off / Cyber Week 码 `BLACKFRIDAY2026` 6 折约 `$79`，非 API token 折扣） | Amazon Q IDE 停新注册后新用户明确承接方案；TypingMind 仅适用于自带 API Key 的前端买断 |
 | ✅ | **OpenDesign Go（额度口径修正）** | [官方计费说明](https://open-design.ai/help/billing/)：Go 同时有 5 小时和 7 天用量窗口，常规 Flash 1017 最高 $10 / 5h、$30 / 7d，Flash Eco 最高 $18 / 5h、$55 / 7d；站内和 API 共用额度 | 原表只写 7 天窗口；比较短时集中用量时也要看 5 小时上限，不额外增加月额度 |
-| ⚠️ | **OpenKodo（接口实时精简 68 → 37）** | `api.openkodo.dev/api/public/plans` 最新模型更新时间 `2026-12-01T17:09:29Z`：在售总数 **68 → 37 款（-31）**。聊天 `29 → 19`（下架全部 5 款 Qwen、全部 3 款 Kimi、`deepseek-v4.1-flash-economy` 与 `MiniMax-M3.1-Flash`）；图像 `4 → 0`（全部下架）；嵌入 `2 → 0`（全部下架）；视频 `33 → 18`（下架全部 4 款 Seedance、全部 7 款 HappyHorse、全部 4 款 MiniMax-H3）。`glm-5.3-flashx` 涨价至 `0.3944 / 1.3803`（cache 读 `0.1124`）；单模型月上限由 8 档缩为 6 档（取消 `$33 / $22` 档）。Go/Pro 计划价格与并发（Go `20` / Pro `40`）不变 | 不再推荐用于 Qwen / Kimi / 图像 / 嵌入需求；仅余 5 家聊天厂商（GPT/GLM/MiniMax/DeepSeek/Hunyuan）与 3 家视频厂商（Vidu/Kling/Wan）；单价仅 `glm-5.3-flashx` 上调 |
-| 🔴 | **今日（12/02）截止窗口** | **AppSumo**（`12/01 12:00 CT` = 北京 **`12/02 02:00`** 即将收官）；**LinkModel**（`12/02 23:59 PST` = 北京 `12/03 15:59`，8 款模型降价 + Build Fund）；**Swarms Cloud**（`12/02 PT` 兑换截止，`SWARMSFLASH` `$15+$5`） | LinkModel 与 Swarms 今日为最后截止日，AppSumo 北京凌晨两点截止 |
-| ⚫ | **12/01 已结束活动结转** | **HiAPI** 官网标题已显式标出 **`（已结束）`**（`12/01 15:59` 北京截止，图像/视频/音频消费返利预计 `12/03` 到账）；**Magnific**（`12/01 08:00 CET` 已结束）；**ElevenLabs**（`12/01` 首月试用窗口收官） | 以上三家移入时间线「已结束归档」 |
+| ⚠️ | **OpenKodo（接口精简 68 → 37）** | `api.openkodo.dev/api/public/plans` 最新模型更新推进至 `2026-12-01T23:15:44Z`：在售总数 **68 → 37 款（-31）**。聊天 `29 → 19`（下架全部 5 款 Qwen、全部 3 款 Kimi、`deepseek-v4.1-flash-economy` 与 `MiniMax-M3.1-Flash`）；图像 `4 → 0`（全部下架）；嵌入 `2 → 0`（全部下架）；视频 `33 → 18`（下架全部 4 款 Seedance、全部 7 款 HappyHorse、全部 4 款 MiniMax-H3）。`glm-5.3-flashx` 涨价至 `0.3944 / 1.3803`（cache 读 `0.1124`）；单模型月上限由 8 档缩为 6 档（取消 `$33 / $22` 档）。Go/Pro 计划价格与并发（Go `20` / Pro `40`）不变 | 不再推荐用于 Qwen / Kimi / 图像 / 嵌入需求；仅余 5 家聊天厂商（GPT/GLM/MiniMax/DeepSeek/Hunyuan）与 3 家视频厂商（Vidu/Kling/Wan）；`23:15Z` 复核目录与单价无再变 |
+| 🔴 | **今日（12/02）截止窗口** | **LinkModel**（`12/02 23:59 PST` = 北京 `12/03 15:59`，8 款模型降价 + Build Fund）；**Swarms Cloud**（`12/02 PT` 兑换截止，`SWARMSFLASH` `$15+$5`） | LinkModel 与 Swarms 今日为最后截止日 |
+| ⚫ | **12/01 – 12/02 02:00 已结束结转** | **AppSumo**（`12/01 12:00 CT` = 北京 `12/02 02:00` 已收官）；**HiAPI** 官网标题已显式标出 **`（已结束）`**（`12/01 15:59` 北京截止，图像/视频/音频消费返利预计 `12/03` 到账）；**Magnific**（`12/01 08:00 CET` 已结束）；**ElevenLabs**（`12/01` 首月试用窗口收官） | 以上四家均已移入时间线「已结束归档」 |
 | 🔍 | **12/02 实时页面核验补充** | 实测 `deepai.org/pricing` 仍保留 `BLACKFRIDAY`（`data-ends=2026-12-03T23:59:00Z`）；`open-design.ai/pricing` 仍保留 HTML 常量 `blackFridayEnd="2026-12-05T00:00:00+08:00"`；`opencode.ai/pricing` 仍未渲染 Gemini 4 Argon 50% off；`linkmodel.ai` 与 `cometapi.com` 黑五专题页保持正常在线 | 维持 DeepAI 明日（12/03Z）截止、OpenDesign 可见文案待核、OpenCode 50% off 待核的严谨口径 |
 
 ---

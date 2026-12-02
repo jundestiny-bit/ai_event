@@ -5,7 +5,7 @@
 **基于 `openkodo.dev` 公开接口 `api/public/plans` 的全量模型定价、限额与倍率快照**
 
 [![Snapshot](https://img.shields.io/badge/快照日期-2026--12--02-2563eb?style=flat-square)](./openkodo-models.md)
-[![API Updated](https://img.shields.io/badge/接口更新-2026--12--01%2017%3A09Z-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
+[![API Updated](https://img.shields.io/badge/接口更新-2026--12--01%2023%3A15Z-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
 [![Models](https://img.shields.io/badge/在售模型-37%20款-16a34a?style=flat-square)](#1-聊天模型19-款)
 [![Concurrency](https://img.shields.io/badge/并发配额-Go%2020%20%2F%20Pro%2040-7c3aed?style=flat-square)](#5-更新与巡检提示)
 
@@ -107,7 +107,7 @@
 
 > [!TIP]
 > **2026-12-02 复核状态与巡检要点**
-> - **当前快照**：`2026-12-02`；Go 计划 `updated_at` = `2026-11-30T01:50:42Z`，Pro 计划 `updated_at` = `2026-11-30T16:34:16Z`，最新模型更新 = **`2026-12-01T17:09:29Z`**（`deepseek-v4.1-flash-1017`）。
+> - **当前快照**：`2026-12-02`；Go 计划 `updated_at` = `2026-11-30T01:50:42Z`，Pro 计划 `updated_at` = `2026-11-30T16:34:16Z`，最新模型更新 = **`2026-12-01T23:15:44Z`**（`deepseek-v4.1-flash-1017` / `glm-5.3` / `glm-5.3-flash`，37 款目录与单价无变化）。
 > - **12-02 目录大幅精简（68 → 37 款，-31）**：
 >   - **聊天（29 → 19）**：下架全系 Qwen（`qwen3.6-plus`、`qwen3.7-max`、`qwen3.7-plus`、`qwen3.8-flash`、`qwen3.8-max`）、全系 Kimi（`kimi-k2.7-code`、`kimi-k3`、`kimi-k3.1-pro`）、`deepseek-v4.1-flash-economy` 与 `MiniMax-M3.1-Flash`。
 >   - **单价上调**：`glm-5.3-flashx`（`2026-12-01T16:06:10Z`）输入/输出由 `0.37 / 1.25` 调为 **`0.3944 / 1.3803`**，cache 读由 `0.075` 调为 **`0.1124`**。
