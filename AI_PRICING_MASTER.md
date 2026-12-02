@@ -54,9 +54,11 @@
 
 ### 2.1 OpenDesign（open-design.ai）—「设计 Agent + 编码混合」⭐ 5★
 
-`复核 2026-12-01` · `计量：每月美元额度池，7 天窗口滚动重置，不结转` · `工作空间制（不限成员数 / 无席位费）`
+`复核 2026-12-02` · `计量：每月模型用量额度池，Go 同时受 5 小时 / 7 天窗口限制，不结转` · `工作空间制（不限成员数 / 无席位费）`
 
 仅支持升档 / 月转年，不可降档。官方页档位名义为 Go / **Go Plus** / **Go Pro** / **Go Max**（下文简写 Plus / Pro / Max）。
+
+- **Coding Plan 使用窗口**（[官方计费说明](https://open-design.ai/help/billing/) · [额度与重置规则](https://open-design.ai/model-credits/)）：Go 的常规 **DeepSeek V4.1 Flash 1017** 最高 **$10 / 5h、$30 / 7d**；**Flash Eco** 最高 **$18 / 5h、$55 / 7d**。两者是共享池内按模型折算的用量上限，不是可叠加的赠金；OpenDesign 站内与 API 共用额度和窗口。新订阅的 7 天窗口从订阅时刻起算。Plus / Pro / Max 的 Coding Plan 仅有 7 天窗口，Top Model Credits 不受这两个窗口限制。
 
 | 档位 | 月付 | 首月 | 年付 | 总额度 | 构成 | 并发 |
 | :--- | ---: | ---: | ---: | ---: | :--- | ---: |
