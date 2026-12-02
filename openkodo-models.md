@@ -6,7 +6,7 @@
 
 [![Snapshot](https://img.shields.io/badge/快照日期-2026--12--02-2563eb?style=flat-square)](./openkodo-models.md)
 [![API Updated](https://img.shields.io/badge/接口更新-2026--12--01%2023%3A15Z-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
-[![Models](https://img.shields.io/badge/在售模型-37%20款-16a34a?style=flat-square)](#1-聊天模型19-款)
+[![Models](https://img.shields.io/badge/接口快照模型-37%20款-16a34a?style=flat-square)](#1-聊天模型19-款)
 [![Concurrency](https://img.shields.io/badge/并发配额-Go%2020%20%2F%20Pro%2040-7c3aed?style=flat-square)](#5-更新与巡检提示)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 专节](./AI_PRICING_MASTER.md#29-openkodoopenkododev全模型订阅按官方刊例价扣额度-80--40)
@@ -19,10 +19,11 @@
 
 > [!NOTE]
 > **数据源与口径说明**
-> - **数据来源**：[`https://api.openkodo.dev/api/public/plans`](https://api.openkodo.dev/api/public/plans)（官网定价页直连的公开接口；页面表格为 JS 渲染，数值一律以接口为准）。
+> - **数据来源**：[`https://api.openkodo.dev/api/public/plans`](https://api.openkodo.dev/api/public/plans)（下表保留 12/01 `23:15Z` 复核的 37 款接口快照）。
+> - **12/02 官网补充**：[官网模型目录](https://openkodo.dev/models)已列 **38 款（20 聊天 + 18 视频）**，重新列出的 `deepseek-v4.1-flash-economy` 输入 / 输出标准价 $0.12 / $0.48、峰时价 $0.24 / $0.96（每百万 token），[Go 定价表](https://openkodo.dev/pricing)列其单模型月上限 $100，仍受 Go 共享额度约束。新版接口与实际调用未核验，未并入下表。
 > - **计划级配额**：Go `$9.9/月`（`$99/年` · 月度池 `$100` · 5h `$25` / 70,000 次 · 周 `$50` · **并发 20** · 150 RPM · 3 Key）；Pro `$19.9/月`（`$199/年` · 月度池 `$250` · 5h `$50` / 140,000 次 · 周 `$100` · **并发 40（官网与接口一致）** · 300 RPM · 6 Key）。
 > - **计价字段**：表内聊天输入/输出与 cache 读/写取 API 基准字段（`*_price_micros_per_mtok`）；视频取 `per_second_micros` / `per_second_tiers`。`—` 表示接口值为 `0` 或不单独收费。
-> - **峰谷价字段（12-01 / 12-02 复核）**：当前聊天模型仅 `deepseek-v4-pro-0813`（`0.66 / 1.98`，cache 读 `0.022`）与 `hy4-flash`（`0.18 / 0.72`，cache 读 `0.004`）保留非零 `offpeak_*` 字段（`deepseek-v4.1-flash-1017` 的 `offpeak_*` 已于 11-30 15:17Z 清零，`deepseek-v4.1-flash-economy` 已下架）。接口仍未返回峰谷时段定义（此前工作日 `UTC 01:00–04:00`、`06:00–10:00` 仅作历史参考 / 🔍 待核）。
+> - **峰谷价字段（12-01 / 12-02 复核）**：本接口快照中只有 `deepseek-v4-pro-0813`（`0.66 / 1.98`，cache 读 `0.022`）与 `hy4-flash`（`0.18 / 0.72`，cache 读 `0.004`）保留非零 `offpeak_*` 字段（`deepseek-v4.1-flash-1017` 的 `offpeak_*` 已于 11-30 15:17Z 清零，`deepseek-v4.1-flash-economy` 不在此接口快照）。接口仍未返回峰谷时段定义（此前工作日 `UTC 01:00–04:00`、`06:00–10:00` 仅作历史参考 / 🔍 待核）。
 > - **长上下文**：GPT 8 款模型的 `high_rate_threshold_tokens` 为 `272,000`，超过阈值按 `high_*` 字段计价，下表展示基准价。
 > - **单模型限额**：`Go 月上限` / `Go 5h 次` 均为 **Go** 档配额；Pro 档以 `model_limits_detail.pro` 为准——除 `hy4` 为 **×2.5**（`$150` / `6,000 次`）外，其余模型均为 **×2**。
 > - **目录构成（`2026-12-02` 快照）**：共计 **37 款** = `19` 聊天 + `18` 视频（原 4 款图像与 2 款嵌入模型已于 `2026-12-01` 接口更新中全部下架）。
@@ -107,7 +108,7 @@
 
 > [!TIP]
 > **2026-12-02 复核状态与巡检要点**
-> - **当前快照**：`2026-12-02`；Go 计划 `updated_at` = `2026-11-30T01:50:42Z`，Pro 计划 `updated_at` = `2026-11-30T16:34:16Z`，最新模型更新 = **`2026-12-01T23:15:44Z`**（`deepseek-v4.1-flash-1017` / `glm-5.3` / `glm-5.3-flash`，37 款目录与单价无变化）。
+> - **接口快照**：`2026-12-02`；Go 计划 `updated_at` = `2026-11-30T01:50:42Z`，Pro 计划 `updated_at` = `2026-11-30T16:34:16Z`，最新模型更新 = **`2026-12-01T23:15:44Z`**（`deepseek-v4.1-flash-1017` / `glm-5.3` / `glm-5.3-flash`，当次复核 37 款目录与单价无变化）。
 > - **12-02 目录大幅精简（68 → 37 款，-31）**：
 >   - **聊天（29 → 19）**：下架全系 Qwen（`qwen3.6-plus`、`qwen3.7-max`、`qwen3.7-plus`、`qwen3.8-flash`、`qwen3.8-max`）、全系 Kimi（`kimi-k2.7-code`、`kimi-k3`、`kimi-k3.1-pro`）、`deepseek-v4.1-flash-economy` 与 `MiniMax-M3.1-Flash`。
 >   - **单价上调**：`glm-5.3-flashx`（`2026-12-01T16:06:10Z`）输入/输出由 `0.37 / 1.25` 调为 **`0.3944 / 1.3803`**，cache 读由 `0.075` 调为 **`0.1124`**。

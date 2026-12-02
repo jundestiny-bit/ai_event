@@ -9,7 +9,7 @@
 [![Window](https://img.shields.io/badge/当前窗口-12月初收尾%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
 [![PRs Welcome](https://img.shields.io/badge/社区纠错-PRs%20Welcome-ea580c?style=for-the-badge)](https://github.com/jundestiny-bit/ai_event/pulls)
 
-[📘 2026 总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [📋 OpenKodo 37 款价目](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线) · [🛡️ 避坑与风控](./AI_PRICING_MASTER.md#十一风险与核实建议)
+[📘 2026 总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [📋 OpenKodo 接口价目快照](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线) · [🛡️ 避坑与风控](./AI_PRICING_MASTER.md#十一风险与核实建议)
 
 </div>
 
@@ -18,7 +18,7 @@
 > - 🆕 **AWS re:Invent 2026 重磅上新（12/01 发布）**：**Amazon Ergo** 开源权重 MoE 推理/编码模型上线 Bedrock（1.1T/55B、1M 上下文、Trainium3 `400+ tok/s`，按量 **`$1.00 / $3.00`**、缓存 **`$0.03`**，权重同步开源至 Hugging Face）+ **Bedrock Gateway** 预算硬上限；**AWS Kiro** 永久免费 `50 credits/月` + 首升 Pro 赠当月剩余免费与 `500 trial credits`。另有 **TypingMind** BYOK 客户端买断优惠（官网 50% off / Cyber Week 码 `BLACKFRIDAY2026` 6 折约 `$79`）。
 > - 🔴 **今日截止（12/02）**：**LinkModel**（**`12/02 23:59 PST`**，8 款模型降价 + Build Fund）；**Swarms Cloud** 兑换（**`12/02 PT`**，`SWARMSFLASH` `$15+$5`，免费 token 日已止）。
 > - 🟡 **明日及本周截止（12/03–12/07）**：**CometAPI**（12/03 `05:00 UTC`）；**DeepAI** 官方码 `BLACKFRIDAY` 30% off（12/03 `23:59Z` / 北京 12/04 `07:59`）；**OpenDesign** 黑五（HTML 常量 `12/05 00:00` 北京，可见文案待核）；**Claude** 新购额外用量点数自 `12/07` 起通常 12 个月后到期；**Grok Build**（原 Cursor）`12/07` 起集成提及改用 `@Build`。
-> - ⚠️ **重大平台变动（12/02 接口实测）**：**OpenKodo 在售目录由 68 款大幅精简至 37 款**（19 聊天 + 18 视频，图像 4 款与嵌入 2 款全清零；下架全部 Qwen/Kimi、`deepseek-v4.1-flash-economy`、`MiniMax-M3.1-Flash` 及 15 款视频模型）；`glm-5.3-flashx` 上调至 `0.3944 / 1.3803`。另已同步 PR #5（Wafer Serverless 公开价、Vercel Token Pass `$30` 含 `$150`、Cloudflare 日志/Logpush 边界、阿里 `qwen4-max-preview` 旧 ID 自动路由正式版）。
+> - ⚠️ **重大平台变动（12/02 复核）**：OpenKodo 12/01 `23:15Z` 接口快照从 68 款缩至 **37 款**；12/02 [官网目录](https://openkodo.dev/models)已列 **38 款**（20 聊天 + 18 视频），补回 `deepseek-v4.1-flash-economy`，新版接口与实际调用未核验。 另已同步 PR #5（Wafer Serverless 公开价、Vercel Token Pass `$30` 含 `$150`、Cloudflare 日志/Logpush 边界、阿里 `qwen4-max-preview` 旧 ID 自动路由正式版）。
 > - ⚫ **12/01 – 12/02 02:00 已截止（勿再按旧价预算）**：**AppSumo**（北京 `12/02 02:00` 已收官）；**HiAPI** 官网已标「已结束」（12/01 `15:59` 北京，图像/视频/音频消费返利预计 12/03 到账）；**Magnific**（12/01 `08:00 CET`）；**ElevenLabs** 首月试用；**Higgsfield**（12/01 `00:00Z`）；**Google Gemini 4 Argon API** 已恢复 `$4/$20`。
 > - 🟢 **12 月中下旬仍活跃**：Anthropic 免费全量重置（`12/10 14:00 PT` 前领取）、百度千帆双 12（`12/21`）、智谱 GLM-5.3-Flash 5 折（`12/24`）、CodingPass 早鸟（`12/25`）、GitHub Copilot 付费方案 Fusion 30% off & OpenAI Fast mode 按标准计费 & APIXO & 腾讯云 TokenHub 5 折 & SCNet MaaS（`12/31`）。
 
@@ -32,7 +32,7 @@
 | :--- | :---: | :--- |
 | **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-02` | **主总纲**：本轮变更入口 · **13 家订阅制 Coding Plan（5 维度 100 分制评分 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
 | **[📝 changelog.md](./changelog.md)** | `2026-12-02` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
-| **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-02` | **附录 A**：OpenKodo **37 款**全量模型价目表（19 聊天 / 18 视频，图像与嵌入已于 12/01 清零），直取公开接口 `api/public/plans` |
+| **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-02` | **附录 A**：OpenKodo **37 款接口价格快照**（19 聊天 / 18 视频），附 12/02 官网目录 38 款的差异 |
 
 ---
 
