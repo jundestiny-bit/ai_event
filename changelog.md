@@ -4,8 +4,8 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--02-2563eb?style=flat-square)](./changelog.md)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-PR%20%231~%235%20+%2012%2F02%20实测-16a34a?style=flat-square)](#2026-12-02-复核)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--03-2563eb?style=flat-square)](./changelog.md)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-PR%20%231~%235%20%2B%2012%2F03%20抽查-16a34a?style=flat-square)](#review-2026-12-03)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -15,6 +15,29 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="review-2026-12-03"></a>
+
+## 2026-12-03 复核（OpenKodo 与指定官方来源）
+
+> 本轮抽查 OpenKodo 与指定官方来源，并按指定提交同步 `ai-subscription` README 中与评分 / 排序、OpenKodo 相关的内容；其他供应商内容及上游详表未全面核验。当前 API 返回结构、官网模型行数与价格字段可能不同步，不能视为全量价格复核。
+
+| 状态 | 平台 / 主题 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| ⚠️ | **OpenKodo API 目录** | 本条保存的是 12/03 较早一次观察：API 曾返回 **36 款（18 chat + 18 video）**，`plans` 为 Go `$9.90/月`、Pro `$19.90/月`；Go `updated_at=2026-12-03T00:13:21.19768Z`，Pro `2026-11-30T16:34:16.954129Z`，模型最新 `2026-12-02T15:00:59.381437Z`。当时 `/models` HTML 表格也曾计得 36 行；该次抓取精确时分未记录。 | 12/01 的 37 款表及这次较早的 36 款记录均作为历史快照；截至下方 02:44Z 新读，API 与网页目录有差异。 |
+| ⚠️ | **OpenKodo API / 官网目录差异（12/03 02:44 UTC 复核）** | API `https://api.openkodo.dev/api/public/plans` 两次读取：`02:44:52–02:44:53 UTC` 与 `02:44:53–02:44:54 UTC`，均为 **32 款（14 chat + 18 video）**；两次 `model_limits={}`、`model_limits_detail={}`，计划档位相同。官网 [`/models`](https://openkodo.dev/models) 于 `02:44:54–02:44:55 UTC` 抓取的 HTML 有 **36 个唯一模型行**。官网有、两次 API 均无：`glm-5.2`、`MiniMax-M2.7`、`MiniMax-M2.7-highspeed`、`MiniMax-M3`。 | 保留更早 12/03 记录的 API 36 款快照；本次仅记录响应差异，不据此断言四款模型已下线。API 目录和网页行数应按各自来源及观察时间引用。 |
+| ⚠️ | **OpenKodo 价格字段差异** | `deepseek-v4.1-flash-economy` API 字段为标准 `$0.24/$0.96`、offpeak `$0.12/$0.48`（每百万 token，模型 `updated_at=2026-12-02T05:50:11Z`）；12/02 官网目录曾记录标准 `$0.12/$0.48`、峰时 `$0.24/$0.96`。两者对标准/峰时标注相反；API 未提供峰谷时段定义，本轮未能调和。`glm-5.3-flashx` API 当前为 `$0.394366/$1.380282`、cache `$0.112394`，对应 12/01 `16:06:10Z` 更新。 | 不将接口字段当作当前完整目录，也不把 offpeak 自动换算成可执行时段；采购前需以实际结算/服务说明确认。 |
+| ✅ | **OpenAI ChatGPT Business** | [官方帮助页](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)现列：新建工作区窗口为 `2026-11-23` 至 `2026-12-07`；符合条件的 Standard / Premium 席位在 Work / Codex 获双倍每周内含额度至 `12/31`（Standard 仍受 5 小时限额）；Fast mode 支持模型按 Standard 速度额度计用至 `12/31`，适用 Standard / Premium。 | 基线原记新建窗口 `11/30` 截止，已按官方当前条款修正；现有/重启工作区不适用双倍周额度。 |
+| ✅ | **Google Gemini API** | [官方价格页](https://ai.google.dev/gemini-api/docs/pricing)列 Gemini 4 Argon Standard `$4/$20`（每百万 token；隐式缓存 `$0.20`），并公告自 `2026-12-15` 起 `gemini-4-argon` 将不再可在 AI Studio 选择，API 请求自动路由到 Gemini 4 Carbon、按 Carbon 价格计费；未将 Carbon 费率等同 Argon 当前 `$4/$20`。 | 12/01 起恢复 `$4/$20` 的现有记录补上 Argon 迁移截止；未改写 11/30 已结束的返积分活动。 |
+| ✅ | **腾讯云 TokenHub** | [官方模型价格文档](https://cloud.tencent.com/document/product/1823/130055)（页面标注更新时间未作为本次核验依据）写明 Hy4 调用费用按目录价 50% 结算至 `2026-12-31 23:59:59`（北京时间）；Hy4 Flash 折扣则已于 `11/30 12:00` 结束。 | 补足 Hy4 活动截止，区分已过期的 Hy4 Flash 优惠。 |
+| ✅ | **DigitalOcean GPU Droplets** | [官方 GPU 定价页](https://www.digitalocean.com/pricing/gpu-droplets)列 NVIDIA HGX H100 12 个月预留价 `$3.26/GPU/hour`，on-demand `$4.41/GPU/hour`。 | 修正此前笼统写作“12 月 reserved `$1.91`”的当前价表述；`$1.91` 未在本次页面复核，保留为待核历史值，不当作现价。 |
+| ✅ | **Deepgram Flux TTS** | [官方定价页](https://deepgram.com/pricing)列 Flux TTS `$0.045/1,000` 字符，并写明 Flux TTS 消费每 `$1` 赠 `$1` credits、每个合格项目最多 `$500`、至 `2026-12-31`；[活动条款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)限定为符合条件的 Pay-As-You-Go / Growth 项目中使用付费 credits 的 Flux TTS 用量（Enterprise 项目不适用）。 | 区分常规单价与限时赠额；其它 Deepgram 价格本轮未复核。 |
+| ✅ | **OpenKodo（上游 ai-subscription 9ac8ca5d 对照）** | 指定上游 [README](https://github.com/jundestiny-bit/ai-subscription/blob/9ac8ca5bd37f2e1ae2cf76132903c043d1d96087/README.md)的 12/03 版写 OpenKodo 36 款、Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 回归、GPT 三款与价格下调、模型限额对象清空；较早一次 API 观察记录 36 款；截至 02:44Z 的两次新读均为 32 款，官网 `/models` 同时有 36 个行。相关 Claude 模型仍在 API 与官网目录，`model_limits` 与 `model_limits_detail` 均为空对象，官网 Pricing 文案写明共用额度池且无单模型 ceiling。 | API 当前仅返回 Go / Pro 套餐对象（Go `$9.90/月`、`$99/年` / 20 并发；Pro `$19.90/月`、`$199/年` / 40 并发）；官网 Pricing 同时列 Max `$99/月`、`$1,250` 额度，但该 Max 档未出现在 API `plans` 响应。页面/接口陈述已核，实际调用是否无任何模型级执行上限未做请求验证。 |
+| ✅ | **OpenKodo GPT / Claude 价格更新** | API 与官网模型表中 GPT 当前为 `gpt-6.1-terra` `$0.138889/$0.694444`、`gpt-6.2-sol` `$0.277778/$1.388889`、`gpt-6.2-astra` `$1.111111/$5.555556`；相较本库 12/01 历史表对应 `$1/$5`、`$2/$10`、`$8/$40` 已下调。Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 当前在目录，API 价格分别 `$8/$40`、`$4/$20`、`$2/$10`。 | 指定的较早上游基线 `9ac8ca5d` 自评 OpenKodo `86/4.3★`，并非官方评分；该基线与本次指定 compare 提交 `85b6834` 的评分不同。历史记录保留当时口径；当前上游自评分数及本库评分边界见本期 `85b6834` 条目。 |
+| ✅ | **ai-subscription 指定提交 `85b6834`** | 对照基线 `9ac8ca5` 的完整五文件 patch；本库四份范围文档同步 OpenKodo API `credit_multiplier` 字段及公式推导价说明、上游 README 的 OpenKodo `89/4.5★` 与 CodingPass `83/4.2★` 主观评分（本库评分不变），并将 OpenKodo 专节和摘要调整为共享池/倍率口径。API 当前 14 chat 的 multiplier 为 `1.2–4.3`；上游关于 MiniMax `1.0` 的说法与当前 API 样本分开。公式推导价不是账单实测。 | 不把上游评分当官方事实；API 目录/API plans 与官网 Max、模型网页目录按来源和观察时间分别列示。 |
+| ⚠️ | **OpenCode Go 上游目录/Argon 变更已独立复核** | 上游 patch 声称目录 `31→29`、移除 `GLM-5.2` 与 `Kimi K2.7 Code`，并将 Gemini 4 Argon Go/Go Plus 月限额 `$30/$120→$15/$60`（5h `142/566`）；OpenCode 官方 [Go 页面](https://opencode.ai/console/go)于 `2026-12-03T03:05:04Z` 独立复读，显示 **29 款**，Argon `$15/$60`、估算 `142/566` 次每 5h，目录不含 `GLM-5.2` 与 `Kimi K2.7 Code`，与上游 patch 说法一致。官方文档的 Argon 50% 优惠截止 `2026-11-30`；这与 03:05 页面额度分别记录，不推断折扣期间/价格机制。 | 本库先前记载的 **32 款、Argon `$30/$120`** 定位为 `2026-12-01` 历史观察，不再作为当前值。 |
 
 ---
 
@@ -47,7 +70,7 @@
 | :---: | :--- | :--- | :--- |
 | ✅ | **OpenKodo（接口实测 + PR #3）** | Pro 计划接口 `updated_at` 推进至 `2026-11-30T16:34:16Z`，`max_concurrency` 由 `20` 升为 **`40`**（5h `140,000` 次 / `300` RPM），与官网定价页一致；`deepseek-v4.1-flash-1017`（`15:17:28Z`）`offpeak_*` 字段清零，仅余 `deepseek-v4-pro-0813`、`deepseek-v4.1-flash-economy` 与 `hy4-flash` 保留非零谷价；[官方新手指南](https://openkodo.dev/docs/getting-started)写明新账号不再赠送体验额度，API 需订阅 Go/Pro | 消除 Pro 并发 `20/40` 分歧；无长期免费层，勿按免费体验金预算；68 款在售目录及基准价未变 |
 | ⚫ | **Google Gemini 4 Argon API** | 促销期 `$2/$10` 及消费 50% 返积分已于 **11/30 结束**；自 **12/01 起恢复标准价 `$4 / $20`**（per 1M tokens）；Google 计划页仍显示 AI Plus `$9.99/月·$99.99/年`、AI Pro `$19.99/月·$199.99/年`（`$99.99` 首年 Pro 仍 🔍 待核） | 按量调用成本自今日起翻倍；`Gemini 3.8/3.7/3.6 Flash` 50% 返积分仍继续至 12/31 |
-| ⚫ | **OpenAI ChatGPT Business（PR #1）** | `11/23–11/30` 新建工作区窗口**已于 11/30 截止**；此前窗口内新建并符合条件的 Standard/Premium 席位至 `12/31` 仍享 2× Work/Codex 每周额度；另有**独立 Fast mode 优惠**（至 `12/31`，支持模型按标准速度计用量，适用新建/现有/重激活工作区） | 12/01 起新开工作区不再享 2× 每周加量，但现有及新工作区仍可使用 Fast mode 按标准计费优惠至年底 |
+| ⚫ | **OpenAI ChatGPT Business（PR #1）** | `11/23–12/07` 新建工作区窗口（旧记录曾误记为 11/30 截止，该日期已更正）**；此前窗口内新建并符合条件的 Standard/Premium 席位至 `12/31` 仍享 2× Work/Codex 每周额度；另有**独立 Fast mode 优惠**（至 `12/31`，支持模型按标准速度计用量，适用新建/现有/重激活工作区） | 此历史判断已于 12/03 按官方条款更正：新建窗口至 12/07；Fast mode 条款独立适用至 12/31 |
 | ✅ | **Grok Build（原 Cursor，PR #3）** | [11/30 官宣](https://grok.com/news/cursor-is-now-grok-build)品牌统一为 **Grok Build**；**12/07 起** GitHub、Slack、Linear、Jira 等集成提及由 `@Cursor` 改用 `@Build`；CLI/API 调用 `agent` 保持可用 | 自动化流水线与 Bot 触发规则需在 12/07 前完成切换；X Subscription 价格仍 🔍 待核 |
 | ✅ | **Amazon Q Developer（PR #3）** | 解除「停售传闻」待核（#12）：并非整体停售，而是**分功能生命周期**——IDE 插件 `2026-05-15` 停新注册、`2027-04-30` 停支持；GitHub App `2026-11-18` 停新安装、`2027-01-30` 停支持 | 新团队勿再将 Amazon Q IDE 插件列为首选，10.3 编程助手首选调整为 **Cline / Kiro** |
 | ✅ | **Microsoft Azure 初创（PR #2）** | 解除额度门槛待核（#14）：[Microsoft for Startups](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application) 无投资方推荐码起步 `$200`、有推荐码 `$1,000`，最高 `$150K` Startup credits；`$350K` 为历史累计获赠免费 Azure credits 的申请资格上限 | 明确区分「可获额度上限 $150K」与「历史累计门槛 $350K」，避免预算误判 |
