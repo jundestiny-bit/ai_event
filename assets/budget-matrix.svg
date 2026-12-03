@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 516" width="100%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="1280" height="516" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="0" y="0" width="1280" height="70" rx="16" fill="#f8fafc"/>
+<rect x="0" y="54" width="1280" height="16" fill="#f8fafc"/>
+<line x1="0" y1="70" x2="1280" y2="70" stroke="#e2e8f0" stroke-width="1"/>
+<text x="28" y="32" font-size="20" font-weight="700" fill="#0f172a">💰 四档预算 × 全栈 AI 选型 Bento 速查矩阵</text>
+<text x="28" y="54" font-size="13" fill="#475569">覆盖 Coding Plan · 文本推理 · 语音 · 图像 · GPU · AI 网关 · 一图直达最优性价比与 ZDR 方案</text>
+<rect x="28" y="88" width="291" height="304" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+<text x="44" y="118" font-size="15" font-weight="700" fill="#065f46">🆓 $0 零成本白嫖</text>
+<line x1="42" y1="130" x2="305" y2="130" stroke="#10b981" stroke-opacity="0.3" stroke-width="1"/>
+<text x="44" y="152" font-size="11" font-weight="700" fill="#065f46" opacity="0.85">编码 / Agent</text>
+<text x="44" y="168" font-size="12.5" font-weight="600" fill="#0f172a">FreeBuff Free (30h/天)</text>
+<text x="44" y="190" font-size="12.5" font-weight="600" fill="#0f172a">AWS Kiro Free (50 credits/月)</text>
+<text x="44" y="212" font-size="11" font-weight="700" fill="#065f46" opacity="0.85">免费 API 池</text>
+<text x="44" y="228" font-size="12.5" font-weight="600" fill="#0f172a">OpenRouter (25+ 模型 50/天)</text>
+<text x="44" y="250" font-size="12.5" font-weight="600" fill="#0f172a">智谱 GLM-4.7-Flash / 硅基免费</text>
+<text x="44" y="272" font-size="11" font-weight="700" fill="#065f46" opacity="0.85">新客体验金</text>
+<text x="44" y="288" font-size="12.5" font-weight="600" fill="#0f172a">阿里百炼 (每模型 100 万)</text>
+<text x="44" y="310" font-size="12.5" font-weight="600" fill="#0f172a">Deepgram $200 / OVH $200</text>
+<rect x="339" y="88" width="291" height="304" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="1.2"/>
+<text x="355" y="118" font-size="15" font-weight="700" fill="#3730a3">💎 $0–$50/月 个人极客</text>
+<line x1="353" y1="130" x2="616" y2="130" stroke="#6366f1" stroke-opacity="0.3" stroke-width="1"/>
+<text x="355" y="152" font-size="11" font-weight="700" fill="#3730a3" opacity="0.85">高杠杆 Coding</text>
+<text x="355" y="168" font-size="12.5" font-weight="600" fill="#0f172a">OpenDesign Go ($10→$220)</text>
+<text x="355" y="190" font-size="12.5" font-weight="600" fill="#0f172a">OpenCode Go ($10) / Synthetic ($9)</text>
+<text x="355" y="212" font-size="11" font-weight="700" fill="#3730a3" opacity="0.85">超大开源流量</text>
+<text x="355" y="228" font-size="12.5" font-weight="600" fill="#0f172a">NanoGPT Pro ($12 · 60M/周)</text>
+<text x="355" y="250" font-size="11" font-weight="700" fill="#3730a3" opacity="0.85">超低价文本 API</text>
+<text x="355" y="266" font-size="12.5" font-weight="600" fill="#0f172a">DeepInfra Llama 8B ($0.02/$0.04)</text>
+<text x="355" y="288" font-size="11" font-weight="700" fill="#3730a3" opacity="0.85">语音 / 图像</text>
+<text x="355" y="304" font-size="12.5" font-weight="600" fill="#0f172a">Soniox ($0.10/hr) / FLUX ($0.003)</text>
+<text x="355" y="326" font-size="11" font-weight="700" fill="#3730a3" opacity="0.85">GPU 入门</text>
+<text x="355" y="342" font-size="12.5" font-weight="600" fill="#0f172a">RunPod 3090 ($0.22/hr)</text>
+<rect x="650" y="88" width="291" height="304" rx="12" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="1.2"/>
+<text x="666" y="118" font-size="15" font-weight="700" fill="#075985">🚀 $50–$200/月 进阶主力</text>
+<line x1="664" y1="130" x2="927" y2="130" stroke="#0ea5e9" stroke-opacity="0.3" stroke-width="1"/>
+<text x="666" y="152" font-size="11" font-weight="700" fill="#075985" opacity="0.85">Claude 旗舰</text>
+<text x="666" y="168" font-size="12.5" font-weight="600" fill="#0f172a">CodingPass Plus ($30 早鸟)</text>
+<text x="666" y="190" font-size="11" font-weight="700" fill="#075985" opacity="0.85">低延迟 / 长文</text>
+<text x="666" y="206" font-size="12.5" font-weight="600" fill="#0f172a">Amazon Ergo ($1/$3 · 400+ tok/s)</text>
+<text x="666" y="228" font-size="12.5" font-weight="600" fill="#0f172a">Cerebras / SambaNova / Baseten</text>
+<text x="666" y="250" font-size="11" font-weight="700" fill="#075985" opacity="0.85">语音识别</text>
+<text x="666" y="266" font-size="12.5" font-weight="600" fill="#0f172a">Deepgram ($0.0043/m) · AssemblyAI</text>
+<text x="666" y="288" font-size="11" font-weight="700" fill="#075985" opacity="0.85">图像 / GPU</text>
+<text x="666" y="304" font-size="12.5" font-weight="600" fill="#0f172a">BFL Klein / Lambda A100 ($1.99)</text>
+<text x="666" y="326" font-size="11" font-weight="700" fill="#075985" opacity="0.85">AI 网关</text>
+<text x="666" y="342" font-size="12.5" font-weight="600" fill="#0f172a">Vercel (0 markup) / Cloudflare</text>
+<rect x="961" y="88" width="291" height="304" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+<text x="977" y="118" font-size="15" font-weight="700" fill="#92400e">🏢 $200+/月 团队 &amp; ZDR</text>
+<line x1="975" y1="130" x2="1238" y2="130" stroke="#f59e0b" stroke-opacity="0.3" stroke-width="1"/>
+<text x="977" y="152" font-size="11" font-weight="700" fill="#92400e" opacity="0.85">多席位协作</text>
+<text x="977" y="168" font-size="12.5" font-weight="600" fill="#0f172a">OpenCode Teams ($20/人)</text>
+<text x="977" y="190" font-size="12.5" font-weight="600" fill="#0f172a">CodingPass Team ($200/5 席)</text>
+<text x="977" y="212" font-size="11" font-weight="700" fill="#92400e" opacity="0.85">隐私合规 ZDR</text>
+<text x="977" y="228" font-size="12.5" font-weight="600" fill="#0f172a">Wafer / Baseten / Modal / Scaleway</text>
+<text x="977" y="250" font-size="12.5" font-weight="600" fill="#0f172a">Chutes.ai TEE 硬件级隐私</text>
+<text x="977" y="272" font-size="11" font-weight="700" fill="#92400e" opacity="0.85">企业预算管控</text>
+<text x="977" y="288" font-size="12.5" font-weight="600" fill="#0f172a">AWS Bedrock Gateway / Vercel ZDR</text>
+<text x="977" y="310" font-size="11" font-weight="700" fill="#92400e" opacity="0.85">GPU 集群</text>
+<text x="977" y="326" font-size="12.5" font-weight="600" fill="#0f172a">RunPod / Modal H100 ($1.99–$3.95)</text>
+<rect x="28" y="408" width="1224" height="86" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+<text x="46" y="434" font-size="13.5" font-weight="700" fill="#991b1b">🛡️ 避坑红线（订阅 / 充值前必核）</text>
+<text x="46" y="458" font-size="12.5" fill="#7f1d1d">① OpenRouter 收 5.5% 手续费 · Swarms 单价加 15%   ② OpenCode 免费限自身客户端 (403)   ③ OpenKodo 12/03 API 为 32 款 (官网 36 行)</text>
+<text x="46" y="479" font-size="12.5" fill="#7f1d1d">④ DeepAI 高档编程额度几乎不涨（仅 Pro 轻度可用）   ⑤ Charm Hyper 已缩水 7×   ⑥ OpenAI / Anthropic / xAI 均无公开黑五优惠码</text>
+</svg>

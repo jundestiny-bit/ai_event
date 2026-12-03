@@ -23,6 +23,10 @@
 > - ⚫ **12/01 – 12/02 02:00 已截止（勿再按旧价预算）**：**AppSumo**（北京 `12/02 02:00` 已收官）；**HiAPI** 官网已标「已结束」（12/01 `15:59` 北京，图像/视频/音频消费返利预计 12/03 到账）；**Magnific**（12/01 `08:00 CET`）；**ElevenLabs** 首月试用；**Higgsfield**（12/01 `00:00Z`）；**Google Gemini 4 Argon API** 已恢复 `$4/$20`。
 > - 🟢 **12 月中下旬仍活跃**：Anthropic 免费全量重置（`12/10 14:00 PT` 前领取）、百度千帆双 12（`12/21`）、智谱 GLM-5.3-Flash 5 折（`12/24`）、CodingPass 早鸟（`12/25`）、GitHub Copilot 付费方案 Fusion 30% off & OpenAI Fast mode 按标准计费 & APIXO & 腾讯云 TokenHub 5 折 & SCNet MaaS（`12/31`）。
 
+### 🔥 12 月优惠窗口 & 截止雷达
+
+![12 月高性价比优惠窗口与截止雷达](./assets/deals-timeline.svg)
+
 ---
 
 ## 📂 文档索引
@@ -34,6 +38,10 @@
 | **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-03（指定来源抽查及 OpenKodo 更新）` | **主总纲**：本轮变更入口 · **13 家订阅制 Coding Plan（5 维度 100 分制评分 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
 | **[📝 changelog.md](./changelog.md)** | `2026-12-03（来源核验与上游对照）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
 | **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-03（目录与字段核查）` | **附录 A**：保留 12/01 的 37 款历史价格表，并记录 12/03 API 较早 36 款快照与 02:44Z 两次及 03:05:06Z 再读均为 32 款、官网 36 行及差异 |
+
+### 🏆 13 家 Coding Plan 5 维度评分 & 价格象限
+
+![13 家 Coding Plan 5 维度评分与价格象限](./assets/coding-plan-scores.svg)
 
 ---
 
@@ -48,6 +56,10 @@
 | **盯紧哪些活动今日 / 本周到期** | [总纲 · 9.1 今日截止与近期活跃窗口](./AI_PRICING_MASTER.md#91-今日截止与近期活跃窗口) |
 | **年付前查平台有没有「缩水黑历史」** | [总纲 · 附录 B：历史变更记录](./AI_PRICING_MASTER.md#附录-b历史变更记录) |
 | **查 OpenKodo 逐模型单价与 5h 上限** | [openkodo-models.md](./openkodo-models.md) |
+
+### 💰 四档预算 × 全栈 AI 选型与避坑红线
+
+![四档预算全栈 AI 选型与避坑红线](./assets/budget-matrix.svg)
 
 ---
 
