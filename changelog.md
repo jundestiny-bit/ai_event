@@ -44,6 +44,8 @@
 | ✅ | **Gemini Omni Flash** | [官方变更日志](https://ai.google.dev/gemini-api/docs/changelog)确认 12/03 起 1.1 旧 ID 自动路由至 [Gemini Omni 1.2 Flash](https://ai.google.dev/gemini-api/docs/pricing#gemini-omni-1.2-flash)；Standard 视频输出 $17.50 → $12.00 / 百万 token（720p 约 $0.10 → $0.07 / 秒）。 | 旧 ID 也按 1.2 费率结算；12/03 是迁移生效日，不是 1.2 首发。 |
 | ✅ | **Amazon Ergo 计费** | [Ergo 官方模型卡](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)明确 Standard / Flex / Batch 同价；有 Global 和 US Geo 跨区路由，无区内路由。 | 按推理配置选费率，不给 Ergo 套通用 Batch 五折。 |
 | ✅ | **CometAPI / LinkModel 截止口径** | [CometAPI](https://www.cometapi.com/campaigns/black-friday/) 12/03 05:00 UTC（北京 13:00）；[LinkModel](https://www.linkmodel.ai/blog/deepseek-v4-1-flash-vs-glm-5-3-flash) 12/02 23:59 PST，即 12/03 07:59 UTC（北京 15:59）。 | 统一首页、活动表和时间线，不把 PST 的 12/02 当作北京时间。 |
+| ✅ | **Perplexity Orchestrator 免费窗口** | [官方目录](https://docs.perplexity.ai/docs/orchestrator/models)确认 DeepSeek V4.1 Flash、GLM-5.3 Flash 的输入、输出及缓存读取免费至 12/15；[官方限额](https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers)为每组织每模型 100 万 token/分钟、500 万 token/小时，缓存输入计入。 | 不等同 Pro 订阅或 ZDR；DeepSeek 未确认是 1017。 |
+| ✅ | **CodingPass Go 单模型额度** | [官方额度表](https://codingpass.ai/usage-limits)列 Flash 1017 在 Go 的月 / 周 / 5h 上限为 $40 / $30 / $6.66，共享池仍为 $60 / $30 / $10；目录的 $125 对应 Plus。 | 单模型和共享窗口同时生效；周窗口从账单日开始。 |
 
 ---
 

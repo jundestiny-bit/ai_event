@@ -113,6 +113,8 @@
 
 用量 ≤5% 可全额退款；年付 = 10 倍月价（送 2 个月）。
 
+- **Go 的 Flash 1017 用量**：[官方目录](https://codingpass.ai/models)将 `deepseek-v4.1-flash` 标为 DeepSeek V4.1 Flash 1017；[额度表](https://codingpass.ai/usage-limits)列明 Go 此模型最多 **$40/月、$30/周、$6.66/5h**，仍受全模型共享 **$60/月、$30/周、$10/5h** 约束，两者不可叠加。目录示例 **$125/月** 对应 Plus。周窗口从账单日起每 7 天重置，最后一个不足 7 天的窗口于下个账单日结束；5h 窗口从首次请求起算。
+
 | 档位 | 早鸟月付 | 12.26 后 | 旗舰主打 | 旗舰月额度 | 模型数 | 并发 |
 | :--- | ---: | ---: | :--- | ---: | ---: | ---: |
 | **Go** | $10 | **$20** | Claude Sonnet 5.5 | $60（≈2,050 次） | 14 | 2 |
@@ -407,6 +409,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **Amazon Bedrock / AWS** | **🆕 Amazon Ergo（12/01 re:Invent 发布）**：开源权重 1.1T/55B MoE（1M 上下文 / 128K 输出）；[Ergo 官方模型卡](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)：Global `$1.00 / $0.03 / $3.00 / $1.25`，US Geo `$1.10 / $0.033 / $3.30 / $1.375`（每百万 token，依次为未缓存输入 / 缓存读取 / 输出 / 30 分钟缓存写入）；Trainium3 **400+ tok/s**（另有 Trainium3SR Turbo 档）；**Amazon Nova**（Micro 约 `$0.035/$0.14`、Lite/Premier、Nova Act 约 `$4.75/agent-hour`） | 12/01 上线（无黑五） | Ergo 仅支持 Global / US Geo 跨区推理，Standard / Flex / Batch 同价，不套用通用 Batch 折扣；权重同步开源至 Hugging Face（支持 vLLM / SGLang / SageMaker）；re:Invent 新增 **Bedrock Gateway**（Okta/Entra ID 预算硬上限与智能路由）及 AgentCore 成本可视化（内置评测降价 3–10×） |
 | **Microsoft Azure / AI Foundry** | [Microsoft for Startups](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application)：无投资方推荐码起步 **$200**，有推荐码起步 **$1,000**；符合条件的初创最高可获 **$150K Startup credits** | 无黑五 | 申请条件含历史累计获赠免费 Azure credits 不超过 **$350K**、尚未获 Series C 或更后轮融资（`✅ 待核 #14 已解除`） |
 | **Perplexity** | Pro 年付 $17/月（$200/年）+ 赠 $40 Computer credits | 无明确截止 | 属赠送额度非折扣 |
+| **Perplexity Orchestrator API** | [官方模型表](https://docs.perplexity.ai/docs/orchestrator/models)：`perplexity/deepseek-v4.1-flash` 与 `perplexity/glm-5.3-flash` 的输入、输出、缓存读取均为 **$0 / 百万 token** | 至 **2026-12-15**（具体截止时刻未公布） | [官方限额](https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers)：每组织、每模型各 **100 万 token/分钟、500 万 token/小时**，缓存输入计入；触限返回 429，不收费、不自动转付费。与消费端 Pro 订阅分开；DeepSeek 未确认 1017 检查点 |
 | **Poe（Quora）** | Basic $49.99/年（月付 $4.99/月） | 无黑五 | 仅常规年付差价 |
 | **Hugging Face** | 免费 $0.10/月 inference credit；PRO $9/月（20× credits、8× ZeroGPU） | 无黑五 | — |
 | **Together AI 新人层** | 注册赠约 $25 credits（`🔍 待核`）；部分 27B 模型免费托管 | 常年 | — |
