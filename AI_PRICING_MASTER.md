@@ -30,7 +30,7 @@
 
 ## 〇、本次变更（2026-12-03 部分官方来源复核与 OpenKodo 更新）
 
-> 本轮对 OpenKodo 及 OpenAI、Google Gemini API、腾讯云、DigitalOcean、Deepgram 的指定官方来源作 `2026-12-03` 抽查；其他条目沿用此前日期，未作本轮复核。详情见 **[changelog.md](./changelog.md#review-2026-12-03)**。历史记录继续保留。完整历史沉淀见文末 **[附录 B：历史变更记录](#附录-b历史变更记录)**。
+> 本轮对 OpenKodo 及 OpenAI、Google Gemini API、腾讯云、DigitalOcean、Deepgram、OpenCode、Z.ai、AWS 及指定活动页的官方来源作 `2026-12-03` 抽查；其他条目沿用此前日期，未作本轮复核。详情见 **[changelog.md](./changelog.md#review-2026-12-03)**。历史记录继续保留。完整历史沉淀见文末 **[附录 B：历史变更记录](#附录-b历史变更记录)**。
 
 ---
 
@@ -40,12 +40,12 @@
 
 | 维度 | 核心结论（基础信息截至 2026-12-02；部分来源 12/03 抽查） |
 | :--- | :--- |
-| **AWS re:Invent 2026 新模型与工具（12/01 发布）** | **Amazon Ergo** 开源权重 MoE 推理/编码模型上线 Bedrock（1.1T 总参 / 55B 激活、1M 上下文、Trainium3 `400+ tok/s`），按量 **`$1.00` 输入 / `$0.03` 缓存 / `$3.00` 输出**（per 1M tokens），权重同步开源至 Hugging Face；新增 **Bedrock Gateway** 预算硬上限与智能路由；**AWS Kiro** 提供永久免费 50 credits/月 + 首升 Pro 赠当月剩余免费及 500 trial credits（12 个月内有效）。 |
+| **AWS re:Invent 2026 新模型与工具（12/01 发布）** | **Amazon Ergo** 开源权重 MoE 推理/编码模型上线 Bedrock（1.1T 总参 / 55B 激活、1M 上下文、Trainium3 `400+ tok/s`），Global 跨区推理按量 **`$1.00` 输入 / `$0.03` 缓存 / `$3.00` 输出**（per 1M tokens，Standard / Flex / Batch 同价），权重同步开源至 Hugging Face；新增 **Bedrock Gateway** 预算硬上限与智能路由；**AWS Kiro** 提供永久免费 50 credits/月 + 首升 Pro 赠当月剩余免费及 500 trial credits（12 个月内有效）。 |
 | **大厂官方降价口径仍集中 Google（🔍 多数待核）** | Google 计划页现标 **AI Plus `$9.99/月 / $99.99/年`**、**AI Pro `$19.99/月 / $199.99/年`**；**AI Pro `$99.99` 首年黑五价未显示、待核**（`$99.99` 为 AI Plus 年付价）。老用户 11/20–26 抢先 `⚫ 已结束`，新用户窗口以结算页为准。 |
 | **OpenAI / Anthropic / xAI / Mistral 订阅不降价** | 无官方黑五订阅折扣。OpenAI [官方加量](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)：`11/23–12/07` 新建工作区窗口仍开放；符合条件的 Standard / Premium 席位至 `12/31` 仍享 **2 倍 Work / Codex 每周内含额度**；另有独立的 **Fast mode 优惠**（`🟢 至 12/31`，支持模型按标准速度计用量，适用新建/现有/重激活工作区）。Anthropic 自 `12/07` 起新购额外用量点数通常 12 个月后到期。 |
-| **API / 模型费用侧少数折扣延续至 12 月** | 付费 GitHub Copilot 方案使用 Fusion 模型费 **30% off**（`🟢 至 2026/12/31`，[官方说明](https://docs.github.com/en/copilot/concepts/models/copilot-fusion)）；Gemini 4 Argon API `$2/$10` + 50% 返积分 `⚫ 已于 11/30 结束`，**12/01 起已恢复 `$4/$20`**（Gemini 3.8/3.7/3.6 Flash 50% 返积分仍至 `12/31`）；OpenCode 官方文档记录 Argon 50% 优惠至 `11/30` 已结束；官网 Go 页于 `12/03 03:05:04Z` 列当前 Go/Go Plus 月额度 `$15/$60`；CometAPI 日常折扣改 **10%–20%**（`🟡 黑五至 12/03 05:00 UTC`）。 |
-| **第三方活动由 12/02 归档转入 12/03–12/07 截止窗口** | **HiAPI**（12/01 15:59 北京，返利 `12/03` 到账）与 **AppSumo**（12/02 `02:00` 北京）已结束；**LinkModel**（`12/02 23:59 PST`）与 **Swarms** 兑换（`12/02 PT`）已于 12/02 结束；**CometAPI** `BLACKFRIDAY` 已于 `12/03 05:00 UTC` 结束；**DeepAI** `BLACKFRIDAY` 将于 `12/03 23:59 UTC`（北京 `12/04 07:59`）结束。另有 **TypingMind** BYOK 客户端买断优惠（官网现标 50% off / Cyber Week 码 `BLACKFRIDAY2026` 6 折约 `$79`，非 API token 折扣）。 |
-| **Coding Plan 黑五加码 & 常年折扣** | OpenDesign 黑五截止 `12/05 00:00（北京）`（12/02 实测 HTML 常量仍在，可见文案仍 `🔍 待核`，年付首年折扣矛盾仍在）；Z.ai GLM Coding Plan 季付 8 折 / 年付 7 折 `✅ 官方确认`，GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度），API 仍待评估。 |
+| **API / 模型费用侧少数折扣延续至 12 月** | 付费 GitHub Copilot 方案使用 Fusion 模型费 **30% off**（`🟢 至 2026/12/31`，[官方说明](https://docs.github.com/en/copilot/concepts/models/copilot-fusion)）；Gemini 4 Argon API `$2/$10` + 50% 返积分 `⚫ 已于 11/30 结束`，**12/01 起已恢复 `$4/$20`**（Gemini 3.8/3.7/3.6 Flash 50% 返积分仍至 `12/31`）；OpenCode 官方文档记录 Argon 50% 优惠至 `11/30` 已结束；官网 Go 页于 `12/03 03:05:04Z` 列仅用 Gemini 4 Argon 时的 Go/Go Plus 月用量等价上限 `$15/$60`；CometAPI 日常折扣改 **10%–20%**（`黑五截止 12/03 05:00 UTC`）。 |
+| **第三方活动由 12/02 归档转入 12/03–12/07 截止窗口** | **HiAPI**（12/01 15:59 北京，返利 `12/03` 到账）与 **AppSumo**（12/02 `02:00` 北京）已结束；**Swarms** 兑换截止为 `12/02 PT`；[CometAPI](https://www.cometapi.com/campaigns/black-friday/) 黑五截止 `12/03 05:00 UTC`（北京 `13:00`），[LinkModel](https://www.linkmodel.ai/blog/deepseek-v4-1-flash-vs-glm-5-3-flash) 黑五截止 `12/03 07:59 UTC`（北京 `15:59`，即 `12/02 23:59 PST`）；**DeepAI** `BLACKFRIDAY` 将于 `12/03 23:59 UTC`（北京 `12/04 07:59`）结束。另有 **TypingMind** BYOK 客户端买断优惠（官网现标 50% off / Cyber Week 码 `BLACKFRIDAY2026` 6 折约 `$79`，非 API token 折扣）。 |
+| **Coding Plan 黑五加码 & 常年折扣** | OpenDesign 黑五截止 `12/05 00:00（北京）`（12/02 实测 HTML 常量仍在，可见文案仍 `🔍 待核`，年付首年折扣矛盾仍在）；Z.ai GLM Coding Plan 季付 8 折 / 年付 7 折 `✅ 官方确认`，GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度），[Z.ai 国际 API](https://docs.z.ai/guides/overview/pricing) GLM-5.4：`$1.40 / $0.26 / $4.40`（未缓存输入 / 缓存命中 / 输出，每百万 token），缓存存储限时免费；智谱国内 API 人民币价格待核。 |
 | **⚠️ OpenKodo 目录精简后官网补回 Flash Eco** | Go `$9.90/月`（年付 `$99`）/ Pro `$19.90/月`（年付 `$199`），并发 Go `20` / Pro `40`。12/03 较早 API / 官网快照曾各计 36 款；API 两次于 `02:44:52–02:44:54 UTC` 返回 **32 款**；`03:05:06Z` 再读仍为 **32 款**（14 chat + 18 video），官网于 `02:44:54–02:44:55 UTC` 仍有 36 行。四个只见于网页行的 ID：`glm-5.2`、`MiniMax-M2.7`、`MiniMax-M2.7-highspeed`、`MiniMax-M3`；不据此断言下线。12/02 官网 38 款、12/01 API 37 款和较早 12/03 的 36 款均保留为历史快照。API 与官网 `deepseek-v4.1-flash-economy` 标准/峰时价字段相反，见 [12/03 核查记录](./changelog.md#review-2026-12-03)。本轮未核完整实际调用与结算。 |
 | **国内平台转战双 12 与年终窗口** | 百度千帆闲时 2 折 `⚫ 11/30 已到期`、腾讯云 Token Plan 活动 1/4/5 `⚫ 11/30 12:00 已到期`、SCNet 客户端不限量 `⚫ 11/30 已到期`；当前活跃为千帆双十二新客 5 折 / 老客首续 6 折（`🟢 11/23–12/21`）、Mini ¥4.9 5 折（`🟢 至 12/31`）、腾讯云 TokenHub 按量 5 折（`🟢 至 12/31`）、SCNet MaaS（`🟢 至 12/31`）。 |
 
@@ -90,18 +90,18 @@
 
 ### 2.2 OpenCode Console Go（opencode.ai）—「最透明的额度矩阵」🥇 90 / 4.5★
 
-`复核：历史快照 2026-12-01；官方 Go 页面再核 2026-12-03T03:05:04Z` · `计量：每模型双轨「请求数 / 5 小时 + 月度美元上限」` · `支持 OpenCode / Claude Code / Codex / Pi / Hermes`
+`复核：历史快照 2026-12-01；官方 Go 页面再核 2026-12-03T03:05:04Z` · `计量：付费模型共享额度池；各模型美元值是仅使用该模型时的用量等价上限` · `支持 OpenCode / Claude Code / Codex / Pi / Hermes`
 
-5h = 月 20%、周 = 月 50%；超额可充值 + Extra Usage；限额后仍可用免费模型兜底。
+[Go 额度文档](https://opencode.ai/docs/console/go/#usage-limits)：5h 限额 = 月额度 20%，首次动用额度起算 5 小时；周限额 = 月额度 50%，每周一 `00:00 UTC` 重置；月额度在新付费周期重置。切换付费模型仍扣同一个池；触限后可用免费模型，或开启 Extra Usage 从 Console 余额继续使用。
 
 | 档位 | 月价 | 说明 |
 | :--- | ---: | :--- |
-| **Go** | $10 | 5h 限额 $12 / 周 $30 / 月 $60（12/01 历史观察） |
+| **Go** | $10 | 12/01 历史示例：仅使用月等价上限为 $60 的模型时，5h / 周 / 月分别等价于 $12 / $30 / $60，非全档通用美元额度 |
 | **Go Plus** | $40 | 价格 4 倍；各模型额度 2–4 倍不等（12/01 历史观察：17 行≈4×、6 行≈3×、5 行=2×） |
-| **Go Teams** | $20/人（2 席起） | 每成员各享 Go 限额，各模型月额度比 Go 高 $5 |
+| **Go Teams** | $20/人（2 席起） | 每位成员各有一个共享池；同一模型的月用量等价上限较 Go 高 $5 |
 
-- **关键额度（Go / Plus）**：DS-V4.1-Flash 43,300 次 / 5h（Plus 86,700）、月额度 **$100/$200**；Kimi K3 $15/$60；Qwen4 Max $15/$60；GLM-5.3 **$200/$400**；MiMo-V2.6-Flash 30,100 次 / 5h；LongCat 2.5（已转付费）5h 11,400/45,700、月 $60/$240。
-- **当前目录（2026-12-03T03:05:04Z）**：官网 Go 页面显示 **29 款**；Gemini 4 Argon 月上限 Go / Go Plus 为 **$15 / $60**，估算 **142 / 566 次每 5 小时**。`GLM-5.2`、`Kimi K2.7 Code` 当前不在目录中。页面问答说明触及 Go 限额后，可开启 Extra Usage 从余额继续使用。
+- **模型用量示例（Go / Plus；按单模型估算，不能相加）**：DS-V4.1-Flash 43,300 次 / 5h（Plus 86,700）、月额度 **$100/$200**；Kimi K3 $15/$60；Qwen4 Max $15/$60；GLM-5.3 **$200/$400**；MiMo-V2.6-Flash 30,100 次 / 5h；LongCat 2.5（已转付费）5h 11,400/45,700、月 $60/$240。
+- **当前目录（2026-12-03T03:05:04Z）**：官网 Go 页面显示 **29 款**；仅使用 Gemini 4 Argon 时，月等价上限 Go / Go Plus 为 **$15 / $60**，估算 **142 / 566 次每 5 小时**。`GLM-5.2`、`Kimi K2.7 Code` 当前不在目录中。页面问答说明触及 Go 限额后，可开启 Extra Usage 从余额继续使用。
 - ⚠️ 维护者实测：**有人发现缓存命中被人为干预**，重度依赖 Prompt Caching 的实际成本高于宣传价。
 - **历史观察**：12/01 曾记录 32 款及 Argon `$30/$120`；已被 12/03 03:05Z 的官方页面状态取代。官方文档记载的 50% 优惠窗口截至 2026-11-30，见本期 changelog；当前页面列出的额度与该历史文档分开陈述。
 
@@ -383,7 +383,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **Tabnine** | 未公开 | 定价页已跳转 Tricentis，需联系销售；不训练、不保留代码 |
 | **Cline** | **开源免费**，只付推理 credits | Enterprise 定制；BYOK，ZDR 取决于上游 |
 | **Sourcegraph Cody / Amp** | Enterprise 最低 $16K/年 | Amp Enterprise 强制 ZDR/MDR |
-| **Z.ai GLM Coding Plan** | **季付 8 折、年付 7 折（`✅ 官方确认`）**；Lite 年付 ≈$12.60/月（原 $18）；**GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度）** | 支持 20+ 工具；谷时（非周一至周五 14:00–18:00 UTC+8）半价积分；GLM-5.4 API 仍待评估 |
+| **Z.ai GLM Coding Plan** | **季付 8 折、年付 7 折（`✅ 官方确认`）**；Lite 年付 ≈$12.60/月（原 $18）；**GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度）** | 支持 20+ 工具；谷时（非周一至周五 14:00–18:00 UTC+8）半价积分；GLM-5.4 国际 API 已公布报价（见 §五），国内 API 人民币价格待核 |
 | **通义灵码 / Qoder CN** | 体验版 300 credits/月；Pro ¥59/月、Pro+ ¥169/月；企业 ¥99/席·月 | 常规定价 |
 | **文心快码 Comate** | 标准版**永久免费**；专业版 ¥59–100/月；旗舰 ¥299/月 | 常规定价 |
 | **腾讯 CodeBuddy** | 标准 ¥99（连续包月 ¥70）；高级 ¥199（¥140）；旗舰 ¥999（¥700）；SaaS ¥198/人·月 | 官网按连续包月 7 折列价 |
@@ -399,14 +399,14 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 厂商 | 活动 / 价格 | 时间窗口 | 限制 / 备注 |
 | :--- | :--- | :--- | :--- |
 | **Google（Gemini）** | 计划页显示：**AI Plus $9.99/月 / $99.99/年**、**AI Pro $19.99/月 / $199.99/年**；**AI Pro $99.99 首年黑五价未显示、🔍 待核**（$99.99 为 AI Plus 年付价，需在结算页确认） | 老用户 11/20–11/26 抢先 `⚫ 已结束`；新用户窗口以结算页为准 | Pro 含 5TB、Gemini 4 更高限额与 1M 上下文、Deep Research、NotebookLM、Colab、$10/月开发者额度；折扣以符合条件的美区账户为主 |
-| **Google（Gemini API）** | **现行标准价 `$4 / $20`**（per 1M tokens）；促销期 `$2/$10` 与净消费 50% 返积分已于 11/30 结束；Google 官方价格页明确：自 `2026-12-15` 起，`gemini-4-argon` 将不再可在 AI Studio 选择，API 请求自动路由到 Gemini 4 Carbon 并按 Carbon 费率计费（未将 Carbon 价格折算为 Argon 现价） | Gemini 4 Argon 促销 `⚫ 11/30 已结束`；`12/15` 起自动路由 Carbon；Gemini 3.8/3.7/3.6 Flash 50% 返积分 `🟢 至 12/31` | 仅特定型号参与返积分，Cyber Permissive 版不参与 |
+| **Google（Gemini API）** | **现行标准价 `$4 / $20`**（per 1M tokens）；促销期 `$2/$10` 与净消费 50% 返积分已于 11/30 结束；Google 官方价格页明确：自 `2026-12-15` 起，`gemini-4-argon` 将不再可在 AI Studio 选择，API 请求自动路由到 Gemini 4 Carbon 并按 Carbon 费率计费（未将 Carbon 价格折算为 Argon 现价） | Gemini 4 Argon 促销 `⚫ 11/30 已结束`；`12/15` 起自动路由 Carbon；Gemini 3.8/3.7/3.6 Flash 50% 返积分 `🟢 至 12/31` | 仅特定型号参与返积分，Cyber Permissive 版不参与；[官方变更日志](https://ai.google.dev/gemini-api/docs/changelog)：自 12/03 起，Omni 1.1 Flash 旧模型 ID 自动转至 [Gemini Omni 1.2 Flash](https://ai.google.dev/gemini-api/docs/pricing#gemini-omni-1.2-flash) 并按 1.2 定价；Standard 视频输出由 $17.50 降至 $12.00 / 百万 token（720p 约 $0.10 → $0.07 / 秒） |
 | **Google（Vertex AI）** | Batch ≈5 折；Prompt Caching 缓存输入 ≈75% off；年付 ≈省 14% | 常年 | 折扣通常不可叠加 |
 | **OpenAI** | [官方加量](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)：`11/23–12/07` 新建的 ChatGPT Business 工作区，符合条件的 Standard / Premium 席位至 12/31 享 **2 倍 Work / Codex 每周内含额度**。Standard $20/月、Premium $100/月（均年付） | 新建窗口 `🟢 至 12/07`；已建工作区每周额度加倍 `🟢 至 12/31` | 截至 12/07 新建的符合条件工作区可在 12/31 前享用加量；现有或重新激活的工作区不享加倍，Standard 的 5 小时限制仍有效。另有独立的 **Fast mode 优惠**（`🟢 至 12/31`）：Business Standard / Premium 在 Work / Codex 使用支持的模型时按标准速度计用量，适用于新建、现有及重新激活的工作区。[条款详情](https://help.openai.com/en/articles/8980713-sign-up-for-chatgpt-business) |
 | **Anthropic（Claude）** | **1 次免费全量额度重置**（覆盖全部模型与 5h/周限额），Settings → Usage → Reset for free；Pro $20/月或 $200/年、Max $100/月、Ultra $200/月 | 须在 `🟢 12/10 14:00 PT` 前领取 | 无黑五降价；Claude Code 含在订阅内不单卖；Batch 5 折、Prompt Caching；自 `12/07` 起[新购额外用量点数](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)通常于购买 12 个月后到期（含用量点数包与自动充值，部分地区例外） |
 | **xAI（Grok）** | Grok Plus $8/月、Premium $30/月（年付按 10 个月 ≈省 17%）；Batch 8 折、缓存输入 1/4 价 | 无 2026 黑五 | 10/12 起并入「The X Subscription」；仅常态首月 5 折 |
 | **Mistral AI** | Batch ≈5 折；学生 Pro $5.99/月；年付常规折扣 | 无黑五 | 官方页无黑五字样 |
 | **Cohere** | 按量计费；Enterprise 需谈 | 未发现黑五 | — |
-| **Amazon Bedrock / AWS** | **🆕 Amazon Ergo（12/01 re:Invent 发布）**：开源权重 1.1T/55B MoE（1M 上下文 / 128K 输出），Bedrock 按量 **`$1.00` 输入 / `$0.03` 缓存输入 / `$3.00` 输出**（per 1M tokens），Trainium3 **400+ tok/s**（另有 Trainium3SR Turbo 档）；**Amazon Nova**（Micro 约 `$0.035/$0.14`、Lite/Premier、Nova Act 约 `$4.75/agent-hour`）；Batch 5 折、Flex 异步折扣、Priority、Provisioned Throughput 预留 | 12/01 上线（无黑五） | Ergo 权重同步开源至 Hugging Face（支持 vLLM / SGLang / SageMaker）；跨区推理约 +10%；re:Invent 新增 **Bedrock Gateway**（Okta/Entra ID 预算硬上限与智能路由）及 AgentCore 成本可视化（内置评测降价 3–10×） |
+| **Amazon Bedrock / AWS** | **🆕 Amazon Ergo（12/01 re:Invent 发布）**：开源权重 1.1T/55B MoE（1M 上下文 / 128K 输出）；[Ergo 官方模型卡](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)：Global `$1.00 / $0.03 / $3.00 / $1.25`，US Geo `$1.10 / $0.033 / $3.30 / $1.375`（每百万 token，依次为未缓存输入 / 缓存读取 / 输出 / 30 分钟缓存写入）；Trainium3 **400+ tok/s**（另有 Trainium3SR Turbo 档）；**Amazon Nova**（Micro 约 `$0.035/$0.14`、Lite/Premier、Nova Act 约 `$4.75/agent-hour`） | 12/01 上线（无黑五） | Ergo 仅支持 Global / US Geo 跨区推理，Standard / Flex / Batch 同价，不套用通用 Batch 折扣；权重同步开源至 Hugging Face（支持 vLLM / SGLang / SageMaker）；re:Invent 新增 **Bedrock Gateway**（Okta/Entra ID 预算硬上限与智能路由）及 AgentCore 成本可视化（内置评测降价 3–10×） |
 | **Microsoft Azure / AI Foundry** | [Microsoft for Startups](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application)：无投资方推荐码起步 **$200**，有推荐码起步 **$1,000**；符合条件的初创最高可获 **$150K Startup credits** | 无黑五 | 申请条件含历史累计获赠免费 Azure credits 不超过 **$350K**、尚未获 Series C 或更后轮融资（`✅ 待核 #14 已解除`） |
 | **Perplexity** | Pro 年付 $17/月（$200/年）+ 赠 $40 Computer credits | 无明确截止 | 属赠送额度非折扣 |
 | **Poe（Quora）** | Basic $49.99/年（月付 $4.99/月） | 无黑五 | 仅常规年付差价 |
@@ -426,7 +426,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **DeepSeek 官方** | API：Flash 低档 $0.003/$0.15/$0.6、高档 $0.006/$0.3/$1.2；V4-Pro 低档 $0.022/$0.66/$1.98、高档 $0.044/$1.32/$3.96（缓存读 / 输入 / 输出） | 搜索 / 抓取免费自 11/18 12:00 | 峰时周一至周五 01:00–04:00、06:00–10:00 UTC（价为低档 2 倍）；节假日 / 周末全低档；11/13 开放 App 全套工具 API |
 | **阿里云百炼（Qwen）** | 新客 Token Plan 低至 5 折；150+ 模型节省计划 4.5 折；实名送 7000 万+ Token（每模型 100 万 / 90 天）；个人版 Lite ¥39/20,000、Essential ¥79/45,000、Standard ¥139/80,000、Pro ¥499→**¥312**/200,000；夜间 22:00–08:00 5 折 | 双 11 档；新客 5 折 `⚫ 11/30 已到期` | 限华北 2（北京）等地域；Token Plan 价格页显示「询价中」 |
 | **阿里云百炼（Qwen4-Max）** | 正式版 `qwen4-max`：输入 ¥10/百万、输出 ¥30、缓存命中 ¥0.5（1M 上下文，兼容 OpenAI 与 Anthropic API）；qwen3.8-max 12/36；qwen3.7-flash 0.2/0.8；kimi-k3.1-pro 托管 13/68 | 预览期于 **11/25 10:00（北京时间）**结束 | [旧 ID 仍可调用](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)，自动路由至 `qwen4-max` 并按正式版标准价计费；建议更新配置为正式版 ID |
-| **智谱 / Z.ai（GLM）** | Coding Plan 季付 8 折 / 年付 7 折 `✅ 官方确认`，Lite 年付 ≈$12.60/月；**GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度）**；**GLM-5.3-Flash 抵扣 5 折（限 Coding Plan）**；文档价 GLM-5.3 ¥8/¥28、-Flash ¥0.8/¥2.8、-FlashX ¥2/¥7、GLM-5.1 ¥6/¥24（≥32K ¥8/¥28）；海外 GLM-5.3 $1.4/$4.4、-Flash $0.15/$0.50、-FlashX $0.37/$1.25 | 常年 + GLM-5.3-Flash 5 折 `🟢 11/24–12/24` | 缓存存储限时免费；Batch 5 折；GLM-5.4 API 价仍待评估 |
+| **智谱 / Z.ai（GLM）** | Coding Plan 季付 8 折 / 年付 7 折 `✅ 官方确认`，Lite 年付 ≈$12.60/月；**GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度）**；**GLM-5.3-Flash 抵扣 5 折（限 Coding Plan）**；文档价 GLM-5.3 ¥8/¥28、-Flash ¥0.8/¥2.8、-FlashX ¥2/¥7、GLM-5.1 ¥6/¥24（≥32K ¥8/¥28）；海外 GLM-5.3 $1.4/$4.4、-Flash $0.15/$0.50、-FlashX $0.37/$1.25 | 常年 + GLM-5.3-Flash 5 折 `🟢 11/24–12/24` | 缓存存储限时免费；Batch 5 折；[Z.ai 国际 API](https://docs.z.ai/guides/overview/pricing) GLM-5.4：`$1.40 / $0.26 / $4.40`（未缓存输入 / 缓存命中 / 输出，每百万 token），缓存存储限时免费；智谱国内 API 人民币价格待核 |
 | **Moonshot Kimi** | kimi-k3.1-pro 13/68；-highspeed 26/136；kimi-k3 20/100；k2.7-code 6.5/27；k2.6 6.5/27；Batch 6 折 | 无黑五 | **K2 系列 10/31 起停止向新用户开放（已生效）、计划 12 月底全部下线**；无通用免费 token |
 | **MiniMax** | M3.1-Flash 1/4；M3 4.2/16.8（「永久五折」→ 约 2.1/8.4）；4K 生图限时 5 折 | M Plan 首月 5 折已于 10/14 结束 | 无通用 token 赠送；视频前 5 张输入图免费 |
 | **火山引擎方舟（豆包）** | doubao-seed-2.1-pro 6/30；2.1-lite 0.8/2.7；2.0-mini 0.2/2；DS V4.1 Flash 闲 1/忙 2；新用户 50 万 tokens、企业协作计划至 500 万 | Coding Plan 抵扣：DS V4.1 Flash 11-25 起 `0.75`；GLM-5.4 3.6（8 折）`🟡 11-23~12-07`；kimi-k3 折扣 `⚫ 已结束`；kimi-k3.1-pro 5 折 `🟢 至 2027-01-31` | Coding Plan 额度不可用于普通 API；低优 / 批量延迟高；DS V4.1 口径 `🔍 待核` |
@@ -458,9 +458,9 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 平台 | 活动 | 时间窗口 | 力度 | 限制 / 备注 |
 | :--- | :--- | :--- | :--- | :--- |
 | **HiAPI** | 黑五充值加赠 + 消费返还 + 注册积分 | `⚫ 11/24 16:00 – 12/01 15:59（北京）已结束`（官网标题已标结束） | 曾送 DS V4.1 Flash 日 1000 万、充值加赠最高 10%、注册 200 积分；图像/视频/音频消费返还封顶 $100（**12/03 到账**） | 已过充值窗口，仅剩 12/03 返利到账 |
-| **CometAPI** | 黑五：官方价折上加折 | `🟡 11/24 05:00 – 12/03 05:00（UTC）` | 日常折扣改 **10%–20%**，再叠 5%–15.56%，合计最高省 **28%**；覆盖 14 款 | 自动生效；已有余额按促销价；⚠️ 页脚「每日 20% off」与字节系日常 10% 不符 |
+| **CometAPI** | 黑五：官方价折上加折 | `11/24 05:00 – 12/03 05:00 UTC`（北京 `12/03 13:00` 截止） | 日常折扣改 **10%–20%**，再叠 5%–15.56%，合计最高省 **28%**；覆盖 14 款 | 自动生效；已有余额按促销价；⚠️ 页脚「每日 20% off」与字节系日常 10% 不符 |
 | **APIXO** | 黑五：图像 / 视频直降 | `🟢 11/05 – 12/31 07:59（PT）` | 「最高 66% off」是**对市场参考价**；对自有价最高 50%：MiniMax H3 5 折、Seedream / Wan 3.0 Video 7 折、Seedance 2.0 Fast 7 折、Seedance 2.5 Flash 9 折、Qwen Image 3.0 8 折、GPT Image 2.6 8.5 折 | 无需优惠码；仅表格列出的模型 / 规格参与 |
-| **LinkModel** | 黑五：8 款模型降价 + 免费 Credits | `🔴 今日截止` **11/23 – 12/02 23:59（PST）** | Seedance 2.5 Flash 较 fal 省 55%；Seedream 5.5 较 fal 省 47%；GPT-6.2 Sol/Astra 较官价省 25%；GPT Image 2.6 输出费 35% off；DS V4.1 Flash 1017 [较 DeepSeek 直连峰时省 32%](https://www.linkmodel.ai/blog/deepseek-v4-1-flash-vs-glm-5-3-flash)，较[直连谷时](https://api-docs.deepseek.com/quick_start/pricing/)贵 36%；Kling 4.0 省 15% | 无需优惠码；新用户 $1 Credits；Discord 前 30 名 $2；Build Fund 10 人各 $5（12/02 截止） |
+| **LinkModel** | 黑五：8 款模型降价 + 免费 Credits | **11/23 – 12/02 23:59（PST）**（北京 `12/03 15:59` 截止） | Seedance 2.5 Flash 较 fal 省 55%；Seedream 5.5 较 fal 省 47%；GPT-6.2 Sol/Astra 较官价省 25%；GPT Image 2.6 输出费 35% off；DS V4.1 Flash 1017 [较 DeepSeek 直连峰时省 32%](https://www.linkmodel.ai/blog/deepseek-v4-1-flash-vs-glm-5-3-flash)，较[直连谷时](https://api-docs.deepseek.com/quick_start/pricing/)贵 36%；Kling 4.0 省 15% | 无需优惠码；新用户 $1 Credits；Discord 前 30 名 $2；Build Fund 10 人各 $5（12/02 截止） |
 | **Swarms Cloud** | 黑五新人额度 + 五项优惠 | `🔴 今日截止` **11/16 – 12/02（PT 兑换截止）** | 免费 token 日（11/27 & 11/30）`⚫ 已结束`；`SWARMSFLASH` **$15**（+$5 注册 = **$20**）；前 3 个月半价（Pro $10、Premium $50）；年付首年再 10%（合计 24%）；充值 +20% | 每账号限一次；平台模型单价**在官方价上加 15%**；余额 <$1 可能 402；默认可能用于训练 |
 | **Muapi** | 黑五图像 / 视频直降 | `⚫ 11/13–11/30 23:59（UTC）已结束` | 曾最高 **89%**（Nano Banana Pro `$0.033/张 4K`、Nano Banana 2 `$0.022/张`、Seedance 2.5 720p `$0.27/秒`；Wan 3.0 / Prime 11/23 结束） | 自动生效；对比价可能非其常规价 |
 | **Autom** | Starter 积分包半价 | `⚫ 至 11/30 已结束` | 50,000 credits **$25**（原 $50），码 `BLACKFRIDAY50` | 一次性，credits 有效期 1 年；一单一码 |
@@ -578,7 +578,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 | 状态 | 截止时间（2026） | 平台与活动事件 |
 | :---: | :--- | :--- |
-| ⚫ / 🟡 | **12/03** | **CometAPI**（`05:00 UTC`）已结束；**DeepAI** `BLACKFRIDAY` 30% off 于 `23:59Z` 结束（北京 `12/04 07:59`）；**HiAPI** 返利到账（仅图像 / 视频 / 音频） |
+| 🟡 | **12/03** | **CometAPI**（`05:00 UTC` / 北京 `13:00`）及 **LinkModel**（`07:59 UTC` / 北京 `15:59`）按官方时刻截止；**DeepAI** `BLACKFRIDAY` 30% off 于 `23:59Z` 结束（北京 `12/04 07:59`）；**HiAPI** 返利到账（仅图像 / 视频 / 音频） |
 | 🟡 | **12/05 00:00（北京）** | **OpenDesign** 黑五：12/02 实测官方 HTML 常量 `blackFridayEnd` 仍在，可见文案仍 `🔍 待核`；年付首年折扣矛盾仍在 |
 | 🟡 | **12/06** | **Adobe Firefly** 折扣结束（页面 403，`🔍 待核`） |
 | 🟡 | **12/07** | 腾讯云 `Hy4-preview` 下线；[Grok Build](https://grok.com/news/cursor-is-now-grok-build) 集成提及由 `@Cursor` 改用 `@Build`；火山方舟 GLM-5.4 8 折抵扣截止；**Claude** 自当天起[新购额外用量点数](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)通常于购买 12 个月后到期（含用量点数包与自动充值，部分地区例外） |
@@ -602,7 +602,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **11/27 – 11/29** | 11/27 Black Friday；11/28 OpenDesign 撤 BF 文案；11/29 OpenKodo Pro 池涨至 $250、DeepAI 上线黑五、Copilot Fusion 延长至 12/31 |
 | **11/30（Cyber Monday）** | ChatGPT Business 2× 每周加量新建工作区窗口（原记 11/30 截止，12/03 按官方条款更正为 12/07）；Gemini 4 Argon API `$2/$10` + 50% 返积分结束；Muapi、Autom、PoYo、ImagineArt、Runway、SCNet 客户端不限量、千帆闲时 2 折券包、腾讯云 Token Plan 活动 1/4/5（12:00）、阿里百炼新客 5 折、Atlas Seedance 2.5 Flash 35% off、Fireworks Muse Glimmer 训练免费、InVideo（08:00 UTC）、Swarms 免费 token 日均已结束；OpenCode Argon 50% 优惠（官网文档记至 11/30，已结束）；当前月限额已于 12/03 官方页核为 `$15/$60` |
 | **12/01 – 12/02 02:00** | **Higgsfield**（12/01 00:00 UTC）、**Magnific**（12/01 08:00 CET）、**HiAPI**（12/01 15:59 北京，返利 12/03 到账）、**ElevenLabs** 首月试用、**AppSumo**（12/01 12:00 CT = 北京 12/02 02:00）已结束；Gemini 4 Argon API 恢复 **$4 / $20** |
-| **12/02** | **LinkModel**（23:59 PST）与 **Swarms Cloud**（PT）窗口已结束，归档于此 |
+| **12/02** | **Swarms Cloud** 兑换窗口（PT）；LinkModel 截止按 UTC / 北京时间列在上方 12/03 |
 
 </details>
 
@@ -804,7 +804,7 @@ flowchart LR
 
 | 厂商 | 变化 | 生效 |
 | :--- | :--- | :--- |
-| **Amazon AWS（re:Invent 2026）** | 发布开源权重前沿推理/编码模型 **Amazon Ergo**（1.1T/55B MoE，1M 上下文，Bedrock `$1/$3`、缓存 `$0.03`、400+ tok/s）+ **Bedrock Gateway** 预算管控；**AWS Kiro** 首升 Pro 赠当月剩余免费 + 500 trial credits | 12/01 官宣上线 |
+| **Amazon AWS（re:Invent 2026）** | 发布开源权重前沿推理/编码模型 **Amazon Ergo**（1.1T/55B MoE，1M 上下文，Bedrock Global `$1/$3`、缓存 `$0.03`、400+ tok/s）+ **Bedrock Gateway** 预算管控；**AWS Kiro** 首升 Pro 赠当月剩余免费 + 500 trial credits | 12/01 官宣上线 |
 | **Grok Build（原 Cursor）** | 品牌统一为 Grok Build；12/07 起集成提及由 `@Cursor` 改用 `@Build` | 11/30 官宣 / 12/07 生效 |
 | **阿里云百炼** | [预览折扣结束](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)；`qwen4-max-preview` 仍可调用，转至 `qwen4-max` 并按正式版标准价计费 | 11/25 10:00（北京时间） |
 | **OpenAI** | ChatGPT **与 Codex 共享额度**（Plus/Pro/Business），按 token 计量；Instant 聊天不占额度；免费层不受影响 | 2026 年 12 月起 |
@@ -812,7 +812,7 @@ flowchart LR
 | **xAI** | Grok 并入「The X Subscription」（Grok + Cursor/Grok Build + X Premium） | 10/12 |
 | **阿里云百炼** | Qwen4-Max 国际报价约 $1.425 输入 / $4.275 输出 每百万 | 11/11 起 |
 | **Anthropic** | Claude Sheets / Whiteboards / Data 上线，付费档（$20 Pro 起）可用 | 11/10 |
-| **智谱 / Z.ai** | GLM-5.4 向 Coding Plan 全量开放（1.5× GLM-5.3 额度），API 仍待评估 | 11/30 |
+| **智谱 / Z.ai** | GLM-5.4 向 Coding Plan 全量开放（1.5× GLM-5.3 额度），国际 API 价格已于 12/03 复核（见 §五），国内 API 人民币价格待核 | 11/30 |
 
 ---
 
@@ -826,14 +826,14 @@ flowchart LR
 | 1 | **OpenDesign 黑五可见文案 / 年付首年折扣矛盾** | 官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00` 已确认（12/01 复核仍在）；`/pricing` 可见层未渲染，年付首年折扣矛盾仍在 |
 | 2 | **OpenDesign 旗舰款数** | 18 / 20 / 24 口径反复；价格 / 额度 / 并发三轮一致 |
 | 3 | **Charm Hyper 四档实际价格** | 三个定价入口均 JS 空壳；Free 档存续性存疑 |
-| ~~4~~ | ~~Z.ai Coding Plan 常年折扣口径~~ | **✅ 已解除**：官方确认季付 8 折 / 年付 7 折；GLM-5.4 已向 Coding Plan 全量开放，API 仍待评估 |
+| ~~4~~ | ~~Z.ai Coding Plan 常年折扣口径~~ | **✅ 已解除**：官方确认季付 8 折 / 年付 7 折；GLM-5.4 已向 Coding Plan 全量开放，国际 API 报价已公布，国内 API 人民币价格待核 |
 | 5 | **Google AI Plus / AI Pro 黑五价** | 计划页 AI Plus **$9.99/月 / $99.99/年**、AI Pro $19.99/月 / $199.99/年；**AI Pro $99.99 首年价未显示、待核**（$99.99 为 AI Plus 年付价），需看结算页 |
 | 6 | **Atlas Cloud BF 20% 加赠日期** | 倒计时空占位，以结账页为准 |
 | 7 | **火山方舟 Ark Lite/Pro 套餐价 / DS V4.1 口径** | 页面未命中；DS V4.1 口径待核 |
 | 8 | **OpenRouter DS V4-Pro 与 GLM-5.3 价格** | 无 $1.28/$2.56 档；按 provider $0.0999–$2.00 / $1.98–$5.94（官方 $0.66/$1.98、Wafer $0.111/$4.44、主流 $1.32/$3.96）；GLM-5.3 $0.0699/$1.4 仍属离群低价 |
 | 9 | **Nebius output / Leonardo / Lambda Inference（无 token 价）** | Nebius gpt-oss output $0.60 未证实；Leonardo 定价页 403、API 价待核；Lambda 无 token 价 |
 | 10 | **Kimi K2 系列下线** | 10/31 起停止新注册（已生效），计划 12 月底全部下线 |
-| 11 | **智谱 GLM-5.4 API 价** | Coding Plan 已全量开放（1.5× GLM-5.3 额度），API 仍待评估 |
+| 11 | **智谱 GLM-5.4 国内 API 人民币价格** | Coding Plan 已全量开放（1.5× GLM-5.3 额度），国际 API 报价已公布（见 §五），国内人民币定价待核 |
 | ~~12~~ | ~~Amazon Q 停售传闻~~ | **✅ 已解除（分功能）**：[IDE 插件](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/genai-guide.html) 2026-05-15 停新注册、2027-04-30 停止支持；[GitHub App](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/github-register-app-install.html) 2026-11-18 停新安装、2027-01-30 停止支持；并非整个产品停售 |
 | 13 | **Grok Build（原 Cursor） / X Subscription 价格** | 待核 |
 | ~~14~~ | ~~Azure 初创额度~~ | **✅ 已解除**：$150K 为可获 Startup credits 上限；$350K 为历史累计获赠免费 Azure credits 的申请资格门槛。[微软申请指南](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application) |
