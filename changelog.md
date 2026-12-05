@@ -18,6 +18,22 @@
 
 ---
 
+<a id="review-2026-12-05"></a>
+
+## 2026-12-05 复核（同步 ai-subscription 12/05 全网增量）
+
+> 本轮同步上游 `ai-subscription` 于 `12/05` 的全网增量复核结果；OpenKodo 以 `api.openkodo.dev/api/public/plans` 重新拉取为准，其他平台按官网实采。
+
+| 状态 | 平台 / 主题 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| ⚠️ | **OpenKodo（38 → 40 款）** | API 于 12/05 返回 **40 款（16 chat + 24 video）**：回归 `claude-haiku-5-5`（`$0.1/$0.5`）、新增 `gpt-6-luna`（`$0.0139/$0.0694`）；视频新增 `HappyHorse 1.1`（i2v/r2v/t2v）与 `MiniMax-H3`（`Highspeed`/`Max`）共 6 款。12/03 起隐藏 `credit_multiplier`，但 12/05 09:48 实测真实扣费仍执行暗倍率：GPT-6.2/6.1 `3.28×–3.33×`（Astra 真实 `$3.70/$18.50`、Sol `$0.93/$4.63`，约常规 4.6 折）、`Flash Eco` `2.38×`（真实 `$0.57/$2.29`，仍比 `1017` 贵 4 倍）、`GLM-5.3-FlashX` `1.23×`、`MiniMax-M4` `~0.92×`；Go 档仍 `403` 锁死 Claude。 | 高频变动延续，维持画中线暂不参与评分；GPT-6.2 实际约 4.6 折，`Flash Eco` 仍避坑。 |
+| ✅ | **OpenDesign（旗舰池 18 → 22 款）** | 编码计划新增 `MiniMax M4`（`$60/$80/$180/$300`）与 `Hunyuan 4 Flash`；旗舰池新增 `GPT-6.2 Astra`/`GPT-6.2 Sol`、`Gemini 4 Carbon`、`Hunyuan 4 Flash` → 22 款。官方 HTML 常量已清空为 `blackFridayEnd=""`（黑五窗口正式结束）。 | 旗舰 Claude/GPT/Gemini 覆盖更全；黑五已结束，勿再按促销价预算。 |
+| ✅ | **OpenCode Go（实采 31 款）** | 新增 `GLM-5.4`（`New`，Go `$15/$60`、5h `198/792`）与 `MiniMax M4`（`New`，`790/3,160`）；`Kimi K3.1 Pro` 月额度由 `$15/$60` 上调为 `$60/$120`（5h `588/1,180`）。 | 主力 GLM 系列补齐 5.4；K3.1 Pro 额度口径修正。 |
+| ✅ | **CodingPass（27 → 24 款）** | `Gemini 3.8 Flash` / `Gemini 4 Argon` / `Gemini 4 Carbon` 三款已下架；`DeepSeek V4.1 Flash 1017` Plus 月额度由 `$125 (7,060/5h)` 上调为 `$125 (17,700/5h)`；价格与并发不变。 | Gemini 线收缩；DS 1017 Plus 额度翻倍。 |
+| ✅ | **Atlas Cloud（qwen3.8-max 调价）** | `qwen/qwen3.8-max` 由 `1.19/5.94`（省 40%）调为 `3.96/11.88`（cache 写 `4.95`/读 `0.5`，省 40% 不变）；`Doubao Seed 2.1 Turbo` 补录 `1.19/5.94`；其余 15 款倍率不变。 | Qwen 主力档价格上调，杠杆下降。 |
+| ✅ | **DeepAI 黑五下线** | `BLACKFRIDAY` 码已从 pricing 页下线（`data-ends` 字段消失）；回归标准年付口径（Pro `$7.5/月`·年付 `$89.99`、Mega `$22.5/月`·年付 `$269.99`、Giga `$75/月`·年付 `$899.99`）。 | 黑五结束后回归标准年付 8 折口径。 |
+
+---
 <a id="review-2026-12-03"></a>
 
 ## 2026-12-03 复核（OpenKodo 与指定官方来源）
