@@ -4,7 +4,7 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--03-2563eb?style=flat-square)](./changelog.md)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--05-2563eb?style=flat-square)](./changelog.md)
 [![PR Synced](https://img.shields.io/badge/PR%20同步-PR%20%231~%235%20%2B%2012%2F03%20抽查-16a34a?style=flat-square)](#review-2026-12-03)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
@@ -15,6 +15,20 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="review-2026-12-05"></a>
+
+## 2026-12-05 复核（腾讯云 / Google Cloud / OpenKodo）
+
+> 本轮为指定官方来源复核，不更新其他报价或接口历史快照。
+
+| 状态 | 平台 / 主题 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| ✅ | **腾讯云 TokenHub / CloudBase 旧版 Flash 下线** | [腾讯云公告](https://cloud.tencent.com/announce/detail/2568)：北京时间 `2026-12-10 00:00`（UTC `12-09 16:00`）起，TokenHub / CloudBase 下线 `deepseek-v4-flash-202605`、`deepseek/deepseek-v4-flash-0731`、`deepseek/deepseek-v4-flash`、`deepseek/deepseek-v4-flash-vision-exp` 四个原厂直供 ID；推荐迁移至 `deepseek/deepseek-flash`（DeepSeek V4.1 Flash 1017）。 | TokenHub 后付费需先启用新模型按量付费；Token Plan 需用对应 API Key 调用旧模型。未满足条件的旧 ID 请求会报错；CloudBase 公告说明未完成迁移的将自动升级。 |
+| ✅ | **Google Cloud Agent Platform Deferred** | [官方 Deferred 文档](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deferred-tier)：受支持 Gemini 模型的全球异步 Interactions 请求按 Standard 按量费率 **5 折**（输入 / 输出 / 思考 token），可叠加隐式上下文缓存及合同折扣，不回退按标准价收费。 | 该档强制保存交互状态 **7 天**；`store=false` 或组织禁用 API 存储时返回 HTTP `400`，不支持 ZDR；不等同通用 Batch 或 Gemini Developer API。 |
+| ⚠️ | **OpenKodo Pro API Key 与模型额度** | [官网 Pricing](https://openkodo.dev/pricing) 与 [Billing](https://openkodo.dev/docs/billing) 当前均列 Go **3** / Pro **20** 个 API Key；12/03 的 Pro **6** 个为旧快照，不代表当前公开规格。 | 定价页仍写共用额度池、不按模型分别限流；[官方 X 预告](https://x.com/OpenKodo/status/2128923662036410426)将采用固定模型额度，但实际生效时间与扣减规则本轮未验证。 |
 
 ---
 

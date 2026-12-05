@@ -4,7 +4,7 @@
 
 **全面追踪大模型订阅、Coding Plan、API 中转与推理云的真实定价、额度矩阵与窗口状态**
 
-[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--03-2563eb?style=flat-square)](#〇本次变更2026-12-03-部分官方来源复核)
+[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--05-2563eb?style=flat-square)](#latest-change-2026-12-05)
 [![Black Friday](https://img.shields.io/badge/黑五-2026--11--27-111827?style=flat-square)](#九黑五--网一活动时间线)
 [![Cyber Monday](https://img.shields.io/badge/网一-2026--11--30%20已收官-64748b?style=flat-square)](#九黑五--网一活动时间线)
 [![Coding Plans](https://img.shields.io/badge/Coding%20Plan-13%20家对比-16a34a?style=flat-square)](#二订阅制-coding-plan13-家)
@@ -13,7 +13,7 @@
 
 ---
 
-**快速直达**：[〇、本次变更](#latest-change-2026-12-03) · [一、TL;DR](#一快速结论tldr) · [二、13 家 Coding Plan](#二订阅制-coding-plan13-家)（[评分总表](#214-订阅制横向推荐与-5-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
+**快速直达**：[〇、本次变更](#latest-change-2026-12-05) · [一、TL;DR](#一快速结论tldr) · [二、13 家 Coding Plan](#二订阅制-coding-plan13-家)（[评分总表](#214-订阅制横向推荐与-5-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
 
 </div>
 
@@ -23,6 +23,14 @@
 > 2. 信息严格区分 **「官方确认」/「第三方平台活动」/「未确认-传闻」**；价格、额度与截止时间变动极快，订阅前务必回官方页复核。
 > 3. **时间基准（`2026-12-02`）**：黑五（`11/27`）与网一（`11/30`）主窗口已过，当前处于 12 月初收尾及年底延续窗口期。
 > 4. **状态标签**：`🟢 进行中` · `🔴 今日截止` · `🟡 即将截止` · `⚫ 已结束` · `🔍 待核` · `✅ 已确认`
+
+---
+
+<a id="latest-change-2026-12-05"></a>
+
+## 〇、本次变更（2026-12-05 部分官方来源复核）
+
+> 定向复核腾讯云旧版 Flash 下线、Google Cloud Deferred 计费 / 留存、OpenKodo Pro 官方 API Key 上限与额度预告。详见 [changelog.md](./changelog.md#review-2026-12-05)；其他平台沿用此前记录。
 
 ---
 
@@ -242,7 +250,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 `复核 2026-12-03` · `数据源：api.openkodo.dev/api/public/plans`（Go `2026-12-03T00:13:21Z` · Pro `2026-11-30T16:34:16Z` · 最新模型 `2026-12-02T15:00:59Z`）
 
-- **当前套餐口径（12/03 复核）**：Go **$9.90/月** / **$99/年**（`$100` credits · **20 并发** · 5h `$25` / 70,000 req · 周 `$50` · 3 Key）；Pro **$19.90/月** / **$199/年**（`$250` credits · **40 并发** · 5h `$50` / 140,000 req · 周 `$100` · 6 Key · 优先路由 · 365 天分析）。年付 **付 10 得 12**（省 16.7%）；[有效邀请码](https://openkodo.dev/docs/billing)首月 Go **$4.90**（仅月付）。官网 Pricing 另列 Max **$99/月** / `$1,250` credits（API `plans` 未返回，结账可用性待核）。
+- **套餐快照（12/03 复核）**：Go **$9.90/月** / **$99/年**（`$100` credits · **20 并发** · 5h `$25` / 70,000 req · 周 `$50` · 3 Key）；Pro **$19.90/月** / **$199/年**（`$250` credits · **40 并发** · 5h `$50` / 140,000 req · 周 `$100` · 6 Key · 优先路由 · 365 天分析）。年付 **付 10 得 12**（省 16.7%）；[有效邀请码](https://openkodo.dev/docs/billing)首月 Go **$4.90**（仅月付）。官网 Pricing 另列 Max **$99/月** / `$1,250` credits（API `plans` 未返回，结账可用性待核）。
+- **12/05 官网补充**：[官网 Pricing](https://openkodo.dev/pricing) 与 [Billing](https://openkodo.dev/docs/billing) 当前均列 Go **3** / Pro **20** 个 API Key；12/03 的 Pro **6** 个为旧快照，不代表当前公开规格。定价页仍写共用额度池、不按模型分别限流；[官方 X 预告](https://x.com/OpenKodo/status/2128923662036410426)将采用固定模型额度，但实际生效时间与扣减规则本轮未验证。
 - **计量与目录边界（12/03）**：官网取消单模型额度上限、改为共用池 + `credit_multiplier`（当前 API 14 款 chat 倍率 `1.2–4.3`，JS 扣费公式 `round(基准费用 × credit_multiplier)`）；API 返回 **32 款（14 chat + 18 video）**、官网目录 **36 行**。Claude 三款回归（Fable 5.2 `$8/$40`、Opus 5.5 `$4/$20`、Sonnet 5.5 `$2/$10`），GPT 仅余 3 款且基准价下调（详见 [OpenKodo 逐模型表](./openkodo-models.md)）。评分沿用上游提交 README 原表。
 
 <details>
@@ -400,7 +409,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | :--- | :--- | :--- | :--- |
 | **Google（Gemini）** | 计划页显示：**AI Plus $9.99/月 / $99.99/年**、**AI Pro $19.99/月 / $199.99/年**；**AI Pro $99.99 首年黑五价未显示、🔍 待核**（$99.99 为 AI Plus 年付价，需在结算页确认） | 老用户 11/20–11/26 抢先 `⚫ 已结束`；新用户窗口以结算页为准 | Pro 含 5TB、Gemini 4 更高限额与 1M 上下文、Deep Research、NotebookLM、Colab、$10/月开发者额度；折扣以符合条件的美区账户为主 |
 | **Google（Gemini API）** | **现行标准价 `$4 / $20`**（per 1M tokens）；促销期 `$2/$10` 与净消费 50% 返积分已于 11/30 结束；Google 官方价格页明确：自 `2026-12-15` 起，`gemini-4-argon` 将不再可在 AI Studio 选择，API 请求自动路由到 Gemini 4 Carbon 并按 Carbon 费率计费（未将 Carbon 价格折算为 Argon 现价） | Gemini 4 Argon 促销 `⚫ 11/30 已结束`；`12/15` 起自动路由 Carbon；Gemini 3.8/3.7/3.6 Flash 50% 返积分 `🟢 至 12/31` | 仅特定型号参与返积分，Cyber Permissive 版不参与；[官方变更日志](https://ai.google.dev/gemini-api/docs/changelog)：自 12/03 起，Omni 1.1 Flash 旧模型 ID 自动转至 [Gemini Omni 1.2 Flash](https://ai.google.dev/gemini-api/docs/pricing#gemini-omni-1.2-flash) 并按 1.2 定价；Standard 视频输出由 $17.50 降至 $12.00 / 百万 token（720p 约 $0.10 → $0.07 / 秒） |
-| **Google（Vertex AI）** | Batch ≈5 折；Prompt Caching 缓存输入 ≈75% off；年付 ≈省 14% | 常年 | 折扣通常不可叠加 |
+| **Google（Vertex AI）** | Batch ≈5 折；Prompt Caching 按模型 / 缓存类型计费；年付 ≈省 14% | 常年 | Deferred 是独立档位，叠加规则见下行 |
+| **Google Cloud Agent Platform Deferred** | [官方 Deferred 文档](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deferred-tier)：受支持 Gemini 模型的全球异步 Interactions 请求按 Standard 按量费率 **5 折**（输入 / 输出 / 思考 token），可叠加隐式上下文缓存及合同折扣，不回退按标准价收费。 | 常规档位 | 该档强制保存交互状态 **7 天**；`store=false` 或组织禁用 API 存储时返回 HTTP `400`，不支持 ZDR；不等同通用 Batch 或 Gemini Developer API。 |
 | **OpenAI** | [官方加量](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)：`11/23–12/07` 新建的 ChatGPT Business 工作区，符合条件的 Standard / Premium 席位至 12/31 享 **2 倍 Work / Codex 每周内含额度**。Standard $20/月、Premium $100/月（均年付） | 新建窗口 `🟢 至 12/07`；已建工作区每周额度加倍 `🟢 至 12/31` | 截至 12/07 新建的符合条件工作区可在 12/31 前享用加量；现有或重新激活的工作区不享加倍，Standard 的 5 小时限制仍有效。另有独立的 **Fast mode 优惠**（`🟢 至 12/31`）：Business Standard / Premium 在 Work / Codex 使用支持的模型时按标准速度计用量，适用于新建、现有及重新激活的工作区。[条款详情](https://help.openai.com/en/articles/8980713-sign-up-for-chatgpt-business) |
 | **Anthropic（Claude）** | **1 次免费全量额度重置**（覆盖全部模型与 5h/周限额），Settings → Usage → Reset for free；Pro $20/月或 $200/年、Max $100/月、Ultra $200/月 | 须在 `🟢 12/10 14:00 PT` 前领取 | 无黑五降价；Claude Code 含在订阅内不单卖；Batch 5 折、Prompt Caching；自 `12/07` 起[新购额外用量点数](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)通常于购买 12 个月后到期（含用量点数包与自动充值，部分地区例外） |
 | **xAI（Grok）** | Grok Plus $8/月、Premium $30/月（年付按 10 个月 ≈省 17%）；Batch 8 折、缓存输入 1/4 价 | 无 2026 黑五 | 10/12 起并入「The X Subscription」；仅常态首月 5 折 |
@@ -434,6 +444,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **硅基流动（SiliconFlow）** | 国际站 DS V4.1-Flash ¥2/¥8（2–8 点 ¥1/¥4）、GLM-5.3 ¥8/¥28、Kimi K2.7-Code ¥6.5/¥27；国内站 DS V4.1-Flash 忙 2/闲 1（输出 8/4） | 无黑五 | 免费：GLM-Z1-9B、Hunyuan-MT-7B、SenseVoiceSmall、bge、Kolors 等；TokenPlus 4.2 折起；**生图：Qwen-Image / Qwen-Image-Edit / MOSS-Image 均 ¥0.30/张（`🔍 待核`），Z-Image-Turbo ¥0.10** |
 | **百度千帆 Token Plan** | 新客首购 5 折 + 叠赠积分（最高 74%）；老客首续 6 折；闲时 22:00–08:00 DeepSeek/GLM 2 折**非长期**；Mini ¥4.9/月、Lite ¥19.9/月（首月 5 折）；ERNIE Lite 免费、Speed ¥0.3/¥0.6、4.5 ¥6/¥14 | 闲时券 10/12–11/30 `⚫ 已到期`；双十二新客 5 折 + 老客首续 6 折 `🟢 11/23–12/21`；Mini ¥4.9 5 折 `🟢 至 12/31 23:59` | 闲时 2 折不可按长期价预算 |
 | **腾讯云 Token Plan** | Hy4（广州 / 新加坡）刊例 5 折（调用费用 50% 折扣至 `2026-12-31 23:59:59` 北京时间）；混元 TurboS ¥0.8/¥2、Large ¥5/¥10；**Hy4-preview `🟡 12/07 下线`** | 活动 1 / 4 / 5 `⚫ 11/30 12:00 已到期`；**TokenHub 按量 5 折 `🟢 至 12/31`** | 非黑五；不要把 Token Plan 活动 1 误记为 12/31 |
+| **腾讯云 TokenHub / CloudBase 旧版 Flash 下线** | [腾讯云公告](https://cloud.tencent.com/announce/detail/2568)：北京时间 `2026-12-10 00:00`（UTC `12-09 16:00`）起，TokenHub / CloudBase 下线 `deepseek-v4-flash-202605`、`deepseek/deepseek-v4-flash-0731`、`deepseek/deepseek-v4-flash`、`deepseek/deepseek-v4-flash-vision-exp` 四个原厂直供 ID；推荐迁移至 `deepseek/deepseek-flash`（DeepSeek V4.1 Flash 1017）。 | **12/10 00:00（北京）** | TokenHub 后付费需先启用新模型按量付费；Token Plan 需用对应 API Key 调用旧模型。未满足条件的旧 ID 请求会报错；CloudBase 公告说明未完成迁移的将自动升级。 |
 
 ---
 
@@ -584,6 +595,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 🟡 | **12/06** | **Adobe Firefly** 折扣结束（页面 403，`🔍 待核`） |
 | 🟡 | **12/07** | 腾讯云 `Hy4-preview` 下线；[Grok Build](https://grok.com/news/cursor-is-now-grok-build) 集成提及由 `@Cursor` 改用 `@Build`；火山方舟 GLM-5.4 8 折抵扣截止；**Claude** 自当天起[新购额外用量点数](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)通常于购买 12 个月后到期（含用量点数包与自动充值，部分地区例外） |
 | 🟢 | **12/09 12:00** | **DMXAPI** Agnes Video 2.5 五折结束 |
+| 🟡 | **12/10 00:00（北京）** | [腾讯云 TokenHub / CloudBase](https://cloud.tencent.com/announce/detail/2568) 下线 4 个旧版 DeepSeek V4 Flash 原厂直供 ID；迁往 `deepseek/deepseek-flash`（1017），TokenHub 自动切换有条件 |
 | 🟢 | **12/10 14:00（PT）** | **Anthropic（Claude）** 1 次免费全量额度重置领取截止 |
 | 🟢 | **12/14** | **Together AI** B200 后训练 $9/GPU 时截止 |
 | 🟢 | **12/15** | **Gemini 4 Argon** API 请求自动路由至 Gemini 4 Carbon 并按 Carbon 费率计费；**GlobalGPT** 用量促销结束（窗口未找到，`🔍 待核`） |
