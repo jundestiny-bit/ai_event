@@ -21,6 +21,7 @@
 > **数据源与口径摘要（2026-12-03）**
 > - **页面定位**：下方逐模型表为 `12/01 23:15Z` 的 **37 款历史接口快照**（19 聊天 + 18 视频）；`12/03` 实时 API 为 **32 款**（14 chat + 18 video），官网 `/models` 为 36 行。
 > - **计划级配额**：Go `$9.9/月`（`$99/年` · 池 `$100` · 5h `$25` / 70k req · 周 `$50` · **20 并发** · 150 RPM · 3 Key）；Pro `$19.9/月`（`$199/年` · 池 `$250` · 5h `$50` / 140k req · 周 `$100` · **40 并发** · 300 RPM · 6 Key）。
+> - **12/05 官网补充**：[官网 Pricing](https://openkodo.dev/pricing) 与 [Billing](https://openkodo.dev/docs/billing) 当前均列 Go **3** / Pro **20** 个 API Key；12/03 的 Pro **6** 个为旧快照，不代表当前公开规格。定价页仍写共用额度池、不按模型分别限流；[官方 X 预告](https://x.com/OpenKodo/status/2128923662036410426)将采用固定模型额度，但实际生效时间与扣减规则本轮未验证。
 > - **计价与倍率**：官网取消单模型月上限、改为共用池 + `credit_multiplier`（`round(基准费用 × credit_multiplier)`）；下表基准价取 `*_price_micros_per_mtok`（视频取 `per_second_micros` / `per_second_tiers`），`—` 表示 `0` 或不单独收费；GPT 8 款超 `272,000` token 按 `high_*` 计价。
 > - **来源与冲突**：数据源 [`api.openkodo.dev/api/public/plans`](https://api.openkodo.dev/api/public/plans)；`deepseek-v4.1-flash-economy` 12/02 官网与 API 峰谷价相反，详见 [12/03 changelog](./changelog.md#review-2026-12-03)。
 
