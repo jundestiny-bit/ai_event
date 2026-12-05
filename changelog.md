@@ -4,7 +4,7 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--03-2563eb?style=flat-square)](./changelog.md)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--05-2563eb?style=flat-square)](./changelog.md)
 [![PR Synced](https://img.shields.io/badge/PR%20同步-PR%20%231~%235%20%2B%2012%2F03%20抽查-16a34a?style=flat-square)](#review-2026-12-03)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
@@ -20,6 +20,7 @@
 
 <a id="review-2026-12-05"></a>
 
+
 ## 2026-12-05 复核（同步 ai-subscription 12/05 全网增量）
 
 > 本轮同步上游 `ai-subscription` 于 `12/05` 的全网增量复核结果；OpenKodo 以 `api.openkodo.dev/api/public/plans` 重新拉取为准，其他平台按官网实采。
@@ -34,6 +35,20 @@
 | ✅ | **DeepAI 黑五下线** | `BLACKFRIDAY` 码已从 pricing 页下线（`data-ends` 字段消失）；回归标准年付口径（Pro `$7.5/月`·年付 `$89.99`、Mega `$22.5/月`·年付 `$269.99`、Giga `$75/月`·年付 `$899.99`）。 | 黑五结束后回归标准年付 8 折口径。 |
 
 ---
+
+
+## 2026-12-05 复核（补充：腾讯云 / Google Cloud / OpenKodo 官方来源）
+
+> 本轮为指定官方来源复核，不更新其他报价或接口历史快照。
+
+| 状态 | 平台 / 主题 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| ✅ | **腾讯云 TokenHub / CloudBase 旧版 Flash 下线** | [腾讯云公告](https://cloud.tencent.com/announce/detail/2568)：北京时间 `2026-12-10 00:00`（UTC `12-09 16:00`）起，TokenHub / CloudBase 下线 `deepseek-v4-flash-202605`、`deepseek/deepseek-v4-flash-0731`、`deepseek/deepseek-v4-flash`、`deepseek/deepseek-v4-flash-vision-exp` 四个原厂直供 ID；推荐迁移至 `deepseek/deepseek-flash`（DeepSeek V4.1 Flash 1017）。 | TokenHub 后付费需先启用新模型按量付费；Token Plan 需用对应 API Key 调用旧模型。未满足条件的旧 ID 请求会报错；CloudBase 公告说明未完成迁移的将自动升级。 |
+| ✅ | **Google Cloud Agent Platform Deferred** | [官方 Deferred 文档](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deferred-tier)：受支持 Gemini 模型的全球异步 Interactions 请求按 Standard 按量费率 **5 折**（输入 / 输出 / 思考 token），可叠加隐式上下文缓存及合同折扣，不回退按标准价收费。 | 该档强制保存交互状态 **7 天**；`store=false` 或组织禁用 API 存储时返回 HTTP `400`，不支持 ZDR；不等同通用 Batch 或 Gemini Developer API。 |
+| ⚠️ | **OpenKodo Pro API Key 与模型额度** | [官网 Pricing](https://openkodo.dev/pricing) 与 [Billing](https://openkodo.dev/docs/billing) 当前均列 Go **3** / Pro **20** 个 API Key；12/03 的 Pro **6** 个为旧快照，不代表当前公开规格。 | 定价页仍写共用额度池、不按模型分别限流；[官方 X 预告](https://x.com/OpenKodo/status/2128923662036410426)将采用固定模型额度，但实际生效时间与扣减规则本轮未验证。 |
+
+---
+
 <a id="review-2026-12-03"></a>
 
 ## 2026-12-03 复核（OpenKodo 与指定官方来源）
@@ -55,6 +70,13 @@
 | ✅ | **ai-subscription 指定提交 `85b6834`** | 对照基线 `9ac8ca5` 的完整五文件 patch；本库四份范围文档同步 OpenKodo API `credit_multiplier` 字段及公式推导价说明、上游 README 的 OpenKodo `89/4.5★` 与 CodingPass `83/4.2★` 主观评分（当时记录本库评分不变，现已由下方评分口径更正替换），并将 OpenKodo 专节和摘要调整为共享池/倍率口径。API 当前 14 chat 的 multiplier 为 `1.2–4.3`；上游关于 MiniMax `1.0` 的说法与当前 API 样本分开。公式推导价不是账单实测。 | 不把上游评分当官方事实；API 目录/API plans 与官网 Max、模型网页目录按来源和观察时间分别列示。 |
 | ✅ | **评分口径更正（2026-12-03）** | 现行 13 家 Coding Plan 的评分、排序、专题分数、决策树和推荐统一按指定提交 `85b6834d614f49a6f2f04a653f2a6b1f14e20b09` README 原表：OpenKodo `89/4.5★`、CodingPass `83/4.2★`，完整排名见总纲 §2.14。此前 12/02 记录的「双向同步」及本库独立五维自评分数只保留为历史记录，现行口径已由本更正替换。原表边界与个别分值不一致处照录，不自行重算；评分为上游主观评分，不是官方评级。 | 不改变价格、额度或历史核查事实；本轮仅统一评分口径。 |
 | ⚠️ | **OpenCode Go 上游目录/Argon 变更已独立复核** | 上游 patch 声称目录 `31→29`、移除 `GLM-5.2` 与 `Kimi K2.7 Code`，并将 Gemini 4 Argon Go/Go Plus 月限额 `$30/$120→$15/$60`（5h `142/566`）；OpenCode 官方 [Go 页面](https://opencode.ai/console/go)于 `2026-12-03T03:05:04Z` 独立复读，显示 **29 款**，Argon `$15/$60`、估算 `142/566` 次每 5h，目录不含 `GLM-5.2` 与 `Kimi K2.7 Code`，与上游 patch 说法一致。官方文档的 Argon 50% 优惠截止 `2026-11-30`；这与 03:05 页面额度分别记录，不推断折扣期间/价格机制。 | 本库先前记载的 **32 款、Argon `$30/$120`** 定位为 `2026-12-01` 历史观察，不再作为当前值。 |
+| ✅ | **OpenCode Go 共享额度** | [Go 额度文档](https://opencode.ai/docs/console/go/#usage-limits)明确付费模型共用一池，各模型美元值是单模型月用量等价示例；5h 是月额度 20%（首次使用起算），周额度 50%（周一 00:00 UTC 重置），月额度按新付费周期重置。 | 切换模型不会增加总额度；12/01 的 $12/$30/$60 仅适用于当时月等价上限 $60 的模型。 |
+| ✅ | **GLM-5.4 国际 API** | [Z.ai 国际 API](https://docs.z.ai/guides/overview/pricing) GLM-5.4：`$1.40 / $0.26 / $4.40`（未缓存输入 / 缓存命中 / 输出，每百万 token），缓存存储限时免费；智谱国内 API 人民币价格待核。 | 不把国际美元价套到国内 API 或 Coding Plan。 |
+| ✅ | **Gemini Omni Flash** | [官方变更日志](https://ai.google.dev/gemini-api/docs/changelog)确认 12/03 起 1.1 旧 ID 自动路由至 [Gemini Omni 1.2 Flash](https://ai.google.dev/gemini-api/docs/pricing#gemini-omni-1.2-flash)；Standard 视频输出 $17.50 → $12.00 / 百万 token（720p 约 $0.10 → $0.07 / 秒）。 | 旧 ID 也按 1.2 费率结算；12/03 是迁移生效日，不是 1.2 首发。 |
+| ✅ | **Amazon Ergo 计费** | [Ergo 官方模型卡](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)明确 Standard / Flex / Batch 同价；有 Global 和 US Geo 跨区路由，无区内路由。 | 按推理配置选费率，不给 Ergo 套通用 Batch 五折。 |
+| ✅ | **CometAPI / LinkModel 截止口径** | [CometAPI](https://www.cometapi.com/campaigns/black-friday/) 12/03 05:00 UTC（北京 13:00）；[LinkModel](https://www.linkmodel.ai/blog/deepseek-v4-1-flash-vs-glm-5-3-flash) 12/02 23:59 PST，即 12/03 07:59 UTC（北京 15:59）。 | 统一首页、活动表和时间线，不把 PST 的 12/02 当作北京时间。 |
+| ✅ | **Perplexity Orchestrator 免费窗口** | [官方目录](https://docs.perplexity.ai/docs/orchestrator/models)确认 DeepSeek V4.1 Flash、GLM-5.3 Flash 的输入、输出及缓存读取免费至 12/15；[官方限额](https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers)为每组织每模型 100 万 token/分钟、500 万 token/小时，缓存输入计入。 | 不等同 Pro 订阅或 ZDR；DeepSeek 未确认是 1017。 |
+| ✅ | **CodingPass Go 单模型额度** | [官方额度表](https://codingpass.ai/usage-limits)列 Flash 1017 在 Go 的月 / 周 / 5h 上限为 $40 / $30 / $6.66，共享池仍为 $60 / $30 / $10；目录的 $125 对应 Plus。 | 单模型和共享窗口同时生效；周窗口从账单日开始。 |
 
 ---
 

@@ -9,7 +9,7 @@
 [![Models](https://img.shields.io/badge/接口快照模型-37%20款-16a34a?style=flat-square)](#1-聊天模型19-款)
 [![Concurrency](https://img.shields.io/badge/并发配额-Go%2020%20%2F%20Pro%2040-7c3aed?style=flat-square)](#5-更新与巡检提示)
 
-[🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 专节](./AI_PRICING_MASTER.md#29-openkodoopenkododev共享池按模型倍率扣-credits-80--40)
+[🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 专节](./AI_PRICING_MASTER.md#29-openkodoopenkododev共享池按模型倍率扣-credits-89--45)
 
 ---
 
@@ -18,44 +18,51 @@
 </div>
 
 > [!NOTE]
-> **数据源与口径说明**
-> - **当前边界（2026-12-03）**：本页逐模型表是 12/01 `23:15Z` 的 37 款历史接口快照，不是当前全量目录。较早 12/03 API 快照曾为 36 款。两次 API 读取（`02:44:52–02:44:54 UTC`）均为 32 款；`03:05:06Z` 再读仍为 32 款（14 chat + 18 video）；官网 `/models` HTML（`02:44:54–02:44:55 UTC`）为 36 个唯一模型行。网页有而两次 API 均无的 ID 为 `glm-5.2`、`MiniMax-M2.7`、`MiniMax-M2.7-highspeed`、`MiniMax-M3`；不据此推断下线。12/02 官网 38 款为更早历史差异。
-> - **价格冲突**：`deepseek-v4.1-flash-economy` 的 API 标准价 `$0.24/$0.96`、offpeak `$0.12/$0.48`，与 12/02 官网记录的标准 `$0.12/$0.48`、峰时 `$0.24/$0.96` 相反；API 没有峰谷时段定义。未能核实的现价不补写到下方历史表。详见 [12/03 changelog](./changelog.md#review-2026-12-03)。
-> - **数据来源**：[`https://api.openkodo.dev/api/public/plans`](https://api.openkodo.dev/api/public/plans)（下表保留 12/01 `23:15Z` 复核的 37 款接口快照）。
-> - **12/02 官网补充**：[官网模型目录](https://openkodo.dev/models)已列 **38 款（20 聊天 + 18 视频）**，重新列出的 `deepseek-v4.1-flash-economy` 输入 / 输出标准价 $0.12 / $0.48、峰时价 $0.24 / $0.96（每百万 token），[Go 定价表](https://openkodo.dev/pricing)列其单模型月上限 $100，仍受 Go 共享额度约束。新版接口与实际调用未核验，未并入下表。
-> - **计划级配额**：Go `$9.9/月`（`$99/年` · 月度池 `$100` · 5h `$25` / 70,000 次 · 周 `$50` · **并发 20** · 150 RPM · 3 Key）；Pro `$19.9/月`（`$199/年` · 月度池 `$250` · 5h `$50` / 140,000 次 · 周 `$100` · **并发 40（官网与接口一致）** · 300 RPM · 6 Key）。
-> - **计价字段**：表内历史聊天输入/输出与 cache 读/写取 API 基准字段（`*_price_micros_per_mtok`）；视频取 `per_second_micros` / `per_second_tiers`。当前公开 API 模型对象还返回 `credit_multiplier`；本次 14 个 chat 的范围为 `1.2–4.3`。官方 JS bundle `https://openkodo.dev/assets/index-DucM56XJ.js` 于 `2026-12-03T03:05:05Z` 观察到套餐扣费公式 `round(基准费用 × credit_multiplier)`，倍率缺失或非正时 fallback 为 `1.0`。据此推导的有效单价仅供估算，不是实际账单验证；钱包余额接续是否应用倍率待核。`—` 表示接口值为 `0` 或不单独收费。
-> - **峰谷价字段（12-01 / 12-02 复核）**：本接口快照中只有 `deepseek-v4-pro-0813`（`0.66 / 1.98`，cache 读 `0.022`）与 `hy4-flash`（`0.18 / 0.72`，cache 读 `0.004`）保留非零 `offpeak_*` 字段（`deepseek-v4.1-flash-1017` 的 `offpeak_*` 已于 11-30 15:17Z 清零，`deepseek-v4.1-flash-economy` 不在此接口快照）。接口仍未返回峰谷时段定义（此前工作日 `UTC 01:00–04:00`、`06:00–10:00` 仅作历史参考 / 🔍 待核）。
-> - **长上下文**：GPT 8 款模型的 `high_rate_threshold_tokens` 为 `272,000`，超过阈值按 `high_*` 字段计价，下表展示基准价。
-> - **单模型限额**：`Go 月上限` / `Go 5h 次` 均为 **Go** 档配额；Pro 档以 `model_limits_detail.pro` 为准——除 `hy4` 为 **×2.5**（`$150` / `6,000 次`）外，其余模型均为 **×2**。
-> - **目录构成（`2026-12-01 23:15Z` API 历史快照）**：共计 **37 款** = `19` 聊天 + `18` 视频（原 4 款图像与 2 款嵌入模型已于 `2026-12-01` 接口更新中全部下架）。
+> **数据源与口径摘要（2026-12-03）**
+> - **页面定位**：下方逐模型表为 `12/01 23:15Z` 的 **37 款历史接口快照**（19 聊天 + 18 视频）；`12/03` 实时 API 为 **32 款**（14 chat + 18 video），官网 `/models` 为 36 行。
+> - **计划级配额**：Go `$9.9/月`（`$99/年` · 池 `$100` · 5h `$25` / 70k req · 周 `$50` · **20 并发** · 150 RPM · 3 Key）；Pro `$19.9/月`（`$199/年` · 池 `$250` · 5h `$50` / 140k req · 周 `$100` · **40 并发** · 300 RPM · 6 Key）。
+> - **12/05 官网补充**：[官网 Pricing](https://openkodo.dev/pricing) 与 [Billing](https://openkodo.dev/docs/billing) 当前均列 Go **3** / Pro **20** 个 API Key；12/03 的 Pro **6** 个为旧快照，不代表当前公开规格。定价页仍写共用额度池、不按模型分别限流；[官方 X 预告](https://x.com/OpenKodo/status/2128923662036410426)将采用固定模型额度，但实际生效时间与扣减规则本轮未验证。
+> - **计价与倍率**：官网取消单模型月上限、改为共用池 + `credit_multiplier`（`round(基准费用 × credit_multiplier)`）；下表基准价取 `*_price_micros_per_mtok`（视频取 `per_second_micros` / `per_second_tiers`），`—` 表示 `0` 或不单独收费；GPT 8 款超 `272,000` token 按 `high_*` 计价。
+> - **来源与冲突**：数据源 [`api.openkodo.dev/api/public/plans`](https://api.openkodo.dev/api/public/plans)；`deepseek-v4.1-flash-economy` 12/02 官网与 API 峰谷价相反，详见 [12/03 changelog](./changelog.md#review-2026-12-03)。
 
+<details>
+<summary><b>📋 展开查看：数据源字段说明、峰谷口径与 12/01–12/03 历史边界明细</b></summary>
 
+- **目录边界明细（12/01–12/03）**：本页逐模型表是 `12/01 23:15Z` 复核的 37 款历史接口快照（原 4 款图像与 2 款嵌入已于 12/01 下架）；较早 12/03 API 快照曾为 36 款；两次 API 读取（`02:44:52–02:44:54 UTC`）与 `03:05:06Z` 再读均为 32 款（14 chat + 18 video）；官网 `/models` HTML（`02:44:54–02:44:55 UTC`）为 36 个唯一模型行。网页有而两次 API 均无：`glm-5.2`、`MiniMax-M2.7`、`MiniMax-M2.7-highspeed`、`MiniMax-M3`（不据此推断下线）。
+- **12/02 官网补充**：[官网模型目录](https://openkodo.dev/models)曾列 **38 款（20 聊天 + 18 视频）**，重列 `deepseek-v4.1-flash-economy`（标准 `$0.12 / $0.48`、峰时 `$0.24 / $0.96`），[Go 定价表](https://openkodo.dev/pricing)列其单模型月上限 `$100`；新版接口与实际调用未核验，未并入下表。
+- **峰谷价字段（12-01 / 12-02 复核）**：12/01 接口快照中仅 `deepseek-v4-pro-0813`（`0.66 / 1.98`，cache 读 `0.022`）与 `hy4-flash`（`0.18 / 0.72`，cache 读 `0.004`）保留非零 `offpeak_*` 字段（`deepseek-v4.1-flash-1017` 的 `offpeak_*` 已于 `11-30 15:17Z` 清零，`deepseek-v4.1-flash-economy` 不在 12/01 快照内）。接口仍未返回峰谷时段定义（此前工作日 `UTC 01:00–04:00`、`06:00–10:00` 仅作历史参考 / 🔍 待核）。
+- **历史单模型限额**：下表 `Go 月上限` / `Go 5h 次` 均为 **Go** 档历史配额；Pro 档以 `model_limits_detail.pro` 为准——除 `hy4` 为 **×2.5**（`$150` / `6,000 次`）外，其余模型均为 **×2**。当前 API `model_limits` 与 `model_limits_detail` 均为空对象。
+
+</details>
 
 ### 2026-12-03 当前目录与价格补充（不覆盖历史表）
 
-> [API plans](https://api.openkodo.dev/api/public/plans) 于 `02:44:52–02:44:53 UTC` 与 `02:44:53–02:44:54 UTC` 两次读取均为 32 款（14 chat + 18 video）；[官网模型目录](https://openkodo.dev/models) 于 `02:44:54–02:44:55 UTC` 抓取为 36 个唯一模型行。网页有而两次 API 均无：`glm-5.2`、`MiniMax-M2.7`、`MiniMax-M2.7-highspeed`、`MiniMax-M3`。较早 12/03 API 的 36 款记录及下方 37 款静态表（12/01）均作为历史快照保留；API 于 `03:05:06Z` 再读仍为 32 款（14 chat + 18 video）；不从目录差异推断模型下线。API 的 `model_limits` 与 `model_limits_detail` 当前均为空对象，官网 [Pricing](https://openkodo.dev/pricing) 文案写明共用额度池、不再设置单模型额度上限。实际请求是否均无模型级限额尚未通过调用验证。
->
-> API 当前套餐对象：Go `$9.90/月` / `$99/年`、`$100` included credits、20 并发、70,000 req/5h、5h credits `$25`、周 credits `$50`；Pro `$19.90/月` / `$199/年`、`$250` included credits、40 并发、140,000 req/5h、5h credits `$50`、周 credits `$100`。套餐额度耗尽后钱包余额扣款是否乘 `credit_multiplier`，当前 API、Pricing 页面与本次 JS 观察均未明确，待核。官网 Pricing 另列 Max `$99/月`、`$1,250` 额度；Max 未出现在本次 API `plans` 列表，结账可用性待核。
->
-> 本轮模型级交叉核验如下（$/百万 token；API 与官网目录当前列价）：
->
-> | 模型 ID | 输入 / 输出 | 备注 |
-> | :--- | ---: | :--- |
-> | `gpt-6.1-terra` | `$0.138889 / $0.694444` | 历史快照 `$1 / $5`，现价下调 |
-> | `gpt-6.2-sol` | `$0.277778 / $1.388889` | 历史快照 `$2 / $10`，现价下调 |
-> | `gpt-6.2-astra` | `$1.111111 / $5.555556` | 历史快照 `$8 / $40`，现价下调 |
-> | `claude-fable-5-2` | `$8 / $40` | 12/03 当前 API 目录存在 |
-> | `claude-opus-5-5` | `$4 / $20` | 12/03 当前 API 目录存在 |
-> | `claude-sonnet-5-5` | `$2 / $10` | 12/03 当前 API 目录存在 |
-> | `hy4` | `$0.833333 / $2.50` | 较 12/01 表价 `$6 / $18` 下调 |
-> | `hy4-flash` | `$0.069444 / $0.277778` | 较 12/01 表价 `$0.50 / $2` 下调 |
->
-> 完整来源差异、更新时间和未核边界见 [2026-12-03 changelog](./changelog.md#review-2026-12-03)。
+- **实时口径**：API 返回 **32 款（14 chat + 18 video）**，官网 `/models` 为 36 行；`model_limits` 均为空对象，官网 [Pricing](https://openkodo.dev/pricing) 写明共用池、取消单模型上限（实际调用未测）。Max `$99/月` / `$1,250` 仅官网列出，API `plans` 未返回、结账可用性待核。
+- **计价公式**：官方 JS bundle [`index-DucM56XJ.js`](https://openkodo.dev/assets/index-DucM56XJ.js) 扣 credits 公式为 `round(基准费用 × credit_multiplier)`（缺失或非正回退 `1.0`；套餐耗尽转钱包是否乘倍率待核）。下方有效单价为公式推导，非实际账单验证。
+
+<details>
+<summary><b>🔍 展开查看：12/03 API vs 官网目录差异与 JS Bundle 审计说明</b></summary>
+
+- **抓取时间戳**：[API plans](https://api.openkodo.dev/api/public/plans) 于 `02:44:52–02:44:54 UTC` 两次读取及 `03:05:06Z` 再读均为 32 款；[官网模型目录](https://openkodo.dev/models) 于 `02:44:54–02:44:55 UTC` 抓取为 36 行；JS bundle 于 `2026-12-03T03:05:05Z` 直接读取官网所得（并非上游 compare patch 文件）。
+- **目录差异与 MiniMax 口径**：网页有而 API 无：`glm-5.2`、`MiniMax-M2.7`、`MiniMax-M2.7-highspeed`、`MiniMax-M3`（仅来源与时间快照差异，不据此推断下架）。上游 patch 曾称 MiniMax 倍率 `1.0`，本次 API 14 个 chat 倍率为 `1.2–4.3` 且不含 MiniMax，JS 通用 fallback 亦不证明特定模型当前倍率。
+- **完整差异与边界**：见 [2026-12-03 changelog](./changelog.md#review-2026-12-03)。
+
+</details>
+
+**本轮模型级交叉核验（$/百万 token；API 与官网目录当前列价）**：
+
+| 模型 ID | 输入 / 输出 | 备注 |
+| :--- | ---: | :--- |
+| `gpt-6.1-terra` | `$0.138889 / $0.694444` | 历史快照 `$1 / $5`，现价下调 |
+| `gpt-6.2-sol` | `$0.277778 / $1.388889` | 历史快照 `$2 / $10`，现价下调 |
+| `gpt-6.2-astra` | `$1.111111 / $5.555556` | 历史快照 `$8 / $40`，现价下调 |
+| `claude-fable-5-2` | `$8 / $40` | 12/03 当前 API 目录存在 |
+| `claude-opus-5-5` | `$4 / $20` | 12/03 当前 API 目录存在 |
+| `claude-sonnet-5-5` | `$2 / $10` | 12/03 当前 API 目录存在 |
+| `hy4` | `$0.833333 / $2.50` | 较 12/01 表价 `$6 / $18` 下调 |
+| `hy4-flash` | `$0.069444 / $0.277778` | 较 12/01 表价 `$0.50 / $2` 下调 |
 
 ### 2026-12-03 `credit_multiplier` 字段与推导单价（API 03:05:06Z；JS 03:05:05Z）
-
-> 2026-12-03T03:05:06Z 读取 [`api/public/plans`](https://api.openkodo.dev/api/public/plans)：响应共 **32 款（14 chat + 18 video）**；API 模型对象直接提供 `credit_multiplier`。官网当前 bundle [`index-DucM56XJ.js`](https://openkodo.dev/assets/index-DucM56XJ.js) 于 `2026-12-03T03:05:05Z` 观察到扣 credits 公式 `round(基准费用 × credit_multiplier)`，并在倍率缺失或非正时回退至 `1.0`；该代码是本轮直接读取官网所得，并非指定上游 compare patch 的文件内容。下表仅列 API 此次返回的聊天模型，单位为每百万 token；有效单价 = 基准价 × 倍率，四舍五入展示。它是字段和公式推导，不是实际结算/账单验证。当前 API 14 个 chat 的倍率范围是 `1.2–4.3`；上游 patch 中 MiniMax `1.0` 的说法单列为上游资料，本次 API 不含 MiniMax，不能视为当前 14 款 API 观察。API 当前只列 Go / Pro；官网 Pricing 另列 Max `$99/月`、`$1,250` credits，Max 未出现在 API `plans` 响应。
 
 | 模型 ID | API 基准输入/输出 ($/M) | API `credit_multiplier` | 推导有效输入/输出 (credits/M) |
 | :--- | ---: | ---: | ---: |
@@ -73,8 +80,6 @@
 | `gpt-6.1-terra` | `0.1389 / 0.6944` | `4.3×` | `0.5972 / 2.9861` |
 | `gpt-6.2-astra` | `1.1111 / 5.5556` | `4.3×` | `4.7778 / 23.8889` |
 | `gpt-6.2-sol` | `0.2778 / 1.3889` | `4.3×` | `1.1944 / 5.9722` |
-
-> 上述 API 读取时，`glm-5.2` 与三款 MiniMax 仍出现在官网模型目录但不在 API 响应中；这仅为来源与时间快照差异，不据此推断下架。上游 patch 曾称 MiniMax 倍率 `1.0`；本次 API 14 个 chat 的倍率为 `1.2–4.3`，该 `1.0` 不属于此 API 样本，JS 的通用 fallback 也不证明这些特定模型当前倍率。套餐 API 字段：Go `$9.90/月`、`$99/年`、`$100` credits、5h `$25`、周 `$50`、20 并发；Pro `$19.90/月`、`$199/年`、`$250` credits、5h `$50`、周 `$100`、40 并发。官网网页 Max 与 API 目录的差异以及 API/官网标价口径仍按各自来源记录。
 
 ---
 
@@ -155,15 +160,23 @@
 ## 5. 更新与巡检提示
 
 > [!TIP]
-> **历史快照及 2026-12-03 巡检边界**
-> - **接口历史快照**：`2026-12-01T23:15:44Z`；Go 计划 `updated_at` = `2026-11-30T01:50:42Z`，Pro 计划 `updated_at` = `2026-11-30T16:34:16Z`，当时最新模型更新 = **`2026-12-01T23:15:44Z`**（当次 37 款历史表）。12/03 API 的 Go `updated_at` 为 `2026-12-03T00:13:21Z`，Pro 为 `2026-11-30T16:34:16Z`，模型最新为 `2026-12-02T15:00:59Z`；截至 12/03 `02:44Z` API 为 32 款、官网 HTML 为 36 行的来源差异及冲突字段见本页上方与 changelog。
-> - **12-02 目录大幅精简（68 → 37 款，-31）**：
->   - **聊天（29 → 19）**：下架全系 Qwen（`qwen3.6-plus`、`qwen3.7-max`、`qwen3.7-plus`、`qwen3.8-flash`、`qwen3.8-max`）、全系 Kimi（`kimi-k2.7-code`、`kimi-k3`、`kimi-k3.1-pro`）、`deepseek-v4.1-flash-economy` 与 `MiniMax-M3.1-Flash`。
->   - **单价上调**：`glm-5.3-flashx`（`2026-12-01T16:06:10Z`）输入/输出由 `0.37 / 1.25` 调为 **`0.3944 / 1.3803`**，cache 读由 `0.075` 调为 **`0.1124`**。
->   - **多模态与嵌入（33+4+2 → 18+0+0）**：下架全部 4 款图像模型、全部 2 款嵌入模型，以及 15 款视频模型（全部 4 款 ByteDance Seedance、全部 7 款 HappyHorse、全部 4 款 MiniMax-H3）。
-> - **计划档位**：Go `$9.9/月`（`$99/年`，pool `$100`，5h `$25`，周 `$50`，**20 并发**，70,000 req/5h）；Pro `$19.9/月`（`$199/年`，pool `$250`，5h `$50`，周 `$100`，**40 并发**，140,000 req/5h）。计划金额与并发无变化。
-> - **早前下架（仍残留在 `model_limits` 中为 0 用量）**：`claude-fable-5-2`、`claude-haiku-5-5`、`claude-opus-5-5`、`claude-sonnet-5-5`（11-30）；`claude-fable-5-1`、`claude-haiku-4-5-20251001`、`claude-opus-4-6/4-7/4-8/5`、`claude-sonnet-4-6/5`（11-28）；`claude-fable-5`、`claude-opus-4-5-20251101`、`claude-sonnet-4-5-20250929`（11-26）。切勿据此判断在售。
+> **巡检边界（2026-12-03）**
 > - **快捷巡检**：定时巡检直接拉取 `api.openkodo.dev/api/public/plans`，比对 `plans[].updated_at`、`models[].updated_at` 与 `models[].code` 集合即可。
+
+> - **当前时间戳**：12/03 API 中 Go `updated_at = 2026-12-03T00:13:21Z`，Pro `updated_at = 2026-11-30T16:34:16Z`，最新模型 `2026-12-02T15:00:59Z`；12/01 历史表基准为 `2026-12-01T23:15:44Z`。
+> - **计划档位**：Go `$9.9/月`（`$99/年`，pool `$100`，5h `$25`，周 `$50`，**20 并发**，70k req/5h）；Pro `$19.9/月`（`$199/年`，pool `$250`，5h `$50`，周 `$100`，**40 并发**，140k req/5h）。
+
+<details>
+<summary><b>🗂️ 展开查看：11/26–12/02 历史下架与调价记录（含残留在 0 用量列表中的旧模型）</b></summary>
+
+- **12-01 / 12-02 目录精简（68 → 37 款，-31）**：
+  - **聊天（29 → 19）**：下架全系 Qwen（`qwen3.6-plus`、`qwen3.7-max`、`qwen3.7-plus`、`qwen3.8-flash`、`qwen3.8-max`）、全系 Kimi（`kimi-k2.7-code`、`kimi-k3`、`kimi-k3.1-pro`）、`deepseek-v4.1-flash-economy` 与 `MiniMax-M3.1-Flash`。
+  - **单价上调**：`glm-5.3-flashx`（`2026-12-01T16:06:10Z`）输入/输出由 `0.37 / 1.25` 调为 **`0.3944 / 1.3803`**，cache 读由 `0.075` 调为 **`0.1124`**。
+  - **多模态与嵌入（33+4+2 → 18+0+0）**：下架全部 4 款图像模型、全部 2 款嵌入模型，以及 15 款视频模型（全部 4 款 ByteDance Seedance、全部 7 款 HappyHorse、全部 4 款 MiniMax-H3）。
+- **早前下架（曾残留在 `model_limits` 中为 0 用量，切勿据此判断在售）**：`claude-fable-5-2`、`claude-haiku-5-5`、`claude-opus-5-5`、`claude-sonnet-5-5`（11-30）；`claude-fable-5-1`、`claude-haiku-4-5-20251001`、`claude-opus-4-6/4-7/4-8/5`、`claude-sonnet-4-6/5`（11-28）；`claude-fable-5`、`claude-opus-4-5-20251101`、`claude-sonnet-4-5-20250929`（11-26）。
+
+</details>
+
 ### 2026-12-05 API 重新拉取（40 款；12/05 09:48 实测真实倍率）
 
 > 2026-12-05 重新拉取 [`api/public/plans`](https://api.openkodo.dev/api/public/plans) 返回 **40 款（16 chat + 24 video）**：**回归 `claude-haiku-5-5`（`$0.1/$0.5`）**、**新增 `gpt-6-luna`（`$0.0139/$0.0694`）** → 聊天 16 款；**新增视频 `HappyHorse 1.1`（i2v/r2v/t2v 各 `$0.18/$0.72`）与 `MiniMax-H3`（`Highspeed`/`Max`）共 6 款** → 视频 24 款。12/03 起公开接口已隐藏 `credit_multiplier` 字段，但 **12/05 09:48 真实 API 扣费实测（`X-OpenKodo-Credits-Used-Micros` 与 `Remaining-Micros` 实扣 1:1 一致）** 证实服务端仍执行暗倍率：
@@ -181,5 +194,4 @@
 | `hy4-flash` | **`0.55×`**（谷时） | **`~$0.04 / $0.15`** | 实测触发谷时半价 |
 
 > `claude-opus-5-5` / `claude-sonnet-5-5` 在 Go 档仍返回 `HTTP 403 model_not_in_plan`（限 `Pro / Max`）。高频变动延续，维持画中线暂不参与评分；真实计费链路已透明化，但后端仍执行分组暗倍率。
-
 
