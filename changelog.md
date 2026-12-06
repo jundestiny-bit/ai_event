@@ -4,7 +4,7 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--05-2563eb?style=flat-square)](./changelog.md)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--06-2563eb?style=flat-square)](./changelog.md)
 [![PR Synced](https://img.shields.io/badge/PR%20同步-PR%20%231~%235%20%2B%2012%2F03%20抽查-16a34a?style=flat-square)](#review-2026-12-03)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
@@ -15,6 +15,16 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="review-2026-12-06"></a>
+
+## 2026-12-06 复核（腾讯云个人 Token Plan）
+
+| 状态 | 平台 / 主题 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| ✅ | **腾讯云个人 Token Plan 12 月活动** | [官方活动](https://cloud.tencent.com/document/product/1823/140042)为北京时间 `12/04 00:00–12/15 12:00`；通用版与 Hy 版的 Hy4 **5 折**、Hy4 Flash **8.8 折**；通用版的托管 `deepseek-v4.1-flash-1017` **3 折**、Kimi K3.1 Pro **6.5 折**、Step 5 **5.5 折**。 | 原厂直供 `deepseek/deepseek-flash` 仍按[标准积分](https://cloud.tencent.com/document/product/1823/133811)抵扣；月底 [TokenHub 按量 5 折](https://cloud.tencent.com/document/product/1823/130055/)仅限旗舰 `hy4`，不等同于套餐优惠。 |
 
 ---
 
