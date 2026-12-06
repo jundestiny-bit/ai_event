@@ -1,82 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="100%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
-<rect width="1280" height="560" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
-<rect x="0" y="0" width="1280" height="74" rx="16" fill="#f8fafc"/>
-<rect x="0" y="58" width="1280" height="16" fill="#f8fafc"/>
-<line x1="0" y1="74" x2="1280" y2="74" stroke="#e2e8f0" stroke-width="1"/>
-<text x="28" y="34" font-size="20" font-weight="700" fill="#0f172a">🔥 2026 年 12 月高性价比优惠窗口 &amp; 截止雷达</text>
-<text x="28" y="57" font-size="13" fill="#475569">基准时间：2026-12-03 14:40 (UTC+8) · 按紧迫度排序 · 另含 AWS Kiro 首升送 500 credits / Z.ai 季8年7常年优惠</text>
-<rect x="945" y="22" width="94" height="26" rx="13" fill="#fef2f2" stroke="#fca5a5"/>
-<text x="992" y="39" font-size="12" font-weight="600" fill="#991b1b" text-anchor="middle">🔴 24h 内截止</text>
-<rect x="1050" y="22" width="96" height="26" rx="13" fill="#fffbeb" stroke="#fcd34d"/>
-<text x="1098" y="39" font-size="12" font-weight="600" fill="#92400e" text-anchor="middle">🟡 本周截止</text>
-<rect x="1157" y="22" width="96" height="26" rx="13" fill="#ecfdf5" stroke="#6ee7b7"/>
-<text x="1205" y="39" font-size="12" font-weight="600" fill="#065f46" text-anchor="middle">🟢 中下旬活跃</text>
-<text x="28" y="102" font-size="12" font-weight="700" fill="#64748b">平台 / 活动名称</text>
-<text x="575" y="102" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle">12 月有效时间轴 (12/03 → 12/31)</text>
-<text x="890" y="102" font-size="12" font-weight="700" fill="#64748b">截止时间 &amp; 核心优惠力度</text>
-<line x1="24" y1="112" x2="1256" y2="112" stroke="#e2e8f0" stroke-width="1"/>
-<line x1="290.0" y1="120" x2="290.0" y2="492" stroke="#f1f5f9" stroke-width="1.5" stroke-dasharray="4 4"/>
-<text x="290.0" y="514" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">12/03</text>
-<line x1="371.4" y1="120" x2="371.4" y2="492" stroke="#f1f5f9" stroke-width="1.5" stroke-dasharray="4 4"/>
-<text x="371.4" y="514" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">12/07</text>
-<line x1="432.5" y1="120" x2="432.5" y2="492" stroke="#f1f5f9" stroke-width="1.5" stroke-dasharray="4 4"/>
-<text x="432.5" y="514" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">12/10</text>
-<line x1="534.3" y1="120" x2="534.3" y2="492" stroke="#f1f5f9" stroke-width="1.5" stroke-dasharray="4 4"/>
-<text x="534.3" y="514" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">12/15</text>
-<line x1="656.4" y1="120" x2="656.4" y2="492" stroke="#f1f5f9" stroke-width="1.5" stroke-dasharray="4 4"/>
-<text x="656.4" y="514" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">12/21</text>
-<line x1="737.9" y1="120" x2="737.9" y2="492" stroke="#f1f5f9" stroke-width="1.5" stroke-dasharray="4 4"/>
-<text x="737.9" y="514" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">12/25</text>
-<line x1="860.0" y1="120" x2="860.0" y2="492" stroke="#f1f5f9" stroke-width="1.5" stroke-dasharray="4 4"/>
-<text x="860.0" y="514" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">12/31</text>
-<text x="575" y="538" font-size="12" fill="#64748b" text-anchor="middle">横坐标：2026 年 12 月日期 (12/03 起算)</text>
-<text x="32" y="144" font-size="13.5" font-weight="700" fill="#0f172a">LinkModel 黑五</text>
-<rect x="290.0" y="129" width="18.0" height="20" rx="10" fill="#dc2626" opacity="0.88"/>
-<rect x="885" y="127" width="118" height="22" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="0.8"/>
-<text x="944" y="142" font-size="11.5" font-weight="700" fill="#991b1b" text-anchor="middle">今日 15:59 北京</text>
-<text x="1014" y="142" font-size="12.5" fill="#334155">8 款模型最高省 55% · Build Fund</text>
-<rect x="24" y="163" width="1232" height="39" rx="8" fill="#f8fafc"/>
-<text x="32" y="185" font-size="13.5" font-weight="700" fill="#0f172a">DeepAI BLACKFRIDAY</text>
-<rect x="290.0" y="170" width="27.1" height="20" rx="10" fill="#dc2626" opacity="0.88"/>
-<rect x="885" y="168" width="118" height="22" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="0.8"/>
-<text x="944" y="183" font-size="11.5" font-weight="700" fill="#991b1b" text-anchor="middle">明早 07:59 北京</text>
-<text x="1014" y="183" font-size="12.5" fill="#334155">码 BLACKFRIDAY 30% off (Pro $6.99)</text>
-<text x="32" y="226" font-size="13.5" font-weight="700" fill="#0f172a">OpenDesign 黑五加码</text>
-<rect x="290.0" y="211" width="40.7" height="20" rx="10" fill="#d97706" opacity="0.88"/>
-<rect x="885" y="209" width="118" height="22" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="0.8"/>
-<text x="944" y="224" font-size="11.5" font-weight="700" fill="#92400e" text-anchor="middle">12/05 00:00 北京</text>
-<text x="1014" y="224" font-size="12.5" fill="#334155">Go 2× / Pro 10× 用量 · 可见文案待核</text>
-<rect x="24" y="245" width="1232" height="39" rx="8" fill="#f8fafc"/>
-<text x="32" y="267" font-size="13.5" font-weight="700" fill="#0f172a">OpenAI Business 加量</text>
-<rect x="290.0" y="252" width="81.4" height="20" rx="10" fill="#d97706" opacity="0.88"/>
-<rect x="885" y="250" width="118" height="22" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="0.8"/>
-<text x="944" y="265" font-size="11.5" font-weight="700" fill="#92400e" text-anchor="middle">12/07 截止</text>
-<text x="1014" y="265" font-size="12.5" fill="#334155">新工作区活动 · Fast mode 至 12/31</text>
-<text x="32" y="308" font-size="13.5" font-weight="700" fill="#0f172a">Anthropic 全量重置</text>
-<rect x="290.0" y="293" width="142.5" height="20" rx="10" fill="#059669" opacity="0.88"/>
-<rect x="885" y="291" width="118" height="22" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="0.8"/>
-<text x="944" y="306" font-size="11.5" font-weight="700" fill="#065f46" text-anchor="middle">12/10 14:00 PT</text>
-<text x="1014" y="306" font-size="12.5" fill="#334155">免费 1 次重置全模型 5h/周限额</text>
-<rect x="24" y="327" width="1232" height="39" rx="8" fill="#f8fafc"/>
-<text x="32" y="349" font-size="13.5" font-weight="700" fill="#0f172a">百度千帆 双十二</text>
-<rect x="290.0" y="334" width="366.4" height="20" rx="10" fill="#059669" opacity="0.88"/>
-<rect x="885" y="332" width="118" height="22" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="0.8"/>
-<text x="944" y="347" font-size="11.5" font-weight="700" fill="#065f46" text-anchor="middle">12/21 截止</text>
-<text x="1014" y="347" font-size="12.5" fill="#334155">新客 5 折 / 老客首续 6 折</text>
-<text x="32" y="390" font-size="13.5" font-weight="700" fill="#0f172a">智谱 GLM-5.3-Flash</text>
-<rect x="290.0" y="375" width="427.5" height="20" rx="10" fill="#059669" opacity="0.88"/>
-<rect x="885" y="373" width="118" height="22" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="0.8"/>
-<text x="944" y="388" font-size="11.5" font-weight="700" fill="#065f46" text-anchor="middle">12/24 截止</text>
-<text x="1014" y="388" font-size="12.5" fill="#334155">Coding Plan 抵扣 5 折 · 5.4 已开放</text>
-<rect x="24" y="409" width="1232" height="39" rx="8" fill="#f8fafc"/>
-<text x="32" y="431" font-size="13.5" font-weight="700" fill="#0f172a">CodingPass 早鸟锁定</text>
-<rect x="290.0" y="416" width="447.9" height="20" rx="10" fill="#2563eb" opacity="0.88"/>
-<rect x="885" y="414" width="118" height="22" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="0.8"/>
-<text x="944" y="429" font-size="11.5" font-weight="700" fill="#1e40af" text-anchor="middle">12/25 截止</text>
-<text x="1014" y="429" font-size="12.5" fill="#334155">12/26 起 Go/Plus/Studio 全面涨价</text>
-<text x="32" y="472" font-size="13.5" font-weight="700" fill="#0f172a">年底收官集群 (5 项)</text>
-<rect x="290.0" y="457" width="570.0" height="20" rx="10" fill="#2563eb" opacity="0.88"/>
-<rect x="885" y="455" width="118" height="22" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="0.8"/>
-<text x="944" y="470" font-size="11.5" font-weight="700" fill="#1e40af" text-anchor="middle">12/31 截止</text>
-<text x="1014" y="470" font-size="12.5" fill="#334155">Copilot 30% / Hy4 5折 / Deepgram 返赠</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" width="100%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="urgentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="warnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+    <linearGradient id="infoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="stableGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1120" height="440" rx="14" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1118" height="438" rx="13" fill="none" stroke="#334155" stroke-width="1"/>
+
+  <text x="32" y="38" fill="#f8fafc" font-size="19" font-weight="700">2026 年 12 月 AI 优惠、迁移与涨价时间轴（截止日预警）</text>
+  <text x="32" y="60" fill="#94a3b8" font-size="12.5">基准时间：2026-12-06（已剔除 12/03–12/05 到期窗口 · 含腾讯云 12/10 旧 Flash 下线与 12/15 个人 Token Plan 折抵 · 按截止紧迫度排序）</text>
+
+  <!-- Legend -->
+  <g transform="translate(32, 76)">
+    <rect x="0" y="0" width="12" height="12" rx="3" fill="url(#urgentGrad)"/>
+    <text x="18" y="10" fill="#cbd5e1" font-size="11.5">极紧迫（≤ 5 天截止）</text>
+    <rect x="155" y="0" width="12" height="12" rx="3" fill="url(#warnGrad)"/>
+    <text x="173" y="10" fill="#cbd5e1" font-size="11.5">中旬截止（12/15）</text>
+    <rect x="300" y="0" width="12" height="12" rx="3" fill="url(#infoGrad)"/>
+    <text x="318" y="10" fill="#cbd5e1" font-size="11.5">下旬涨价/折扣截止（12/21–25）</text>
+    <rect x="505" y="0" width="12" height="12" rx="3" fill="url(#stableGrad)"/>
+    <text x="523" y="10" fill="#cbd5e1" font-size="11.5">年底收官窗口（12/31）</text>
+  </g>
+
+  <!-- Axis: x=260 (12/05) to x=1060 (12/31), span=800px over 26 days (~30.77px/day) -->
+  <!-- 12/05: 260 | 12/07: 322 | 12/10: 414 | 12/15: 568 | 12/21: 752 | 12/25: 875 | 12/31: 1060 -->
+  <g stroke="#334155" stroke-width="1" stroke-dasharray="4,4">
+    <line x1="260" y1="104" x2="260" y2="392"/>
+    <line x1="322" y1="104" x2="322" y2="392"/>
+    <line x1="414" y1="104" x2="414" y2="392"/>
+    <line x1="568" y1="104" x2="568" y2="392"/>
+    <line x1="752" y1="104" x2="752" y2="392"/>
+    <line x1="875" y1="104" x2="875" y2="392"/>
+    <line x1="1060" y1="104" x2="1060" y2="392"/>
+  </g>
+
+  <g fill="#94a3b8" font-size="11.5" font-weight="600" text-anchor="middle">
+    <text x="260" y="414" fill="#38bdf8">12/06 今日</text>
+    <text x="322" y="414" fill="#f87171">12/07</text>
+    <text x="414" y="414" fill="#fb923c">12/10</text>
+    <text x="568" y="414">12/15</text>
+    <text x="752" y="414">12/21</text>
+    <text x="875" y="414">12/25</text>
+    <text x="1060" y="414" fill="#34d399">12/31</text>
+  </g>
+
+  <!-- Row 1: 12/07 (260 -> 322) -->
+  <text x="246" y="132" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">OpenAI Business / 腾讯云 Hy4</text>
+  <rect x="260" y="116" width="62" height="22" rx="5" fill="url(#urgentGrad)"/>
+  <text x="332" y="131" fill="#fca5a5" font-size="11.5" font-weight="600">12/07 截止：OpenAI 首月 5 折 + 火山 GLM-5.4 8 折 + 腾讯云 Hy4 免费</text>
+
+  <!-- Row 2: 12/10 (260 -> 414) -->
+  <text x="246" y="172" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">腾讯云旧版 Flash / Anthropic</text>
+  <rect x="260" y="156" width="154" height="22" rx="5" fill="url(#urgentGrad)"/>
+  <text x="424" y="171" fill="#fdba74" font-size="11.5" font-weight="600">12/10：腾讯云旧版 Flash 4 款正式下线；Anthropic 全量重置领取截止</text>
+
+  <!-- Row 3: 12/15 (260 -> 568) -->
+  <text x="246" y="212" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">腾讯云 Token Plan / Argon</text>
+  <rect x="260" y="196" width="308" height="22" rx="5" fill="url(#warnGrad)"/>
+  <text x="578" y="211" fill="#fde047" font-size="11.5" font-weight="600">12/15：腾讯云个人 Token Plan 折抵(12:00) · Argon 转 Carbon · Perplexity</text>
+
+  <!-- Row 4: 12/21 (260 -> 752) -->
+  <text x="246" y="252" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">百度千帆双十二专场</text>
+  <rect x="260" y="236" width="492" height="22" rx="5" fill="url(#infoGrad)"/>
+  <text x="762" y="251" fill="#7dd3fc" font-size="11.5" font-weight="600">12/21 截止：新客 0.01 元 + 满 200 返 200</text>
+
+  <!-- Row 5: 12/24 (260 -> 844) -->
+  <text x="246" y="292" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">智谱 GLM-5.3-Flash 5 折</text>
+  <rect x="260" y="276" width="584" height="22" rx="5" fill="url(#infoGrad)"/>
+  <text x="854" y="291" fill="#7dd3fc" font-size="11.5" font-weight="600">12/24 截止：API 限时 5 折</text>
+
+  <!-- Row 6: 12/25 (260 -> 875) -->
+  <text x="246" y="332" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">CodingPass 早鸟锁定</text>
+  <rect x="260" y="316" width="615" height="22" rx="5" fill="url(#infoGrad)"/>
+  <text x="885" y="331" fill="#93c5fd" font-size="11.5" font-weight="600">12/25 截止（12/26 全面涨价）</text>
+
+  <!-- Row 7: 12/31 (260 -> 1060) -->
+  <text x="246" y="372" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">年底收官活动集群</text>
+  <rect x="260" y="356" width="800" height="22" rx="5" fill="url(#stableGrad)"/>
+  <text x="660" y="371" fill="#0f172a" font-size="11.5" font-weight="700" text-anchor="middle">12/31 截止：Copilot Fusion 7 折 · 阿里云 5 折 · 火山 10 折抵扣 · BytePlus 65% off · 百度语音 1 元</text>
 </svg>

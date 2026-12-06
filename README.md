@@ -4,29 +4,28 @@
 
 **定时巡检并复核 AI 大模型厂商、Coding Plan 订阅、推理云及 API 聚合平台的真实定价、优惠窗口与避坑情报**
 
-[![Last Updated](https://img.shields.io/badge/最后复核-2026--12--03-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-03)
+[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--06-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-06)
 [![Update Cadence](https://img.shields.io/badge/更新机制-定时巡检-16a34a?style=for-the-badge)](#-定时更新与维护约定)
-[![Window](https://img.shields.io/badge/当前窗口-12月初收尾%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
+[![Window](https://img.shields.io/badge/当前窗口-双12%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
 [![PRs Welcome](https://img.shields.io/badge/社区纠错-PRs%20Welcome-ea580c?style=for-the-badge)](https://github.com/jundestiny-bit/ai_event/pulls)
 
-[📘 2026 总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [📋 OpenKodo 接口价目快照](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线) · [🛡️ 避坑与风控](./AI_PRICING_MASTER.md#十一风险与核实建议)
+[📘 2026 总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [📋 OpenKodo 价目快照](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线) · [🛡️ 避坑与风控](./AI_PRICING_MASTER.md#十一风险与核实建议)
 
 </div>
 
 > [!IMPORTANT]
-> **2026-12-03 核心速报**（详情见 [12/03 变更记录](./changelog.md#review-2026-12-03)）
-> - 🔴 **本周紧迫截止**：**LinkModel**（`12/03 15:59` 北京）· **DeepAI** `BLACKFRIDAY` 30% off（`12/04 07:59` 北京）· **OpenDesign** 黑五（`12/05 00:00` 北京，可见文案待核）· **OpenAI Business** 新工作区活动（`12/07`）· **CometAPI**（`12/03 13:00` 北京）已到点。
-> - 🆕 **AWS re:Invent 上新**：**Amazon Ergo** 开源权重 MoE 上线 Bedrock（1M 上下文、`400+ tok/s`，Global 按量 **`$1.00 / $3.00`**、缓存 **`$0.03`**）+ **Bedrock Gateway**；**AWS Kiro** 永久免费 `50 credits/月` + 首升 Pro 赠 `500 trial credits`；**TypingMind** BYOK 买断 50% off / `BLACKFRIDAY2026` 6 折。
-> - ⚠️ **OpenKodo & OpenCode 变动**：OpenKodo 12/03 实测 API `32` 款（官网 `36` 行，含 `1.2–4.3×` 暗倍率；Claude 3 剑客回归、官网列 Max `$99`）；OpenCode Go 现显示 `29` 款、Gemini 4 Argon 月限额 `$15/$60`。
-> - 🟢 **12 月中下旬仍活跃**：Anthropic 免费重置（`12/10 PT`）· 百度双 12（`12/21`）· 智谱 Flash 5 折（`12/24`）· CodingPass 早鸟（`12/25`）· Copilot Fusion 30% / OpenAI Fast mode / 腾讯云 Hy4 5 折 / Deepgram 返赠 / APIXO / SCNet MaaS（`12/31`）。
+> **2026-12-06 核心速报**（详情见 [12/06 变更记录](./changelog.md#review-2026-12-06)）
+> - 🔬 **OpenKodo `12/06` 接口与实测**：目录 `40 → 38` 款（昨日 `503` 的 `claude-haiku-5-5` 与 `gpt-6-luna` 已移出接口并 `404`，官网 Pricing/Billing 文案未撤）；**`Flash Eco` 已修复为峰时 `1.00×` / 谷时 `0.46×`**、**`GPT-6.2` `2.67×–2.89×`**（约常规 4 折）、`6.1-terra` 注入 `~5,225` 系统 token、`MiniMax-M4` 涨价至 `$1.05/$4.05` 且今日 `503`；Pro 确认 `20` Key，维持画中线暂不评分。
+> - 🟢 **国内 & 开源近期关键节点**：**腾讯云**个人 Token Plan 积分折抵（`12/04–12/15 12:00` 北京：Hy4 `5 折`/Flash `8.8 折`/托管 `1017` `3 折`，原厂直供不参与），**旧版 DS V4 Flash 4 个 ID `12/10 00:00` 下线**；**Grok Build** `12/07` 切换 `@Build`；**OpenAI Business** 新建窗口至 `12/07`。
+> - 📊 **第三方 Coding Plan（6 维评分同步）**：`OpenCode Go (88/4.4★)` > `OpenDesign (87/4.4★)` > `Synthetic (83/4.2★)` > `Atlas Cloud (82/4.1★)` = `Kilo Pass (82/4.1★)` > `NanoGPT Pro (81/4.1★)`；OpenDesign 黑五结束转为 `Motion Week` + 年付卡面 7 折，CodingPass 官网为 `12/19/24` 款（早鸟 `12/25`、`12/26` Plus 涨 `33.3%`），DeepAI 标准年付 75 折。
+> - 🟢 **12 月中下旬仍活跃**：Anthropic 免费重置（`12/10 PT`）· Argon 转 Carbon & Perplexity 免费截止（`12/15`）· 百度双 12（`12/21`）· 智谱 Flash 5 折（`12/24`）· CodingPass 早鸟（`12/25`）· Copilot Fusion / OpenAI Fast mode / 腾讯云 Hy4 5 折 / SCNet MaaS（`12/31`）。
 
 <details>
-<summary><b>🔎 展开查看：12/03 接口核验技术细节 &amp; 已截止归档（OpenKodo / OpenCode / 已过期窗口）</b></summary>
+<summary><b>🔎 展开查看：12/05 补充核验、12/03 技术细节 &amp; 已截止归档</b></summary>
 
-- **OpenKodo（12/03 复核）**：较早 12/03 API 快照曾为 36 款；`02:44:52–02:44:54 UTC` 与 `03:05:06Z` 读取均为 **32 款**（14 chat + 18 video），官网 `/models` 为 **36 行**（官网有而 API 无：`glm-5.2`、`MiniMax-M2.7`、`MiniMax-M2.7-highspeed`、`MiniMax-M3`，仅记录差异不推断下线）。GPT 三款降价；官网称共享池且无单模型上限（实际执行未测）；Max `$99/月` / `$1,250` 额度仅官网列出、API `plans` 未返回；API 14 个 chat 的 `credit_multiplier` 为 `1.2–4.3`（官方 JS `index-DucM56XJ.js` 可见公式及缺值回退 `1.0`，钱包是否套倍率待核）。13 家 Coding Plan 现行评分沿用 `ai-subscription` 指定提交 `85b6834d614f49a6f2f04a653f2a6b1f14e20b09` 原表。
-- **OpenCode Go（官网 12/03 03:05:04Z）**：当前 29 款，仅用 Gemini 4 Argon 时 Go/Go Plus 月等价上限 `$15/$60`、5h 估算 `142/566`；`GLM-5.2`、`Kimi K2.7 Code` 不在当前目录；付费模型共享额度池（[Go 额度文档](https://opencode.ai/docs/console/go/#usage-limits)）；50% 优惠已于 11/30 结束。
-- **其余 12/03 核查**：Gemini 4 Argon `12/15` 起转按 Carbon 计费；DigitalOcean HGX H100 12 个月预留 `$3.26/GPU/hour`；Deepgram Flux TTS 消费返赠 1:1 封顶 `$500` 至 `12/31`。
-- **已截止归档（勿再按旧价预算）**：**Swarms Cloud**（`12/02 PT`）；**AppSumo**（北京 `12/02 02:00`）；**HiAPI**（`12/01 15:59` 北京，返利预计 12/03 到账）；**Magnific**（`12/01 08:00 CET`）；**ElevenLabs** 首月试用；**Higgsfield**（`12/01 00:00Z`）；**Google Gemini 4 Argon API** 已恢复 `$4/$20`。
+- **12/05 补充与全网增量**：Google Cloud Agent Platform Deferred 按 Standard 5 折但强制保存交互状态 7 天（不支持 ZDR）；OpenDesign 旗舰扩至 `22` 款；OpenCode Go 实采 `31` 款（新增 `GLM-5.4` / `MiniMax M4`，`Kimi K3.1 Pro` 调至 `$60/$120`）；CodingPass `24` 款（`DS 1017` Plus 5h 翻倍至 `17,700`）；Atlas Cloud `qwen3.8-max` 上调 `3.96/11.88`；避坑新增 **Wilco / OpusClaude** 转售代理预警（不进 13 家评分）。
+- **OpenKodo 12/03 历史技术细节**：`00:13Z` 接口曾 36 款、`02:44Z/03:05Z` 32 款 vs 官网 `/models` 36 行（多 `glm-5.2` 与 3 款 `MiniMax`）；JS `index-DucM56XJ.js` 可见 `round(基准 × credit_multiplier)` 公式。
+- **已截止归档（勿再按旧价预算）**：OpenDesign 黑五（`12/05 00:00`）；DeepAI `BLACKFRIDAY`（`12/04 07:59`）；LinkModel（`12/03 15:59`）；CometAPI（`12/03 13:00`）；Swarms Cloud（`12/02 PT`）；AppSumo（`12/02 02:00`）；HiAPI / Magnific / ElevenLabs / Higgsfield；Google Gemini 4 Argon API 恢复 `$4/$20`。
 
 </details>
 
@@ -42,13 +41,13 @@
 
 | 文档 | 最后复核 | 核心内容 |
 | :--- | :---: | :--- |
-| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-03（指定来源抽查及 OpenKodo 更新）` | **主总纲**：本轮变更入口 · **13 家订阅制 Coding Plan（5 维度 100 分制评分 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
-| **[📝 changelog.md](./changelog.md)** | `2026-12-03（来源核验与上游对照）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
-| **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-03（目录与字段核查）` | **附录 A**：保留 12/01 的 37 款历史价格表，并记录 12/03 API 较早 36 款快照与 02:44Z 两次及 03:05:06Z 再读均为 32 款、官网 36 行及差异 |
+| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-06（全库同步与实时复核）` | **主总纲**：本轮变更入口 · **13 家订阅制 Coding Plan（6 维度 100 分制评分 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
+| **[📝 changelog.md](./changelog.md)** | `2026-12-06（12/05–12/06 增量与实测）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
+| **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-06（38 款实时接口 + 实测）` | **附录 A**：`12/06 09:56` 实时 `38` 款目录、`12/05–12/06` 实测倍率表与 `12/01` 历史对比存档 |
 
-### 🏆 13 家 Coding Plan 5 维度评分 & 价格象限
+### 🏆 13 家 Coding Plan 6 维度评分 & 主体合规象限
 
-![13 家 Coding Plan 5 维度评分与价格象限](./assets/coding-plan-scores.svg)
+![13 家 Coding Plan 6 维度评分与主体合规象限](./assets/coding-plan-scores.svg)
 
 ---
 
@@ -56,11 +55,11 @@
 
 | 你的需求 | 推荐入口 |
 | :--- | :--- |
-| **只看本期变了什么** | [changelog.md · 2026-12-03 复核](./changelog.md#review-2026-12-03)（带复核时间，只列真实变动） |
+| **只看本期变了什么** | [changelog.md · 2026-12-06 复核](./changelog.md#review-2026-12-06)（带复核时间，只列真实变动） |
 | **只想看结论 / 值不值得买** | [总纲 · 一、快速结论（TL;DR）](./AI_PRICING_MASTER.md#一快速结论tldr) + [10.5 选型结论](./AI_PRICING_MASTER.md#selection-summary-105) |
-| **查 13 家 Coding Plan 评分与对比** | [总纲 · 二、订阅制 Coding Plan](./AI_PRICING_MASTER.md#二订阅制-coding-plan13-家) · [2.14 5 维度评分总表](./AI_PRICING_MASTER.md#214-订阅制横向推荐与-5-维度评分总表) · [10 秒决策树](./AI_PRICING_MASTER.md#101-横向选型订阅制) |
+| **查 13 家 Coding Plan 评分与对比** | [总纲 · 二、订阅制 Coding Plan](./AI_PRICING_MASTER.md#二订阅制-coding-plan13-家) · [2.14 6 维度评分总表](./AI_PRICING_MASTER.md#214-订阅制横向推荐与-6-维度评分总表) · [10 秒决策树](./AI_PRICING_MASTER.md#101-横向选型订阅制) |
 | **查某个官方 / 中转 / 国内平台价格** | [三、编程工具](./AI_PRICING_MASTER.md#三编程工具--国内-coding-plan) · [四、大厂官方](./AI_PRICING_MASTER.md#四大厂官方订阅与-api) · [五、国内平台](./AI_PRICING_MASTER.md#五国内大模型平台) · [六、API 中转](./AI_PRICING_MASTER.md#六api-中转--聚合平台) |
-| **盯紧哪些活动今日 / 本周到期** | [总纲 · 9.1 今日截止与近期活跃窗口](./AI_PRICING_MASTER.md#91-今日截止与近期活跃窗口) |
+| **盯紧哪些活动今日 / 本周到期** | [总纲 · 9.1 近期截止与活跃窗口](./AI_PRICING_MASTER.md#91-近期截止与活跃窗口) |
 | **年付前查平台有没有「缩水黑历史」** | [总纲 · 附录 B：历史变更记录](./AI_PRICING_MASTER.md#附录-b历史变更记录) |
 | **查 OpenKodo 逐模型单价与 5h 上限** | [openkodo-models.md](./openkodo-models.md) |
 
