@@ -4,7 +4,7 @@
 
 **全面追踪大模型订阅、Coding Plan、API 中转与推理云的真实定价、额度矩阵与窗口状态**
 
-[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--05-2563eb?style=flat-square)](#latest-change-2026-12-05)
+[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--06-2563eb?style=flat-square)](#latest-change-2026-12-06)
 [![Black Friday](https://img.shields.io/badge/黑五-2026--11--27-111827?style=flat-square)](#九黑五--网一活动时间线)
 [![Cyber Monday](https://img.shields.io/badge/网一-2026--11--30%20已收官-64748b?style=flat-square)](#九黑五--网一活动时间线)
 [![Coding Plans](https://img.shields.io/badge/Coding%20Plan-13%20家对比-16a34a?style=flat-square)](#二订阅制-coding-plan13-家)
@@ -13,7 +13,7 @@
 
 ---
 
-**快速直达**：[〇、本次变更](#latest-change-2026-12-05) · [一、TL;DR](#一快速结论tldr) · [二、13 家 Coding Plan](#二订阅制-coding-plan13-家)（[评分总表](#214-订阅制横向推荐与-5-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
+**快速直达**：[〇、本次变更](#latest-change-2026-12-06) · [一、TL;DR](#一快速结论tldr) · [二、13 家 Coding Plan](#二订阅制-coding-plan13-家)（[评分总表](#214-订阅制横向推荐与-5-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
 
 </div>
 
@@ -23,6 +23,14 @@
 > 2. 信息严格区分 **「官方确认」/「第三方平台活动」/「未确认-传闻」**；价格、额度与截止时间变动极快，订阅前务必回官方页复核。
 > 3. **时间基准（`2026-12-02`）**：黑五（`11/27`）与网一（`11/30`）主窗口已过，当前处于 12 月初收尾及年底延续窗口期。
 > 4. **状态标签**：`🟢 进行中` · `🔴 今日截止` · `🟡 即将截止` · `⚫ 已结束` · `🔍 待核` · `✅ 已确认`
+
+---
+
+<a id="latest-change-2026-12-06"></a>
+
+## 〇、本次变更（2026-12-06 腾讯云活动复核）
+
+> 补录腾讯云个人 Token Plan 12 月积分优惠，区分托管与原厂直供 Flash 1017，收窄月底按量优惠至旗舰 Hy4。详见 [changelog.md](./changelog.md#review-2026-12-06)。
 
 ---
 
@@ -57,7 +65,7 @@
 | **Coding Plan 黑五加码 & 常年折扣** | OpenDesign 黑五截止 `12/05 00:00（北京）`（12/02 实测 HTML 常量仍在，可见文案仍 `🔍 待核`，年付首年折扣矛盾仍在）；Z.ai GLM Coding Plan 季付 8 折 / 年付 7 折 `✅ 官方确认`，GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度），[Z.ai 国际 API](https://docs.z.ai/guides/overview/pricing) GLM-5.4：`$1.40 / $0.26 / $4.40`（未缓存输入 / 缓存命中 / 输出，每百万 token），缓存存储限时免费；智谱国内 API 人民币价格待核。 |
 | **⚠️ OpenKodo 目录精简后官网补回 Flash Eco** | Go `$9.90/月`（年付 `$99`）/ Pro `$19.90/月`（年付 `$199`），并发 Go `20` / Pro `40`。12/03 较早 API / 官网快照曾各计 36 款；12/05 重新拉取返回 **40 款（16 chat + 24 video）**（回归 `claude-haiku-5-5`、新增 `gpt-6-luna`/`HappyHorse`/`MiniMax-H3`）；12/05 09:48 实测真实扣费仍执行暗倍率（GPT-6.2/6.1 `3.28×–3.33×`、`Flash Eco` `2.38×`）。四个只见于网页行的 ID：`glm-5.2`、`MiniMax-M2.7`、`MiniMax-M2.7-highspeed`、`MiniMax-M3`；不据此断言下线。12/02 官网 38 款、12/01 API 37 款和较早 12/03 的 36 款均保留为历史快照。API 与官网 `deepseek-v4.1-flash-economy` 标准/峰时价字段相反，见 [12/03 核查记录](./changelog.md#review-2026-12-03)。本轮未核完整实际调用与结算。 |
 
-| **国内平台转战双 12 与年终窗口** | 百度千帆闲时 2 折 `⚫ 11/30 已到期`、腾讯云 Token Plan 活动 1/4/5 `⚫ 11/30 12:00 已到期`、SCNet 客户端不限量 `⚫ 11/30 已到期`；当前活跃为千帆双十二新客 5 折 / 老客首续 6 折（`🟢 11/23–12/21`）、Mini ¥4.9 5 折（`🟢 至 12/31`）、腾讯云 TokenHub 按量 5 折（`🟢 至 12/31`）、SCNet MaaS（`🟢 至 12/31`）。 |
+| **国内平台转战双 12 与年终窗口** | 百度千帆闲时 2 折 `⚫ 11/30 已到期`、腾讯云 Token Plan 活动 1/4/5 `⚫ 11/30 12:00 已到期`、SCNet 客户端不限量 `⚫ 11/30 已到期`；当前活跃为千帆双十二新客 5 折 / 老客首续 6 折（`🟢 11/23–12/21`）、Mini ¥4.9 5 折（`🟢 至 12/31`）、腾讯云个人 Token Plan [指定模型积分折扣](https://cloud.tencent.com/document/product/1823/140042)（`🟢 12/04–12/15 12:00 北京`）、腾讯云 TokenHub 旗舰 Hy4 按量 5 折（`🟢 至 12/31`）、SCNet MaaS（`🟢 至 12/31`）。 |
 
 ---
 
@@ -451,7 +459,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **火山引擎方舟（豆包）** | doubao-seed-2.1-pro 6/30；2.1-lite 0.8/2.7；2.0-mini 0.2/2；DS V4.1 Flash 闲 1/忙 2；新用户 50 万 tokens、企业协作计划至 500 万 | Coding Plan 抵扣：DS V4.1 Flash 11-25 起 `0.75`；GLM-5.4 3.6（8 折）`🟡 11-23~12-07`；kimi-k3 折扣 `⚫ 已结束`；kimi-k3.1-pro 5 折 `🟢 至 2027-01-31` | Coding Plan 额度不可用于普通 API；低优 / 批量延迟高；DS V4.1 口径 `🔍 待核` |
 | **硅基流动（SiliconFlow）** | 国际站 DS V4.1-Flash ¥2/¥8（2–8 点 ¥1/¥4）、GLM-5.3 ¥8/¥28、Kimi K2.7-Code ¥6.5/¥27；国内站 DS V4.1-Flash 忙 2/闲 1（输出 8/4） | 无黑五 | 免费：GLM-Z1-9B、Hunyuan-MT-7B、SenseVoiceSmall、bge、Kolors 等；TokenPlus 4.2 折起；**生图：Qwen-Image / Qwen-Image-Edit / MOSS-Image 均 ¥0.30/张（`🔍 待核`），Z-Image-Turbo ¥0.10** |
 | **百度千帆 Token Plan** | 新客首购 5 折 + 叠赠积分（最高 74%）；老客首续 6 折；闲时 22:00–08:00 DeepSeek/GLM 2 折**非长期**；Mini ¥4.9/月、Lite ¥19.9/月（首月 5 折）；ERNIE Lite 免费、Speed ¥0.3/¥0.6、4.5 ¥6/¥14 | 闲时券 10/12–11/30 `⚫ 已到期`；双十二新客 5 折 + 老客首续 6 折 `🟢 11/23–12/21`；Mini ¥4.9 5 折 `🟢 至 12/31 23:59` | 闲时 2 折不可按长期价预算 |
-| **腾讯云 Token Plan** | Hy4（广州 / 新加坡）刊例 5 折（调用费用 50% 折扣至 `2026-12-31 23:59:59` 北京时间）；混元 TurboS ¥0.8/¥2、Large ¥5/¥10；**Hy4-preview `🟡 12/07 下线`** | 活动 1 / 4 / 5 `⚫ 11/30 12:00 已到期`；**TokenHub 按量 5 折 `🟢 至 12/31`** | 非黑五；不要把 Token Plan 活动 1 误记为 12/31 |
+| **腾讯云 Token Plan** | [个人版积分活动](https://cloud.tencent.com/document/product/1823/140042)：通用版与 Hy 版均为 Hy4 **5 折**、Hy4 Flash **8.8 折**；通用版另有托管 `deepseek-v4.1-flash-1017` **3 折**、Kimi K3.1 Pro **6.5 折**、Step 5 **5.5 折**。混元 TurboS ¥0.8/¥2、Large ¥5/¥10；**Hy4-preview `🟡 12/07 下线`** | 新一轮积分活动 `🟢 12/04 00:00–12/15 12:00（北京）`；[TokenHub 按量](https://cloud.tencent.com/document/product/1823/130055/)仅旗舰 `hy4` 按目录价 5 折至 `12/31 23:59:59（北京）` | 原厂直供 `deepseek/deepseek-flash`（同为 1017）仍按[标准积分](https://cloud.tencent.com/document/product/1823/133811)抵扣；套餐积分与按量活动互不等同 |
 | **腾讯云 TokenHub / CloudBase 旧版 Flash 下线** | [腾讯云公告](https://cloud.tencent.com/announce/detail/2568)：北京时间 `2026-12-10 00:00`（UTC `12-09 16:00`）起，TokenHub / CloudBase 下线 `deepseek-v4-flash-202605`、`deepseek/deepseek-v4-flash-0731`、`deepseek/deepseek-v4-flash`、`deepseek/deepseek-v4-flash-vision-exp` 四个原厂直供 ID；推荐迁移至 `deepseek/deepseek-flash`（DeepSeek V4.1 Flash 1017）。 | **12/10 00:00（北京）** | TokenHub 后付费需先启用新模型按量付费；Token Plan 需用对应 API Key 调用旧模型。未满足条件的旧 ID 请求会报错；CloudBase 公告说明未完成迁移的将自动升级。 |
 
 ---
@@ -606,11 +614,12 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 🟡 | **12/10 00:00（北京）** | [腾讯云 TokenHub / CloudBase](https://cloud.tencent.com/announce/detail/2568) 下线 4 个旧版 DeepSeek V4 Flash 原厂直供 ID；迁往 `deepseek/deepseek-flash`（1017），TokenHub 自动切换有条件 |
 | 🟢 | **12/10 14:00（PT）** | **Anthropic（Claude）** 1 次免费全量额度重置领取截止 |
 | 🟢 | **12/14** | **Together AI** B200 后训练 $9/GPU 时截止 |
+| 🟢 | **12/15 12:00（北京）** | [腾讯云个人 Token Plan](https://cloud.tencent.com/document/product/1823/140042)本轮指定模型积分折扣结束；原厂直供 1017 不参与 |
 | 🟢 | **12/15** | **Gemini 4 Argon** API 请求自动路由至 Gemini 4 Carbon 并按 Carbon 费率计费；**GlobalGPT** 用量促销结束（窗口未找到，`🔍 待核`） |
 | 🟢 | **12/21** | **百度千帆** 双十二新客 5 折 / 老客首续 6 折结束 |
 | 🟢 | **12/24** | **智谱 / Z.ai** Coding Plan GLM-5.3-Flash 抵扣 5 折结束 |
 | 🟢 | **12/25–12/26** | **CodingPass** 早鸟 12/25 截止，12/26 起涨价生效（Go $20、Plus $40、Studio $299） |
-| 🟢 | **12/31** | 已建 ChatGPT Business 每周加量及全工作区 Fast mode 优惠结束；**Copilot Fusion 30% off 结束**；**APIXO**（07:59 PT）、**SCNet MaaS**、**腾讯云 TokenHub 按量 5 折及 Hy4 模型调用 5 折**、**百度 Mini ¥4.9 5 折**（23:59）结束；**Gemini 3.8/3.7/3.6 Flash** 50% 返积分及 **Deepgram Flux TTS** 1:1 credits 活动结束 |
+| 🟢 | **12/31** | 已建 ChatGPT Business 每周加量及全工作区 Fast mode 优惠结束；**Copilot Fusion 30% off 结束**；**APIXO**（07:59 PT）、**SCNet MaaS**、**腾讯云 TokenHub 旗舰 Hy4 按量 5 折（23:59:59 北京）**、**百度 Mini ¥4.9 5 折**（23:59）结束；**Gemini 3.8/3.7/3.6 Flash** 50% 返积分及 **Deepgram Flux TTS** 1:1 credits 活动结束 |
 | 🟢 | **12 月持续 / 结账页为准** | **AWS Kiro**（首升 Pro 送当月剩余免费 + 500 trial credits，12 个月内有效）；**TypingMind**（官网标买断 50% off / Cyber Week 码 `BLACKFRIDAY2026` 6 折约 $79，纯 BYOK 客户端） |
 
 <details>
@@ -782,7 +791,7 @@ flowchart LR
 - 本节限时优惠不重复罗列，截止日期与已结束状态统一见第九节时间线。
 - **⚠️ 订阅型平台变动（OpenKodo）**：Go `$9.90` / Pro `$19.90`（年付 `$99 / $199`，Go 20 / Pro **40 并发**），API 当前 32 款、官网 36 行（4 个 ID 差异）；Claude 三款回归、GPT 三款基准价下调；官网称共用池且取消单模型上限（实际调用未测）；Max `$99/月` / `$1,250` 仅官网列出、API 未返回，详情见 [§2.9 OpenKodo](#29-openkodoopenkododev共享池按模型倍率扣-credits-89--45) 与 [逐模型表](./openkodo-models.md)。
 - **首选风险**：Amazon Q Developer IDE 插件已停新注册、2027-04-30 停止支持；Pro 仍有标价，不能据此推定 IDE 插件对新用户开放，10.3 首选已调整为 Cline / Kiro。
-- **长期可薅**：火山方舟 `kimi-k3.1-pro` 5 折抵扣（至 2027-01-31）；腾讯云 TokenHub 按量 5 折（至 12/31）；百度千帆双十二新客 5 折 / 老客首续 6 折（至 12/21）；智谱 GLM-5.3-Flash 抵扣 5 折（至 12/24）；Wafer Serverless Flash 1017 直连 `$0.13 / $0.50`（cached `$0.008`，默认 ZDR）。
+- **长期可薅**：火山方舟 `kimi-k3.1-pro` 5 折抵扣（至 2027-01-31）；腾讯云 TokenHub 旗舰 Hy4 按量 5 折（至 12/31）；百度千帆双十二新客 5 折 / 老客首续 6 折（至 12/21）；智谱 GLM-5.3-Flash 抵扣 5 折（至 12/24）；Wafer Serverless Flash 1017 直连 `$0.13 / $0.50`（cached `$0.008`，默认 ZDR）。
 - **别被标题骗**：Kimi `black-friday` 页是长期首月砍价；Z.ai「首购 5 折」是 2025 旧活动；MiniMax 的「BLACKFRIDAY」码来自第三方站（注意 DeepAI 的 `BLACKFRIDAY` 是**真的官方活动**）；APIXO「66%」是市场比价口径；OpenRouter DS V4-Pro 无 `$1.28/$2.56` 档，须按 provider 分档；Amazon Q Developer 的 IDE 插件和 GitHub App 有各自的停用日期；Swarms「$20」是 `$15+$5` 且单价加 15%；OpenKodo 与 `paxtone-studio/openkodo`（古道 CLI）是两个东西。
 - **口径提醒**：Google 计划页标 AI Plus `$9.99/月 / $99.99/年`、AI Pro `$19.99/月 / $199.99/年`，**AI Pro $99.99 首年价未显示、待核**，下单前务必看结算页。OpenDesign `/pricing` 可见层仍无 BF 文案，但官方 HTML 常量仍保留 `blackFridayEnd=2026-12-05T00:00:00+08:00`，年付首年折扣矛盾未解。
 
