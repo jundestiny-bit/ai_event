@@ -14,11 +14,10 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-06 核心速报**（详情见 [12/06 变更记录](./changelog.md#review-2026-12-06)）
-> - 🔬 **OpenKodo `12/06` 接口与实测**：目录 `40 → 38` 款（昨日 `503` 的 `claude-haiku-5-5` 与 `gpt-6-luna` 已移出接口并 `404`，官网 Pricing/Billing 文案未撤）；**`Flash Eco` 已修复为峰时 `1.00×` / 谷时 `0.46×`**、**`GPT-6.2` `2.67×–2.89×`**（约常规 4 折）、`6.1-terra` 注入 `~5,225` 系统 token、`MiniMax-M4` 涨价至 `$1.05/$4.05` 且今日 `503`；Pro 确认 `20` Key，维持画中线暂不评分。
-> - 🟢 **国内 & 开源近期关键节点**：**腾讯云**个人 Token Plan 积分折抵（`12/04–12/15 12:00` 北京：Hy4 `5 折`/Flash `8.8 折`/托管 `1017` `3 折`，原厂直供不参与），**旧版 DS V4 Flash 4 个 ID `12/10 00:00` 下线**；**Grok Build** `12/07` 切换 `@Build`；**OpenAI Business** 新建窗口至 `12/07`。
-> - 📊 **第三方 Coding Plan（6 维评分同步）**：`OpenCode Go (88/4.4★)` > `OpenDesign (87/4.4★)` > `Synthetic (83/4.2★)` > `Atlas Cloud (82/4.1★)` = `Kilo Pass (82/4.1★)` > `NanoGPT Pro (81/4.1★)`；OpenDesign 黑五结束转为 `Motion Week` + 年付卡面 7 折，CodingPass 官网为 `12/19/24` 款（早鸟 `12/25`、`12/26` Plus 涨 `33.3%`），DeepAI 标准年付 75 折。
-> - 🟢 **12 月中下旬仍活跃**：Anthropic 免费重置（`12/10 PT`）· Argon 转 Carbon & Perplexity 免费截止（`12/15`）· 百度双 12（`12/21`）· 智谱 Flash 5 折（`12/24`）· CodingPass 早鸟（`12/25`）· Copilot Fusion / OpenAI Fast mode / 腾讯云 Hy4 5 折 / SCNet MaaS（`12/31`）。
+> **2026-12-06 核心速报**（[变更详情](./changelog.md#review-2026-12-06) · 已完成 `10:20` 实时复核）
+> - 🔬 **OpenKodo（`38` 款·暂不评分）**：`Haiku 5.5` / `GPT-6 Luna` 已移出接口并返回 `404`（官网文案未删）；`Flash Eco` 修复为峰时 `1.00×` / 谷时 `0.46×`、`GPT-6.2` `2.67×–2.89×`、`6.1-terra` 注入 `~5,225` 系统 token、`MiniMax-M4` `$1.05/$4.05` 且 `503`；Pro `20` Key，维持画中线暂不评分。
+> - 📊 **6 维评分梯队**：`OpenCode Go (88/4.4★, 31款)` > `OpenDesign (87/4.4★, Motion Week + 年付 7 折)` > `Synthetic (83)` > `Atlas (82)` = `Kilo (82)` > `NanoGPT (81)`；CodingPass `12/19/24` 款（早鸟 `12/25` 止）；DeepAI 标准年付 `75` 折。
+> - ⏰ **近期关键窗口**：🔴 `12/06` Adobe Firefly（403 待核）· 🟡 `12/07` OpenAI Business 新建 / 火山 GLM-5.4 8 折 / 腾讯云 `Hy4-preview` / Grok `@Build` · 🟡 `12/10` 腾讯云旧版 Flash 4 ID 下线 & Anthropic 免费重置 · 🟢 `12/15` 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity 免费 · 🟢 `12/21` 千帆双 12 · `12/24` 智谱 Flash 5 折 · `12/25` CodingPass · `12/31` Copilot / Hy4 / SCNet。
 
 <details>
 <summary><b>🔎 展开查看：12/05 补充核验、12/03 技术细节 &amp; 已截止归档</b></summary>
