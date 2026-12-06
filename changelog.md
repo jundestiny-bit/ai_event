@@ -4,7 +4,7 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--06-2563eb?style=flat-square)](./changelog.md)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--07-2563eb?style=flat-square)](./changelog.md)
 [![PR Synced](https://img.shields.io/badge/PR%20同步-PR%20%231~%235%20%2B%2012%2F03%20抽查-16a34a?style=flat-square)](#review-2026-12-03)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
@@ -15,6 +15,17 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="review-2026-12-07"></a>
+
+## 2026-12-07 复核（OpenKodo 硬限额回滚 · 🚫 明确不推荐购买 · 12/07 到期窗口）
+
+| 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| 🚫 | **OpenKodo `12/07 01:13` 实时接口与实测（明确不推荐购买）** | [`api/public/plans`](https://api.openkodo.dev/api/public/plans) 新增 `"allowances_enforced": true`（推翻 `12/03` “无单模型上限”承诺）；**Go 档踢出 `gpt-6.2-astra` / `sol` / `gpt-6.1-terra` / `glm-5.3-flashx`**（实测 `HTTP 402 wallet_required`），GPT 三款恢复 `7.2×` 原价标价；**Pro 档主力上限暴砍 `67%–88%`**（`Opus/Sonnet 5.5` `$210→$25`、`M4` `$250→$30`、`FlashX` `$175→$25`、`Astra` `$75→$25`）；重新上架 `claude-haiku-5-5` 即实测 **`4.69×`**（`$0.47/$2.34`）、`MiniMax-M4` **`1.44×`**（`$1.15/$4.46`）且 Go/Pro 上限砍 `85%–88%`；`claude-fable-5-2` 仅限 `Max`（`$125`）；`Flash Eco` 涨至 `$0.30/$1.20`（谷时 `0.47×`）；**全部 `24` 款视频模型转为 `wallet_only: true`**；新增 `Lite $4.99`、`Max $99`（200 并发、`coming_soon: false`、首促 8 折至 `12/31`） | Go 档残废、Pro 旗舰大幅缩水且暗倍率反弹、视频全数踢出套餐，**明确不推荐购买**（维持画中线暂不评分）。 |
+| ✅ | **5 大主流官网复核 & `12/07` 截止雷达更新** | `12/07` 实采确认 **OpenDesign / OpenCode Go / CodingPass / Atlas Cloud / DeepAI** 均无新增调价或目录变动；同步更新 `deals-timeline.svg` 至 `12/07 今日`（标注 `12/06` Adobe Firefly 已截止、`12/07` Grok `@Build` / OpenAI Business 新建 / 火山 GLM-5.4 8 折 / 腾讯云 `Hy4-preview` 免费今日截止）。 | 两库 4 张 SVG 看板与主总纲结论保持 100% 同步。 |
 
 ---
 
