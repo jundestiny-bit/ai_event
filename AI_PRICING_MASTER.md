@@ -311,6 +311,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 > - **结论**：跑 Qwen / Kimi / GLM-5.3 / GLM-5.4 / 需要免费兜底与美国实体透明矩阵优先 **OpenCode Go**；OpenKodo 高频变动且存在暗倍率，只建议小额月付并实时核对官网，切勿盲目年付。
 > - 完整 `38` 款实时价目与 `12/06` 实测倍率见 👉 **[附录 A：openkodo-models.md](./openkodo-models.md)**。
 
+![OpenCode Go vs OpenKodo 变更频率与透明度全景对比](./assets/opencode-vs-openkodo.svg)
+
 ### 2.10 Synthetic（synthetic.new）—「周再生 + 5× 并发隐私托管」🥈 83 / 4.2★
 
 `复核 2026-12-02` · `计量：额度按周再生 + 折扣模型费率；超额支持按 API 价继续用`
@@ -901,6 +903,8 @@ flowchart LR
 ---
 
 ## 附录 B：历史变更记录
+
+![OpenKodo 11/26–12/06 每日变动详单](./assets/openkodo-timeline-1126-1206.svg)
 
 <details>
 <summary><b>🕒 展开查看：完整历史变更日志（10.11 – 12.02，年付前必查平台稳定性）</b></summary>

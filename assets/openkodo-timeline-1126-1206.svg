@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 790" width="100%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <linearGradient id="bgK" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#172033"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1320" height="790" fill="url(#bgK)"/>
+  <rect x="1" y="1" width="1318" height="788" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="42" fill="#f8fafc" font-size="21" font-weight="700">OpenKodo 变动详单（2026-11-26 ~ 12-06 · 一天最多一条）</text>
+  <text x="32" y="67" fill="#94a3b8" font-size="12.5">数据来源：api/public/plans、JS 源码审计及真实 API 扣费实测（注：11/29 无 OpenKodo 独立变动记录，其余 10 个日历日每日一条）</text>
+
+  <!-- Legend -->
+  <g transform="translate(32, 82)">
+    <rect x="0" y="0" width="12" height="12" rx="3" fill="#10b981"/>
+    <text x="18" y="10" fill="#cbd5e1" font-size="11.5">扩容 / 修复利好</text>
+    <rect x="135" y="0" width="12" height="12" rx="3" fill="#ef4444"/>
+    <text x="153" y="10" fill="#cbd5e1" font-size="11.5">大砍目录 / 涨价 / 暗坑曝光</text>
+    <rect x="335" y="0" width="12" height="12" rx="3" fill="#f59e0b"/>
+    <text x="353" y="10" fill="#cbd5e1" font-size="11.5">高频震荡 / 口径冲突</text>
+    <rect x="505" y="0" width="12" height="12" rx="3" fill="#64748b"/>
+    <text x="523" y="10" fill="#cbd5e1" font-size="11.5">常态观察（无变动）</text>
+  </g>
+
+  <!-- Table Box -->
+  <rect x="32" y="106" width="1256" height="656" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.3"/>
+  <rect x="32" y="106" width="1256" height="40" rx="12" fill="#1e293b"/>
+  <text x="56" y="131" fill="#94a3b8" font-size="12.5" font-weight="700">日期</text>
+  <text x="148" y="131" fill="#94a3b8" font-size="12.5" font-weight="700">性质</text>
+  <text x="242" y="131" fill="#94a3b8" font-size="12.5" font-weight="700">当日核心变化详情（目录 / 定价 / 额度 / 倍率 / 权限）</text>
+  <text x="1035" y="131" fill="#94a3b8" font-size="12.5" font-weight="700">目录总款数 &amp; 关键指标</text>
+
+  <!-- Row 1: 11/26 -->
+  <g transform="translate(0, 146)">
+    <text x="56" y="34" fill="#38bdf8" font-size="13" font-weight="700">11/26</text>
+    <rect x="142" y="18" width="76" height="22" rx="5" fill="#065f46"/><text x="180" y="33" fill="#6ee7b7" font-size="11" font-weight="700" text-anchor="middle">并发扩容</text>
+    <text x="242" y="34" fill="#f1f5f9" font-size="12.5">并发上限由 Go 4 / Pro 8 统一上调为 Go 20 / Pro 20；下架 Fable 5 / Opus 4.5 / Sonnet 4.5</text>
+    <text x="1035" y="34" fill="#cbd5e1" font-size="12">82 → 79 款 · 并发 20/20</text>
+    <line x1="32" y1="54" x2="1288" y2="54" stroke="#1e293b" stroke-width="1"/>
+  </g>
+
+  <!-- Row 2: 11/27 -->
+  <g transform="translate(0, 200)">
+    <rect x="33" y="0" width="1254" height="54" fill="#111827" fill-opacity="0.55"/>
+    <text x="56" y="34" fill="#94a3b8" font-size="13" font-weight="700">11/27</text>
+    <rect x="142" y="18" width="76" height="22" rx="5" fill="#334155"/><text x="180" y="33" fill="#cbd5e1" font-size="11" font-weight="700" text-anchor="middle">黑五观察</text>
+    <text x="242" y="34" fill="#cbd5e1" font-size="12.5">黑五当天实时复核：官网与公开接口均无促销活动、无优惠码或临时降价</text>
+    <text x="1035" y="34" fill="#94a3b8" font-size="12">79 款 · 无黑五折扣</text>
+    <line x1="32" y1="54" x2="1288" y2="54" stroke="#1e293b" stroke-width="1"/>
+  </g>
+
+  <!-- Row 3: 11/28 -->
+  <g transform="translate(0, 254)">
+    <text x="56" y="34" fill="#38bdf8" font-size="13" font-weight="700">11/28</text>
+    <rect x="142" y="18" width="76" height="22" rx="5" fill="#065f46"/><text x="180" y="33" fill="#6ee7b7" font-size="11" font-weight="700" text-anchor="middle">池扩删模型</text>
+    <text x="242" y="34" fill="#f1f5f9" font-size="12.5">Pro 月度池由 $200 升至 $250；下架 Fable 5.1 / Haiku 4.5 / Opus 4.6~5 / Sonnet 4.6,5</text>
+    <text x="1035" y="34" fill="#34d399" font-size="12" font-weight="600">79 → 71 款 (聊天40→32)</text>
+    <line x1="32" y1="54" x2="1288" y2="54" stroke="#1e293b" stroke-width="1"/>
+  </g>
+
+  <!-- Row 4: 11/30 -->
+  <g transform="translate(0, 308)">
+    <rect x="33" y="0" width="1254" height="62" fill="#111827" fill-opacity="0.55"/>
+    <text x="56" y="36" fill="#fbbf24" font-size="13" font-weight="700">11/30</text>
+    <rect x="142" y="20" width="76" height="22" rx="5" fill="#92400e"/><text x="180" y="35" fill="#fde68a" font-size="11" font-weight="700" text-anchor="middle">调价改并发</text>
+    <text x="242" y="28" fill="#f1f5f9" font-size="12.5">Pro 并发 20 → 40（16:34Z）；下架剩余 Claude 4 款并增 hy4-flash；hy4 由 0.83/2.5 涨至 6/18，</text>
+    <text x="242" y="48" fill="#cbd5e1" font-size="12">DeepSeek 三款改 API 基准价，DS 1017 谷时字段 offpeak_* 于 15:17Z 归零</text>
+    <text x="1035" y="36" fill="#fbbf24" font-size="12" font-weight="600">71 → 68 款 · Pro 40并发</text>
+    <line x1="32" y1="62" x2="1288" y2="62" stroke="#1e293b" stroke-width="1"/>
+  </g>
+
+  <!-- Row 5: 12/01 -->
+  <g transform="translate(0, 370)">
+    <text x="56" y="36" fill="#f87171" font-size="13" font-weight="700">12/01</text>
+    <rect x="142" y="20" width="76" height="22" rx="5" fill="#991b1b"/><text x="180" y="35" fill="#fecaca" font-size="11" font-weight="700" text-anchor="middle">目录腰斩</text>
+    <text x="242" y="28" fill="#fca5a5" font-size="12.5" font-weight="600">17:09Z 大裁撤（-31 款）：下架全系 Qwen(5) / Kimi(3) / Flash Eco / 图像(4) / 嵌入(2) / 视频(15)；</text>
+    <text x="242" y="48" fill="#cbd5e1" font-size="12">glm-5.3-flashx 涨至 0.3944/1.3803；单模型上限缩为 6 档；新手指南取消体验金</text>
+    <text x="1035" y="36" fill="#f87171" font-size="12" font-weight="700">68 → 37 款 (聊天29→19)</text>
+    <line x1="32" y1="62" x2="1288" y2="62" stroke="#1e293b" stroke-width="1"/>
+  </g>
+
+  <!-- Row 6: 12/02 -->
+  <g transform="translate(0, 432)">
+    <rect x="33" y="0" width="1254" height="54" fill="#111827" fill-opacity="0.55"/>
+    <text x="56" y="34" fill="#fbbf24" font-size="13" font-weight="700">12/02</text>
+    <rect x="142" y="18" width="76" height="22" rx="5" fill="#92400e"/><text x="180" y="33" fill="#fde68a" font-size="11" font-weight="700" text-anchor="middle">口径分裂</text>
+    <text x="242" y="34" fill="#f1f5f9" font-size="12.5">API 保持 37 款，但官网 /models 重列 38 款（含 Flash Eco 0.12/0.48、Go $100 上限），网口不一</text>
+    <text x="1035" y="34" fill="#fbbf24" font-size="12">API 37 vs 官网 38 款</text>
+    <line x1="32" y1="54" x2="1288" y2="54" stroke="#1e293b" stroke-width="1"/>
+  </g>
+
+  <!-- Row 7: 12/03 -->
+  <g transform="translate(0, 486)">
+    <text x="56" y="36" fill="#f87171" font-size="13" font-weight="700">12/03</text>
+    <rect x="142" y="20" width="76" height="22" rx="5" fill="#991b1b"/><text x="180" y="35" fill="#fecaca" font-size="11" font-weight="700" text-anchor="middle">暗倍率曝光</text>
+    <text x="242" y="28" fill="#fde047" font-size="12.5" font-weight="600">取消单模型上限 + 推 Max $99（coming_soon）；Claude 3款/Eco 回归、GPT 8→3 款大降价；</text>
+    <text x="242" y="48" fill="#cbd5e1" font-size="12">源码曝光 credit_multiplier（GPT 4.3× / Eco 3.2× / 混元GLM 1.5×）；因高变被画中线暂不评分</text>
+    <text x="1035" y="36" fill="#f87171" font-size="12" font-weight="600">36→32 (网36) · 暂停评分</text>
+    <line x1="32" y1="62" x2="1288" y2="62" stroke="#1e293b" stroke-width="1"/>
+  </g>
+
+  <!-- Row 8: 12/04 -->
+  <g transform="translate(0, 548)">
+    <rect x="33" y="0" width="1254" height="62" fill="#111827" fill-opacity="0.55"/>
+    <text x="56" y="36" fill="#fbbf24" font-size="13" font-weight="700">12/04</text>
+    <rect x="142" y="20" width="76" height="22" rx="5" fill="#92400e"/><text x="180" y="35" fill="#fde68a" font-size="11" font-weight="700" text-anchor="middle">一日多变</text>
+    <text x="242" y="28" fill="#f1f5f9" font-size="12.5">00:12Z 扩至 39 款（新增 MiniMax-M4 $0.80/$3.10 与 Seedance 2.5 / H3 / HappyHorse）；</text>
+    <text x="242" y="48" fill="#cbd5e1" font-size="12">同日下架 claude-fable-5-2，16:54Z 调为 38 款；Opus/Sonnet 5.5 限 Pro/Max（Go 返 403）</text>
+    <text x="1035" y="36" fill="#fbbf24" font-size="12">32 → 39 → 38 款</text>
+    <line x1="32" y1="62" x2="1288" y2="62" stroke="#1e293b" stroke-width="1"/>
+  </g>
+
+  <!-- Row 9: 12/05 -->
+  <g transform="translate(0, 610)">
+    <text x="56" y="38" fill="#f87171" font-size="13" font-weight="700">12/05</text>
+    <rect x="142" y="22" width="76" height="22" rx="5" fill="#92400e"/><text x="180" y="37" fill="#fde68a" font-size="11" font-weight="700" text-anchor="middle">涨价与修复</text>
+    <text x="242" y="27" fill="#f1f5f9" font-size="12.5">17:04Z 扩至 40 款（Haiku 5.5/Luna 实测 503，6款仅钱包视频）；修复「阴阳账单」（Used==实扣）；</text>
+    <text x="242" y="47" fill="#cbd5e1" font-size="12">17:08 修复 Eco 2.38→1.00×（谷 0.46×）；MiniMax-M4 涨价 31%（$1.05/$4.05）；Pro 增至 20 Key</text>
+    <text x="1035" y="38" fill="#fbbf24" font-size="12" font-weight="600">38 → 40 款 · 20 Key</text>
+    <line x1="32" y1="66" x2="1288" y2="66" stroke="#1e293b" stroke-width="1"/>
+  </g>
+
+  <!-- Row 10: 12/06 -->
+  <g transform="translate(0, 676)">
+    <rect x="33" y="0" width="1254" height="84" rx="10" fill="#7f1d1d" fill-opacity="0.22"/>
+    <text x="56" y="38" fill="#fca5a5" font-size="13" font-weight="700">12/06</text>
+    <rect x="142" y="22" width="76" height="22" rx="5" fill="#991b1b"/><text x="180" y="37" fill="#fecaca" font-size="11" font-weight="700" text-anchor="middle">今日实测</text>
+    <text x="242" y="28" fill="#fde047" font-size="12.5" font-weight="600">09:53 回落 38 款（Haiku 5.5/Luna 移出接口返 404，官网 Pricing/Billing 仍未删）；</text>
+    <text x="242" y="48" fill="#f1f5f9" font-size="12">GPT-6.2 降至 2.67~2.89×；6.1-terra 实测注入 ~5,225 系统 token；M4 两次 503；</text>
+    <text x="242" y="68" fill="#cbd5e1" font-size="12">新增 model_allowances 分组参考（M4 API $100 vs 官网 $15 vs 文档 $10 三方冲突）</text>
+    <text x="1035" y="38" fill="#fca5a5" font-size="12" font-weight="700">40 → 38 款 (14聊+24视)</text>
+  </g>
+</svg>

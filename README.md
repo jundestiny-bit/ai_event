@@ -48,6 +48,15 @@
 
 ![13 家 Coding Plan 6 维度评分与主体合规象限](./assets/coding-plan-scores.svg)
 
+<details>
+<summary><b>📊 展开对比图：为什么 OpenCode Go 排第一（88 分）而 OpenKodo 暂不评分？（含 11/26–12/06 每日变动详单）</b></summary>
+
+![OpenCode Go vs OpenKodo 变更频率与透明度全景对比](./assets/opencode-vs-openkodo.svg)
+
+![OpenKodo 11/26–12/06 每日变动详单](./assets/openkodo-timeline-1126-1206.svg)
+
+</details>
+
 ---
 
 ## 🧭 按需求快速直达

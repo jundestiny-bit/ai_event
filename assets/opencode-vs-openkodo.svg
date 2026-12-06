@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 880" width="100%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <linearGradient id="bgMain" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#172033"/>
+    </linearGradient>
+    <linearGradient id="winGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="warnRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#dc2626" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1360" height="880" fill="url(#bgMain)"/>
+  <rect x="1" y="1" width="1358" height="878" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="44" fill="#f8fafc" font-size="22" font-weight="700">OpenCode Go vs OpenKodo — 变更频率与透明度全景对比</text>
+  <text x="36" y="70" fill="#94a3b8" font-size="13">证据来源：GitHub (anomalyco/opencode) 上线首 10 天真实提交审计 &amp; OpenKodo 11/26–12/06 实时接口/实测追踪 · 2026-12-06</text>
+  <line x1="36" y1="86" x2="1324" y2="86" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Top Verdict Cards -->
+  <rect x="36" y="102" width="634" height="114" rx="12" fill="url(#winGreen)" stroke="#10b981" stroke-width="1.4"/>
+  <text x="56" y="132" fill="#34d399" font-size="16" font-weight="700">🥇 谁更透明：OpenCode Go 碾压级更透明（6 维 88 分 / 4.4★）</text>
+  <text x="56" y="158" fill="#e2e8f0" font-size="12.5">• 美国实体 Anomaly Innovations, Inc. 公开；全站计费与限流代码在 GitHub 100% 开源审计</text>
+  <text x="56" y="180" fill="#e2e8f0" font-size="12.5">• 5h (20%) / 周 (50%) / 月池规则写死在源码中，无隐藏暗倍率与强制系统提示注入</text>
+  <text x="56" y="201" fill="#94a3b8" font-size="12">• 已知瑕疵：3/3 曾删除文档单价表；社区反馈 Prompt Cache 命中存在人为干预</text>
+
+  <rect x="690" y="102" width="634" height="114" rx="12" fill="url(#warnRed)" stroke="#ef4444" stroke-width="1.4"/>
+  <text x="710" y="132" fill="#f87171" font-size="16" font-weight="700">⚠️ 谁变化更频繁：OpenKodo 远更频繁且不可预测（暂不评分）</text>
+  <text x="710" y="158" fill="#e2e8f0" font-size="12.5">• 11/26–12/06 连续 10 天核心目录、模型权限与暗倍率一日多变（82 → 37 → 32 → 40 → 38 款）</text>
+  <text x="710" y="180" fill="#e2e8f0" font-size="12.5">• 未公开注册实体；隐藏 credit_multiplier (0.46–3.33×)，6.1-terra 暗注 ~5,225 系统 token</text>
+  <text x="710" y="201" fill="#fca5a5" font-size="12">• 文档打架：Haiku/Luna 接口已 404 官网仍写包含；M4 参考额度出现 $100 / $15 / $10 三套数字</text>
+
+  <!-- Middle Left: OpenCode Go Timeline -->
+  <rect x="36" y="232" width="634" height="304" rx="12" fill="#0f172a" stroke="#1e40af" stroke-width="1.3"/>
+  <rect x="36" y="232" width="634" height="40" rx="12" fill="#1e3a8a" fill-opacity="0.35"/>
+  <text x="56" y="258" fill="#60a5fa" font-size="14.5" font-weight="700">一、OpenCode Go 上线首 10 天（2026-02-25 ~ 03-07）真实轨迹</text>
+  <rect x="526" y="242" width="128" height="20" rx="6" fill="#065f46"/>
+  <text x="590" y="256" fill="#6ee7b7" font-size="11" font-weight="600" text-anchor="middle">首周调优 · 之后平稳</text>
+
+  <!-- Row 1 -->
+  <rect x="56" y="286" width="84" height="22" rx="5" fill="#1e293b"/>
+  <text x="98" y="301" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">02-25 Day0</text>
+  <text x="152" y="301" fill="#f1f5f9" font-size="12.5" font-weight="600">全员开放（6fc5506）：去 Beta 门槛，$10/月，3 款开源模型</text>
+
+  <!-- Row 2 -->
+  <rect x="56" y="324" width="84" height="22" rx="5" fill="#1e293b"/>
+  <text x="98" y="339" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">02-27 Day2</text>
+  <text x="152" y="339" fill="#f1f5f9" font-size="12.5" font-weight="600">修 Bug + 发文档（8c739b4）：修 rolling 限额误读；池 $4 / $10 / $20</text>
+
+  <!-- Row 3 -->
+  <rect x="56" y="362" width="84" height="22" rx="5" fill="#3b0764"/>
+  <text x="98" y="377" fill="#e9d5ff" font-size="11.5" font-weight="700" text-anchor="middle">03-03 Day6</text>
+  <text x="152" y="377" fill="#fde047" font-size="12.5" font-weight="700">核心大调（6deb27e / 1663c11）：月池翻 3 倍至 $60；</text>
+  <text x="152" y="396" fill="#cbd5e1" font-size="12">4h 后下调 MiniMax M2.5 估算请求 33%，并删除文档逐模型单价表</text>
+
+  <!-- Row 4 -->
+  <rect x="56" y="416" width="84" height="22" rx="5" fill="#1e293b"/>
+  <text x="98" y="431" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">03-03~05</text>
+  <text x="152" y="431" fill="#f1f5f9" font-size="12.5" font-weight="600">落地页爆改（33h 连推 24 次）：上线 /go 与顶部导航（根首页 0 改），</text>
+  <text x="152" y="450" fill="#cbd5e1" font-size="12">反复换 Hero 文案、删视频改限额图再重画，03-05 修登录跳转 Bug</text>
+
+  <rect x="56" y="476" width="594" height="44" rx="8" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-width="0.8"/>
+  <text x="72" y="495" fill="#34d399" font-size="12" font-weight="700">✅ 结论：密集修改仅持续 3 天（且含大幅扩容红利），每行改动均在 GitHub 公开；</text>
+  <text x="72" y="512" fill="#a7f3d0" font-size="11.5">03-11 推出首月 5 折后进入长稳期，至 12/06 保持 31 款目录平稳迭代。</text>
+
+  <!-- Middle Right: OpenKodo Timeline -->
+  <rect x="690" y="232" width="634" height="304" rx="12" fill="#0f172a" stroke="#b91c1c" stroke-width="1.3"/>
+  <rect x="690" y="232" width="634" height="40" rx="12" fill="#7f1d1d" fill-opacity="0.4"/>
+  <text x="710" y="258" fill="#fca5a5" font-size="14.5" font-weight="700">二、OpenKodo 近 10 天（2026-11-26 ~ 12-06）高频剧变轨迹</text>
+  <rect x="1176" y="242" width="132" height="20" rx="6" fill="#991b1b"/>
+  <text x="1242" y="256" fill="#fecaca" font-size="11" font-weight="600" text-anchor="middle">每日数变 · 至今未稳</text>
+
+  <!-- Row 1 -->
+  <rect x="710" y="286" width="84" height="22" rx="5" fill="#1e293b"/>
+  <text x="752" y="301" fill="#fb923c" font-size="11.5" font-weight="700" text-anchor="middle">11-26~30</text>
+  <text x="806" y="301" fill="#f1f5f9" font-size="12.5" font-weight="600">并发 Go 4/Pro 8→20/40 · Pro池 $200→$250 · Claude 全下架 (82→68)</text>
+
+  <!-- Row 2 -->
+  <rect x="710" y="324" width="84" height="22" rx="5" fill="#7f1d1d"/>
+  <text x="752" y="339" fill="#fecaca" font-size="11.5" font-weight="700" text-anchor="middle">12-01~02</text>
+  <text x="806" y="339" fill="#fca5a5" font-size="12.5" font-weight="700">目录腰斩（68→37 款）：下架全部 Qwen / Kimi / 图像 / 嵌入；</text>
+  <text x="806" y="358" fill="#cbd5e1" font-size="12">glm-5.3-flashx 涨价；新手指南取消体验金（Billing 仍写 $10）</text>
+
+  <!-- Row 3 -->
+  <rect x="710" y="378" width="84" height="22" rx="5" fill="#1e293b"/>
+  <text x="752" y="393" fill="#fb923c" font-size="11.5" font-weight="700" text-anchor="middle">12-03~04</text>
+  <text x="806" y="393" fill="#f1f5f9" font-size="12.5" font-weight="600">取消单模型上限；Claude 回归但 Go 403；Fable 5.2 次日又删；</text>
+  <text x="806" y="412" fill="#cbd5e1" font-size="12">JS 曝光 4.3× 暗倍率；API(32) 与官网(36)及 12/04(39) 一天多变</text>
+
+  <!-- Row 4 -->
+  <rect x="710" y="432" width="84" height="22" rx="5" fill="#7f1d1d"/>
+  <text x="752" y="447" fill="#fecaca" font-size="11.5" font-weight="700" text-anchor="middle">12-05~06</text>
+  <text x="806" y="447" fill="#fde047" font-size="12.5" font-weight="700">40→38 款：Haiku/Luna 昨 503 今 404（官网未删）；M4 涨 31% 且 503；</text>
+  <text x="806" y="466" fill="#cbd5e1" font-size="12">Eco 2.38→1.00×、GPT 4.3→2.67~2.89×；Terra 实测注入 ~5,225 系统 token</text>
+
+  <rect x="710" y="484" width="594" height="36" rx="8" fill="#7f1d1d" fill-opacity="0.4" stroke="#ef4444" stroke-width="0.8"/>
+  <text x="726" y="507" fill="#fca5a5" font-size="12" font-weight="700">⛔ 结论：直接频繁变动底层价格、暗倍率与可用权限，且不经预告。</text>
+
+  <!-- Bottom Matrix Table -->
+  <rect x="36" y="554" width="1288" height="294" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.3"/>
+  <rect x="36" y="554" width="1288" height="40" rx="12" fill="#1e293b"/>
+  <text x="60" y="580" fill="#94a3b8" font-size="13" font-weight="700">核心决策维度</text>
+  <text x="270" y="580" fill="#34d399" font-size="13" font-weight="700">OpenCode Go（S 级 88 分）</text>
+  <text x="730" y="580" fill="#fca5a5" font-size="13" font-weight="700">OpenKodo（⏸️ 暂不评分）</text>
+  <text x="1190" y="580" fill="#f8fafc" font-size="13" font-weight="700">胜出方</text>
+
+  <!-- Table lines -->
+  <line x1="36" y1="646" x2="1324" y2="646" stroke="#1e293b" stroke-width="1"/>
+  <line x1="36" y1="696" x2="1324" y2="696" stroke="#1e293b" stroke-width="1"/>
+  <line x1="36" y1="746" x2="1324" y2="746" stroke="#1e293b" stroke-width="1"/>
+  <line x1="36" y1="796" x2="1324" y2="796" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Row 1 -->
+  <text x="60" y="625" fill="#e2e8f0" font-size="13" font-weight="700">公司主体与代码</text>
+  <text x="270" y="625" fill="#cbd5e1" font-size="12.5">Anomaly Innovations, Inc.（美国）· 计费后端全开源</text>
+  <text x="730" y="625" fill="#cbd5e1" font-size="12.5">未公开公司主体（仅 @yunna11 认领）· 闭源黑盒</text>
+  <text x="1190" y="625" fill="#34d399" font-size="12.5" font-weight="700">OpenCode Go</text>
+
+  <!-- Row 2 -->
+  <text x="60" y="675" fill="#e2e8f0" font-size="13" font-weight="700">扣费机制可预期性</text>
+  <text x="270" y="675" fill="#cbd5e1" font-size="12.5">按官价等值美元池扣减，5h/周/月算法写死在源码内</text>
+  <text x="730" y="675" fill="#cbd5e1" font-size="12.5">隐藏分组暗倍率（0.46–3.33×），曾现「阴阳账单」</text>
+  <text x="1190" y="675" fill="#34d399" font-size="12.5" font-weight="700">OpenCode Go</text>
+
+  <!-- Row 3 -->
+  <text x="60" y="725" fill="#e2e8f0" font-size="13" font-weight="700">文档与接口一致性</text>
+  <text x="270" y="725" fill="#cbd5e1" font-size="12.5">页面 31 款限额清晰（瑕疵：3/3 删单价表、缓存有干预）</text>
+  <text x="730" y="725" fill="#cbd5e1" font-size="12.5">API/Pricing/Billing 多处打架（404 仍在页、M4 三价）</text>
+  <text x="1190" y="725" fill="#34d399" font-size="12.5" font-weight="700">OpenCode Go</text>
+
+  <!-- Row 4 -->
+  <text x="60" y="775" fill="#e2e8f0" font-size="13" font-weight="700">模型稳定性与并发</text>
+  <text x="270" y="775" fill="#cbd5e1" font-size="12.5">常规迭代（GLM-5.3 $200/5.4 + Kimi K3），免费限客户端</text>
+  <text x="730" y="775" fill="#cbd5e1" font-size="12.5">极不稳定但高并发（Go 20/Pro 40 并发 · 暗注 ~5.2K token）</text>
+  <text x="1190" y="775" fill="#60a5fa" font-size="12.5" font-weight="700">稳选 Go / 并发 Kodo</text>
+
+  <!-- Row 5 -->
+  <text x="60" y="827" fill="#e2e8f0" font-size="13" font-weight="700">最终选型建议</text>
+  <text x="270" y="827" fill="#34d399" font-size="12.5" font-weight="700">✅ 主力首选（$10/月稳用 GLM/Kimi/开源，规则可预期）</text>
+  <text x="730" y="827" fill="#fbbf24" font-size="12.5" font-weight="700">⚠️ 仅限小额月付试水并实时核网（严禁盲目年付）</text>
+  <text x="1190" y="827" fill="#34d399" font-size="12.5" font-weight="700">Go 综合胜出</text>
+</svg>
