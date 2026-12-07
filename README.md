@@ -14,10 +14,11 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-08 核心速报**（[变更详情](./changelog.md#review-2026-12-08) · 已完成 `01:36` 实时复核）
+> **2026-12-08 核心速报**（[变更详情](./changelog.md#review-2026-12-08) · 已完成 `01:48` 全库条款深挖与重算）
+> - 🔍 **全库 14 家条款深挖重算（`6 维重评` · 保留全量线索）**：**Chutes.ai** 已取消全部月付订阅转纯按量（移出订阅榜）；**FreeBuff（`68→58 / 2.9★`）**与 **DeepAI（`64→56 / 2.8★`）**因允许 Prompt/代码用于第三方 AI 训练或广告画像且含可出售/不退款条款**降至 ⚠️ 避坑**；**NanoGPT Pro（`81→76 / 3.8★`）**缓存输入全额计入 60M 周池且 `17` 款模型按 `2×` 计费；**Synthetic（`83→80 / 4.0★`）**实为最长 `14 天` 日志留存与 `~3.4h +2%` 慢速再生；**CommandCode（`72 / 3.6★` B 级）**维持原级并补充 `+ processing fee` 与 GO `Limited usage analytics`（24h 窗）。
 > - ⚠️ **OpenDesign 核实后下调至 `78 / 3.9★`（B 级）**：`12/08` 实查证实 `corouter` 模型页写“立省 78% + 闲时再降 50%”，帮助中心 FAQ 却明写“**日常全天统一固定费率，不区分高峰与闲时**”；`$220` 月额度仅针对 `Eco`，标准 `DS V4.1 Flash` 每周上限仅 **`$30`（`5h $10`，全月 `$120`）**；另有社区反馈 4 位小数向上进一（待核）。
-> - 📊 **6 维评分梯队**：`OpenCode Go (88/4.4★, 31款)` > `Synthetic (83)` > `Atlas (82)` = `Kilo (82)` = `Ollama Cloud (82)` > `NanoGPT (81)` > `OpenDesign (78, B级)` > `CodingPass (75)`；OpenKodo 已清空评分移入避坑专区。
-> - ⏰ **近期关键窗口**：🔴 **`12/07` 今日截止**：OpenAI Business 新建 / 火山 GLM-5.4 8 折 / 腾讯云 `Hy4-preview` 免费 / Grok `@Build`（`12/06` Adobe Firefly 已截止）· 🟡 `12/10` 腾讯云旧版 Flash 4 ID 下线 & Anthropic 免费重置 · 🟢 `12/15` 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity 免费 · 🟢 `12/21` 千帆双 12 · `12/24` 智谱 Flash 5 折 · `12/25` CodingPass · `12/31` Copilot / Hy4 / SCNet。
+> - 📊 **6 维评分梯队（12 家在售 + 2 家移出/停售）**：`OpenCode Go (88/4.4★)` > `Ollama Cloud (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B级)` > `NanoGPT (76, B级)` > `CodingPass (75)` > `CommandCode (72)`；⚠️ 避坑：`FreeBuff (58)` · `DeepAI (56)` · `Charm Hyper (37)` · `OpenKodo (已清空评分)`；⚫ 停订阅：`Chutes.ai`。
+> - ⏰ **近期关键窗口**：🔴 **`12/07` 窗口**：OpenAI Business 新建 / 火山 GLM-5.4 8 折 / 腾讯云 `Hy4-preview` 免费 / Grok `@Build`（`12/06` Adobe Firefly 已截止）· 🟡 `12/10` 腾讯云旧版 Flash 4 ID 下线 & Anthropic 免费重置 · 🟢 `12/15` 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity 免费 · 🟢 `12/21` 千帆双 12 · `12/24` 智谱 Flash 5 折 · `12/25` CodingPass · `12/31` Copilot / Hy4 / SCNet。
 
 <details>
 <summary><b>🔎 展开查看：12/05 补充核验、12/03 技术细节 &amp; 已截止归档</b></summary>
@@ -40,13 +41,13 @@
 
 | 文档 | 最后复核 | 核心内容 |
 | :--- | :---: | :--- |
-| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-07（全库同步与实时复核）` | **主总纲**：本轮变更入口 · **14 家订阅制 Coding Plan（6 维度 100 分制评分 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
-| **[📝 changelog.md](./changelog.md)** | `2026-12-07（OpenKodo 硬限额回滚 & 12/07 窗口）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
+| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-08（全库深挖重算与实时复核）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
+| **[📝 changelog.md](./changelog.md)** | `2026-12-08（OpenDesign & 全库隐私/计费重算）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
 | **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-07（40 款实时接口 + 实测 · 🚫 不推荐）` | **附录 A**：`12/07 01:13` 实时 `40` 款目录、`allowances_enforced: true` 硬限额与实测倍率表 |
 
-### 🏆 14 家 Coding Plan 6 维度评分 & 主体合规象限
+### 🏆 12 家在售 Coding Plan 6 维度评分 & 主体合规象限（+ 2 家停售/避坑）
 
-![14 家 Coding Plan 6 维度评分与主体合规象限](./assets/coding-plan-scores.svg)
+![12 家 Coding Plan 6 维度评分与主体合规象限](./assets/coding-plan-scores.svg)
 
 <details>
 <summary><b>📊 展开对比图：为什么 OpenCode Go 排第一（88 分）而 OpenKodo 明确不推荐购买？（含 11/26–12/07 每日变动详单）</b></summary>
@@ -65,7 +66,7 @@
 | :--- | :--- |
 | **只看本期变了什么** | [changelog.md · 2026-12-08 复核](./changelog.md#review-2026-12-08)（带复核时间，只列真实变动） |
 | **只想看结论 / 值不值得买** | [总纲 · 一、快速结论（TL;DR）](./AI_PRICING_MASTER.md#一快速结论tldr) + [10.5 选型结论](./AI_PRICING_MASTER.md#selection-summary-105) |
-| **查 14 家 Coding Plan 评分与对比** | [总纲 · 二、订阅制 Coding Plan](./AI_PRICING_MASTER.md#二订阅制-coding-plan14-家) · [2.14 6 维度评分总表](./AI_PRICING_MASTER.md#214-订阅制横向推荐与-6-维度评分总表) · [10 秒决策树](./AI_PRICING_MASTER.md#101-横向选型订阅制) |
+| **查 12+2 家 Coding Plan 评分与对比** | [总纲 · 二、订阅制 Coding Plan](./AI_PRICING_MASTER.md#二订阅制-coding-plan12-家在售--2-家避坑停售归档) · [2.14 6 维度评分总表](./AI_PRICING_MASTER.md#214-订阅制横向推荐与-6-维度评分总表) · [10 秒决策树](./AI_PRICING_MASTER.md#101-横向选型订阅制) |
 | **查某个官方 / 中转 / 国内平台价格** | [三、编程工具](./AI_PRICING_MASTER.md#三编程工具--国内-coding-plan) · [四、大厂官方](./AI_PRICING_MASTER.md#四大厂官方订阅与-api) · [五、国内平台](./AI_PRICING_MASTER.md#五国内大模型平台) · [六、API 中转](./AI_PRICING_MASTER.md#六api-中转--聚合平台) |
 | **盯紧哪些活动今日 / 本周到期** | [总纲 · 9.1 近期截止与活跃窗口](./AI_PRICING_MASTER.md#91-近期截止与活跃窗口) |
 | **年付前查平台有没有「缩水黑历史」** | [总纲 · 附录 B：历史变更记录](./AI_PRICING_MASTER.md#附录-b历史变更记录) |

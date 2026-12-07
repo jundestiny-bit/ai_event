@@ -20,10 +20,11 @@
 
 <a id="review-2026-12-08"></a>
 
-## 2026-12-08 复核（OpenDesign 口径冲突实查 · 评分下调至 `78 / B 级`）
+## 2026-12-08 复核（OpenDesign 降级 `78` · 全库 14 家隐私与计费暗坑深挖重算）
 
 | 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
 | :---: | :--- | :--- | :--- |
+| 🔍 | **全库 14 家隐私/计费深挖 & 6 维重算** | ① **Chutes.ai**（原 `75`）：`chutes.ai/pricing` 已停售全部月付订阅，改为 *Pay per token* + GPU 按秒；② **FreeBuff**（`68→58 / 2.9★`）：[Privacy](https://freebuff.com/privacy-policy) / [ToS](https://freebuff.com/terms-of-service) 明确将 Prompt+击键/焦点用于广告、`GitHub` 仓库含人工审查、VPN 切 `AI Training` 模型且可授权/出售第三方、Didit 人脸核验；③ **DeepAI**（`64→56 / 2.8★`）：[Privacy](https://deepai.org/privacy-policy) 允许授权第三方训练 AI 与定向广告/出售、`Code` 不含 API、超额另计费且 `Non-refundable`；④ **NanoGPT Pro**（`81→76 / 3.8★`）：`Cached input counts in full`、`17` 款模型按 `2×` 计费、指定节点自动切回 PAYG；⑤ **Synthetic**（`83→80 / 4.0★`）：隐私页实为最长 `14 天`留存（非 strict 0s ZDR）、`~202 分钟 +2%` 慢速再生；⑥ **CommandCode**（维持 `72 / 3.6★` B 级）：结账含 `+ processing fee`、GO 仅 `Limited usage analytics`（24h 窗）；⑦ **Atlas / Kilo / CodingPass**：补齐 BF 下线、周一零点双帽、5% 手续费、赠额月过期与无个人 PAYG 边界 | **FreeBuff / DeepAI** 降至 **`⚠️ 避坑`**；**Chutes.ai** 移出订阅榜留档 §7.1；**Ollama Cloud（`82`）**升至并列第二；同步重绘 `coding-plan-scores.svg` 并全库对齐 |
 | ⚠️ | **OpenDesign（`87/4.4★ → 78/3.9★` · B 级）** | 实查 [corouter 模型页](https://corouter.open-design.ai/zh/models/deepseek-v4-1-flash/) 写明“闲时美元单价再降 50%（`$0.033/$0.132`）”，但官方 [FAQ](https://open-design.ai/zh/help/faq/) 明确“**日常采用全天统一固定费率，不区分高峰与闲时**”；Go `$220` 月额度仅针对 `Eco`，标准版 `DS V4.1 Flash` 周上限仅 **`$30`（`5h $10`，全月 `$120`）**；子域仍挂黑五假倒计时条幅，社区曝光 4 位小数向上进一（待核） | 6 维度扣杠杆 `-4`、透明度 `-4`、稳定性 `-1`，总分 **`87 → 78 / 3.9★`（降级至 B 级）**；同步更新 `coding-plan-scores.svg`、总纲 `§2.1/2.14/10.1` 与首页 |
 
 ---
