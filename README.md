@@ -14,10 +14,10 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-08 核心速报**（[变更详情](./changelog.md#review-2026-12-08) · 已完成 `01:48` 全库条款深挖与重算）
-> - 🔍 **全库 14 家条款深挖重算（`6 维重评` · 保留全量线索）**：**Chutes.ai** 已取消全部月付订阅转纯按量（移出订阅榜）；**FreeBuff（`68→58 / 2.9★`）**与 **DeepAI（`64→56 / 2.8★`）**因允许 Prompt/代码用于第三方 AI 训练或广告画像且含可出售/不退款条款**降至 ⚠️ 避坑**；**NanoGPT Pro（`81→76 / 3.8★`）**缓存输入全额计入 60M 周池且 `17` 款模型按 `2×` 计费；**Synthetic（`83→80 / 4.0★`）**实为最长 `14 天` 日志留存与 `~3.4h +2%` 慢速再生；**CommandCode（`72 / 3.6★` B 级）**维持原级并补充 `+ processing fee` 与 GO `Limited usage analytics`（24h 窗）。
+> **2026-12-08 核心速报**（[变更详情](./changelog.md#review-2026-12-08) · 已完成 `02:04` 全库条款/黑历史深挖与方案 A 重算）
+> - 🔍 **全库 14 家条款/黑历史深挖重算（`方案 A` · 全场暂空 S 级）**：**OpenCode Go（`88→85 / 4.3★` A 级）**补录 `2026-10` Console `1.4%` 托管 Key 泄露、`01` 月 Anthropic OAuth 封号、缺 `x-opencode-session` 缓存失效与误封续费；**CommandCode（`72→63 / 3.2★` 降 C 级）**官网 Terms 明文写最多仅保 `1:1`、未用不结转、赠额随时无通知撤销、JAMS 仲裁且 `/internal/usage` 失真/`#392` 缓存暴扣；**CodingPass（`75→73 / 3.7★` B 级）**官网 Company 栏仍空白、`SOC 2: not yet`、非欧盟区默认启 OpenAI 广告像素回传邮箱哈希/金额且 Go 开源限 `$40/月`；**Chutes.ai** 已停月付订阅；**FreeBuff（`58`）/ DeepAI（`56`）**降至避坑。
 > - ⚠️ **OpenDesign 核实后下调至 `78 / 3.9★`（B 级）**：`12/08` 实查证实 `corouter` 模型页写“立省 78% + 闲时再降 50%”，帮助中心 FAQ 却明写“**日常全天统一固定费率，不区分高峰与闲时**”；`$220` 月额度仅针对 `Eco`，标准 `DS V4.1 Flash` 每周上限仅 **`$30`（`5h $10`，全月 `$120`）**；另有社区反馈 4 位小数向上进一（待核）。
-> - 📊 **6 维评分梯队（12 家在售 + 2 家移出/停售）**：`OpenCode Go (88/4.4★)` > `Ollama Cloud (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B级)` > `NanoGPT (76, B级)` > `CodingPass (75)` > `CommandCode (72)`；⚠️ 避坑：`FreeBuff (58)` · `DeepAI (56)` · `Charm Hyper (37)` · `OpenKodo (已清空评分)`；⚫ 停订阅：`Chutes.ai`。
+> - 📊 **6 维评分梯队（12 家在售 + 2 家移出/停售 · 暂无 S 级）**：`OpenCode Go (85/4.3★, A级领跑)` > `Ollama Cloud (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B级)` > `NanoGPT (76, B级)` > `CodingPass (73, B级)` > `CommandCode (63, C级)`；⚠️ 避坑：`FreeBuff (58)` · `DeepAI (56)` · `Charm Hyper (37)` · `OpenKodo (已清空评分)`；⚫ 停订阅：`Chutes.ai`。
 > - ⏰ **近期关键窗口**：🔴 **`12/07` 窗口**：OpenAI Business 新建 / 火山 GLM-5.4 8 折 / 腾讯云 `Hy4-preview` 免费 / Grok `@Build`（`12/06` Adobe Firefly 已截止）· 🟡 `12/10` 腾讯云旧版 Flash 4 ID 下线 & Anthropic 免费重置 · 🟢 `12/15` 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity 免费 · 🟢 `12/21` 千帆双 12 · `12/24` 智谱 Flash 5 折 · `12/25` CodingPass · `12/31` Copilot / Hy4 / SCNet。
 
 <details>
