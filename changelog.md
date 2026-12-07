@@ -4,7 +4,7 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--07-2563eb?style=flat-square)](./changelog.md)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--08-2563eb?style=flat-square)](./changelog.md)
 [![PR Synced](https://img.shields.io/badge/PR%20同步-PR%20%231~%235%20%2B%2012%2F03%20抽查-16a34a?style=flat-square)](#review-2026-12-03)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
@@ -15,6 +15,16 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="review-2026-12-08"></a>
+
+## 2026-12-08 复核（OpenDesign 口径冲突实查 · 评分下调至 `78 / B 级`）
+
+| 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| ⚠️ | **OpenDesign（`87/4.4★ → 78/3.9★` · B 级）** | 实查 [corouter 模型页](https://corouter.open-design.ai/zh/models/deepseek-v4-1-flash/) 写明“闲时美元单价再降 50%（`$0.033/$0.132`）”，但官方 [FAQ](https://open-design.ai/zh/help/faq/) 明确“**日常采用全天统一固定费率，不区分高峰与闲时**”；Go `$220` 月额度仅针对 `Eco`，标准版 `DS V4.1 Flash` 周上限仅 **`$30`（`5h $10`，全月 `$120`）**；子域仍挂黑五假倒计时条幅，社区曝光 4 位小数向上进一（待核） | 6 维度扣杠杆 `-4`、透明度 `-4`、稳定性 `-1`，总分 **`87 → 78 / 3.9★`（降级至 B 级）**；同步更新 `coding-plan-scores.svg`、总纲 `§2.1/2.14/10.1` 与首页 |
 
 ---
 

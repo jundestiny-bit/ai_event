@@ -17,7 +17,7 @@
   <rect width="1280" height="610" rx="14" fill="url(#bgGrad)"/>
   <rect x="1" y="1" width="1278" height="608" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
 
-  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">Coding Plan 六维综合评分与性价比象限看板（2026-12-07）</text>
+  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">Coding Plan 六维综合评分与性价比象限看板（2026-12-08）</text>
   <text x="28" y="57" fill="#94a3b8" font-size="12.5">满分 100 分 = 杠杆性价比 (25) + 透明度 (20) + 稳定性 (15) + 模型覆盖 (15) + 生态并发 (10) + 主体合规与安全 (15) · OpenKodo 已清空评分并移入避坑专区</text>
 
   <!-- Legend -->
@@ -67,20 +67,8 @@
     <text x="535" y="14" fill="#34d399" font-size="12" font-weight="700">88 · S 级 ($10 · 31款)</text>
   </g>
 
-  <!-- Row 2: OpenDesign = 87 (25+14+13+14+9+12) -->
+  <!-- Row 2: Synthetic = 83 (20+18+14+10+9+12) -->
   <g transform="translate(0, 173)">
-    <text x="166" y="14" fill="#f8fafc" font-size="12" font-weight="600" text-anchor="end">🥈 OpenDesign</text>
-    <rect x="175" y="2" width="100" height="16" fill="#3b82f6"/>
-    <rect x="275" y="2" width="56" height="16" fill="#10b981"/>
-    <rect x="331" y="2" width="52" height="16" fill="#8b5cf6"/>
-    <rect x="383" y="2" width="56" height="16" fill="#f59e0b"/>
-    <rect x="439" y="2" width="36" height="16" fill="#ec4899"/>
-    <rect x="475" y="2" width="48" height="16" rx="2" fill="#06b6d4"/>
-    <text x="531" y="14" fill="#60a5fa" font-size="12" font-weight="700">87 · A 级 ($10/年$7)</text>
-  </g>
-
-  <!-- Row 3: Synthetic = 83 (20+18+14+10+9+12) -->
-  <g transform="translate(0, 202)">
     <text x="166" y="14" fill="#e2e8f0" font-size="12" text-anchor="end">🥈 Synthetic</text>
     <rect x="175" y="2" width="80" height="16" fill="#3b82f6"/>
     <rect x="255" y="2" width="72" height="16" fill="#10b981"/>
@@ -91,8 +79,8 @@
     <text x="515" y="14" fill="#60a5fa" font-size="12" font-weight="700">83 · A 级 ($9/$30)</text>
   </g>
 
-  <!-- Row 4: Atlas Cloud = 82 (19+19+13+9+10+12) -->
-  <g transform="translate(0, 231)">
+  <!-- Row 3: Atlas Cloud = 82 (19+19+13+9+10+12) -->
+  <g transform="translate(0, 202)">
     <text x="166" y="14" fill="#e2e8f0" font-size="12" text-anchor="end">🥈 Atlas Cloud</text>
     <rect x="175" y="2" width="76" height="16" fill="#3b82f6"/>
     <rect x="251" y="2" width="76" height="16" fill="#10b981"/>
@@ -103,8 +91,8 @@
     <text x="511" y="14" fill="#60a5fa" font-size="12" font-weight="700">82 · A 级 ($20)</text>
   </g>
 
-  <!-- Row 5: Kilo Pass = 82 (17+17+13+13+9+13) -->
-  <g transform="translate(0, 260)">
+  <!-- Row 4: Kilo Pass = 82 (17+17+13+13+9+13) -->
+  <g transform="translate(0, 231)">
     <text x="166" y="14" fill="#e2e8f0" font-size="12" text-anchor="end">🥈 Kilo Pass</text>
     <rect x="175" y="2" width="68" height="16" fill="#3b82f6"/>
     <rect x="243" y="2" width="68" height="16" fill="#10b981"/>
@@ -115,8 +103,8 @@
     <text x="511" y="14" fill="#60a5fa" font-size="12" font-weight="700">82 · A 级 ($19)</text>
   </g>
 
-  <!-- Row 6: Ollama Cloud = 82 (18+19+13+10+7+15) -->
-  <g transform="translate(0, 289)">
+  <!-- Row 5: Ollama Cloud = 82 (18+19+13+10+7+15) -->
+  <g transform="translate(0, 260)">
     <text x="166" y="14" fill="#e2e8f0" font-size="12" text-anchor="end">🥈 Ollama Cloud</text>
     <rect x="175" y="2" width="72" height="16" fill="#3b82f6"/>
     <rect x="247" y="2" width="76" height="16" fill="#10b981"/>
@@ -127,8 +115,8 @@
     <text x="511" y="14" fill="#60a5fa" font-size="12" font-weight="700">82 · A 级 ($20→$60)</text>
   </g>
 
-  <!-- Row 7: NanoGPT Pro = 81 (21+16+13+10+8+13) -->
-  <g transform="translate(0, 318)">
+  <!-- Row 6: NanoGPT Pro = 81 (21+16+13+10+8+13) -->
+  <g transform="translate(0, 289)">
     <text x="166" y="14" fill="#e2e8f0" font-size="12" text-anchor="end">🥈 NanoGPT Pro</text>
     <rect x="175" y="2" width="84" height="16" fill="#3b82f6"/>
     <rect x="259" y="2" width="64" height="16" fill="#10b981"/>
@@ -137,6 +125,18 @@
     <rect x="415" y="2" width="32" height="16" fill="#ec4899"/>
     <rect x="447" y="2" width="52" height="16" rx="2" fill="#06b6d4"/>
     <text x="507" y="14" fill="#60a5fa" font-size="12" font-weight="700">81 · A 级 ($12)</text>
+  </g>
+
+  <!-- Row 7: OpenDesign = 78 (21+10+12+14+9+12) -->
+  <g transform="translate(0, 318)">
+    <text x="166" y="14" fill="#e2e8f0" font-size="12" font-weight="600" text-anchor="end">🥉 OpenDesign</text>
+    <rect x="175" y="2" width="84" height="16" fill="#3b82f6"/>
+    <rect x="259" y="2" width="40" height="16" fill="#10b981"/>
+    <rect x="299" y="2" width="48" height="16" fill="#8b5cf6"/>
+    <rect x="347" y="2" width="56" height="16" fill="#f59e0b"/>
+    <rect x="403" y="2" width="36" height="16" fill="#ec4899"/>
+    <rect x="439" y="2" width="48" height="16" rx="2" fill="#06b6d4"/>
+    <text x="495" y="14" fill="#c084fc" font-size="12" font-weight="600">78 · B 级 ($10/年$7)</text>
   </g>
 
   <!-- Row 8: CodingPass = 75 (16+17+14+14+6+8) -->
@@ -252,10 +252,6 @@
   <circle cx="902" cy="210" r="7" fill="#10b981" stroke="#ecfdf5" stroke-width="1.5"/>
   <text x="913" y="214" fill="#34d399" font-size="11.5" font-weight="700">OpenCode Go (88)</text>
 
-  <!-- OpenDesign ($10, 87) -->
-  <circle cx="902" cy="230" r="6.5" fill="#3b82f6" stroke="#eff6ff" stroke-width="1.5"/>
-  <text x="891" y="234" fill="#93c5fd" font-size="11.5" font-weight="600" text-anchor="end">OpenDesign (87)</text>
-
   <!-- Synthetic ($9, 83) -->
   <circle cx="891" cy="268" r="6" fill="#3b82f6"/>
   <text x="880" y="272" fill="#cbd5e1" font-size="11" text-anchor="end">Synthetic (83)</text>
@@ -271,6 +267,10 @@
   <text x="1074" y="281" fill="#cbd5e1" font-size="11">Atlas Cloud (82)</text>
   <circle cx="1053" cy="294" r="5.5" fill="#60a5fa"/>
   <text x="1063" y="304" fill="#cbd5e1" font-size="11">Kilo Pass (82)</text>
+
+  <!-- OpenDesign ($10, 78) -->
+  <circle cx="902" cy="327" r="6" fill="#8b5cf6" stroke="#f5f3ff" stroke-width="1.2"/>
+  <text x="891" y="331" fill="#d8b4fe" font-size="11.5" font-weight="600" text-anchor="end">OpenDesign (78)</text>
 
   <!-- CodingPass ($30, 75) -->
   <circle cx="1145" cy="355" r="6" fill="#8b5cf6"/>
