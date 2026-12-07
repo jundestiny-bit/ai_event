@@ -387,7 +387,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 | 平台 | 价格 / 活动 | 备注 |
 | :--- | :--- | :--- |
-| **GitHub Copilot** | Free $0（2,000 次补全）；Pro $10；Pro+ $39；Max $100；Business $19；Enterprise $39；**付费方案 Copilot Fusion 模型费用 30% off `🟢 已延长至 12/31`** | 订阅无黑五降价；GitHub Enterprise 自 11/04 起含 Copilot；网传优惠码不可信 |
+| **GitHub Copilot** | Free $0（2,000 次补全）；Pro $10；Pro+ $39；Max $100；Business $19；Enterprise $39；**付费方案 Copilot Fusion 模型费用 30% off `🟢 已延长至 12/31`** | 订阅无黑五降价；GitHub Enterprise 自 11/04 起含 Copilot；网传优惠码不可信<br>[Copilot 12/14 模型下线](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)：Fable 5、Haiku 4.5、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6、Kimi K3；个人年付保留 Haiku 4.5，Kimi K3 替代待官宣。Copilot Argon 推荐切换至 Carbon，与 Gemini Developer API 的 12/15 自动路由不同；未公布具体时刻。 |
 | **Grok Build（原 Cursor）** | 标准月付 / 年付；**X Subscription 价格 🔍 待核** | [11/30 官宣](https://grok.com/news/cursor-is-now-grok-build)统一品牌；**12/07 起** GitHub、Slack、Linear、Jira 等将 `@Cursor` 改用 `@Build`；调用 `agent` 的 CLI / API 自动化继续可用 |
 | **Windsurf / Codeium** | Free $0；Pro $20；Max $200；Teams $80 + $40/席 | 券站称 5 折未验证 |
 | **JetBrains** | 券站称 25% / 20% off | 官方无 2026 黑五公告 |
@@ -435,7 +435,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 ## 五、国内大模型平台
 
-`复核 2026-12-01` · `国内厂商普遍不做黑五，主战场是双 11 / 双 12 / 年终（硅基流动生图价仍 🔍 待核）`
+`复核 2026-12-01` · `国内厂商普遍不做黑五，主战场是双 11 / 双 12 / 年终（硅基流动生图价于 12/07 按国内官方价目表确认）`
 
 | 平台 | 活动 / 价格 | 时间 | 限制 / 备注 |
 | :--- | :--- | :--- | :--- |
@@ -446,7 +446,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **Moonshot Kimi** | kimi-k3.1-pro 13/68；-highspeed 26/136；kimi-k3 20/100；k2.7-code 6.5/27；k2.6 6.5/27；Batch 6 折 | 无黑五 | **K2 系列 10/31 起停止向新用户开放（已生效）、计划 12 月底全部下线**；无通用免费 token |
 | **MiniMax** | M3.1-Flash 1/4；M3 4.2/16.8（「永久五折」→ 约 2.1/8.4）；4K 生图限时 5 折 | M Plan 首月 5 折已于 10/14 结束 | 无通用 token 赠送；视频前 5 张输入图免费 |
 | **火山引擎方舟（豆包）** | doubao-seed-2.1-pro 6/30；2.1-lite 0.8/2.7；2.0-mini 0.2/2；DS V4.1 Flash 闲 1/忙 2；新用户 50 万 tokens、企业协作计划至 500 万 | Coding Plan 抵扣：DS V4.1 Flash 11-25 起 `0.75`；GLM-5.4 3.6（8 折）`🟡 11-23~12-07`；kimi-k3 折扣 `⚫ 已结束`；kimi-k3.1-pro 5 折 `🟢 至 2027-01-31` | Coding Plan 额度不可用于普通 API；低优 / 批量延迟高；DS V4.1 口径 `🔍 待核` |
-| **硅基流动（SiliconFlow）** | 国际站 DS V4.1-Flash ¥2/¥8（2–8 点 ¥1/¥4）、GLM-5.3 ¥8/¥28、Kimi K2.7-Code ¥6.5/¥27；国内站 DS V4.1-Flash 忙 2/闲 1（输出 8/4） | 无黑五 | 免费：GLM-Z1-9B、Hunyuan-MT-7B、SenseVoiceSmall、bge、Kolors 等；TokenPlus 4.2 折起；**生图：Qwen-Image / Qwen-Image-Edit / MOSS-Image 均 ¥0.30/张（`🔍 待核`），Z-Image-Turbo ¥0.10** |
+| **硅基流动（SiliconFlow）** | 国际站 DS V4.1-Flash ¥2/¥8（2–8 点 ¥1/¥4）、GLM-5.3 ¥8/¥28、Kimi K2.7-Code ¥6.5/¥27；国内站 DS V4.1-Flash 忙 2/闲 1（输出 8/4） | 无黑五 | 免费：GLM-Z1-9B、Hunyuan-MT-7B、SenseVoiceSmall、bge、Kolors 等；TokenPlus 4.2 折起；**[Xing4.1-Preview](https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91) 国内站限免至 12/15，12/16–12/20 两折**（折扣基准价及具体切换时刻未公布）；**[生图](https://www.siliconflow.cn/pricing)：Qwen-Image / Qwen-Image-Edit / Qwen-Image-Edit-2509 / MOSS-Image ¥0.30/张，Z-Image-Turbo ¥0.10/张** |
 | **百度千帆 Token Plan** | 新客首购 5 折 + 叠赠积分（最高 74%）；老客首续 6 折；闲时 22:00–08:00 DeepSeek/GLM 2 折**非长期**；Mini ¥4.9/月、Lite ¥19.9/月（首月 5 折）；ERNIE Lite 免费、Speed ¥0.3/¥0.6、4.5 ¥6/¥14 | 闲时券 10/12–11/30 `⚫ 已到期`；双十二新客 5 折 + 老客首续 6 折 `🟢 11/23–12/21`；Mini ¥4.9 5 折 `🟢 至 12/31 23:59` | 闲时 2 折不可按长期价预算 |
 | **腾讯云 Token Plan** | [个人版积分活动](https://cloud.tencent.com/document/product/1823/140042)：通用版与 Hy 版均为 Hy4 **5 折**、Hy4 Flash **8.8 折**；通用版另有托管 `deepseek-v4.1-flash-1017` **3 折**、Kimi K3.1 Pro **6.5 折**、Step 5 **5.5 折**。混元 TurboS ¥0.8/¥2、Large ¥5/¥10；**Hy4-preview `🟡 12/07 下线`** | 新一轮积分活动 `🟢 12/04 00:00–12/15 12:00（北京）`；[TokenHub 按量](https://cloud.tencent.com/document/product/1823/130055/)仅旗舰 `hy4` 按目录价 5 折至 `12/31 23:59:59（北京）` | 原厂直供 `deepseek/deepseek-flash`（同为 1017）仍按[标准积分](https://cloud.tencent.com/document/product/1823/133811)抵扣；套餐积分与按量活动互不等同 |
 | **腾讯云 TokenHub / CloudBase 旧版 Flash 下线** | [腾讯云公告](https://cloud.tencent.com/announce/detail/2568)：北京时间 `2026-12-10 00:00`（UTC `12-09 16:00`）起，TokenHub / CloudBase 下线 `deepseek-v4-flash-202605`、`deepseek/deepseek-v4-flash-0731`、`deepseek/deepseek-v4-flash`、`deepseek/deepseek-v4-flash-vision-exp` 四个原厂直供 ID；推荐迁移至 `deepseek/deepseek-flash`（DeepSeek V4.1 Flash 1017）。 | **12/10 00:00（北京）** | TokenHub 后付费需先启用新模型按量付费；Token Plan 需用对应 API Key 调用旧模型。未满足条件的旧 ID 请求会报错；CloudBase 公告说明未完成迁移的将自动升级。 |
@@ -463,7 +463,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **OpenRouter** | 挂牌价转售不加价；充值手续费 Standard **5.5%** / Business 8%；BYOK 每月 $25k 免手续费 | Claude Opus 4.6 $5/$25；Sonnet 4.6 $3/$15；GPT-5.2 $1.75/$14；Gemini 3 Flash $0.5/$3 | DS V4-Pro **无 $1.28/$2.56 档**：按 provider 分档 **$0.0999–$2.00 / $1.98–$5.94**（官方档 $0.66/$1.98、Wafer $0.111/$4.44、主流 $1.32/$3.96）；GLM-5.3 **$0.0699/$1.4**⚠️；Kimi K2.7-Code $0.6/$3 | 25+ 免费模型：20 req/min、50/天；充值 ≥$10 → 1,000/天（失败请求也计入） | 无促销 | 手续费隐性成本；GLM-5.3 $0.07 经 models API 复核为真实主档价但属离群低价；DS V4-Pro 需按 provider 核价 |
 | **DeepSeek 官方** | 按量 + 分时定价 | — | 见第五节 | 无赠送说明 | TTS/ASR 限时 5 折；11-18 起搜索 / 抓取不再单独计费 | 仅限自有模型 |
-| **Together AI** | Serverless + Batch + PTU + 专用 GPU（H100 $3.99/卡时起） | — | Kimi K3 $3/$15；K3.1 Pro $2/$10；Qwen4 Max **$1.50/$4.50**；GLM-5.3 $1.4/$4.4；-Flash $0.15/$0.50；DS V4 Pro 0813 $1.32/$3.96；DS V4.1 Flash $0.30/$1.20 | Ternary Bonsai 27B 等免费 | Qwen4 Max 7 折已到期回列表价；B200 后训练 $9/GPU 时 `🟢 至 12-14` | US-pinned 加价 25% |
+| **Together AI** | Serverless + Batch + PTU + 专用 GPU（H100 $3.99/卡时起） | — | Kimi K3 $3/$15；K3.1 Pro $2/$10；Qwen4 Max **$1.50/$4.50**；GLM-5.3 $1.4/$4.4；-Flash $0.15/$0.50；DS V4 Pro 0813 历史 Serverless $1.32/$3.96；DS V4.1 Flash $0.30/$1.20<br>[12/09 Serverless 下线](https://docs.together.ai/docs/deprecations#scheduled-deprecations)：`deepseek-ai/DeepSeek-V4-Pro-0813` → 建议换 `deepseek-ai/DeepSeek-V4.1-Flash-1017`；`openai/gpt-oss-120b` → 建议换 `zai-org/GLM-5.3-Flash`。两款原 ID 仍可部署到按需专用端点；未公布切换时刻。 | Ternary Bonsai 27B 等免费 | Qwen4 Max 7 折已到期回列表价；B200 后训练 $9/GPU 时 `🟢 至 12-14` | US-pinned 加价 25% |
 | **Fireworks AI** | Serverless 多档（Standard/Priority/Batch/Spot）+ 预留吞吐 + GPU + Nexus 订阅 $8/月起 | Ember-1 $3/$15 | Kimi K3 $3/$15；K3.1 Pro $2/$10；Qwen3.8 Max $2/$6；GLM-5.3 $1.4/$4.4；-Flash $0.15/$0.50；DS V4.1 Flash $0.30/$1.20 | Muse Glimmer 30B SFT 训练免费 `⚫ 11/30 已到期`，推理不免费 | Batch 5 折；**[Spot](https://docs.fireworks.ai/guides/spot-serverless) 5 折**（GLM-5.3；12/01 新增 Kimi K3 / DeepSeek V4.1 Flash / Flash 1017；Flash 两款每百万未缓存输入 $0.15 / 缓存输入 $0.003 / 输出 $0.60）；训练重复前缀 8 折 | Spot 限 Tier 3（消费或充值 $500）或 Enterprise；容量可能为零，不自动回退 Standard；US-only 加价 50% |
 | **Groq** | 未公开 | 未公开 | 未公开 | 约 30 RPM / 14,400 RPD（`🔍 待核`） | 无 | 价格表已撤下，额度需登录 console 复核 |
 
@@ -508,7 +508,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **Modal** | T4 $0.59/hr、L4 $0.80/hr、A100 80GB $2.50/hr、H100 $3.95/hr | Starter 每月 $30 免费算力；按秒计费 |
 | **DeepInfra** | Llama 3.1 8B $0.02 / $0.04；Llama 3.3 70B $0.10 / $0.32；Llama 4 Scout $0.10 / $0.30；DeepSeek R1 $0.50 / $2.15 | 文本推理最低一档；嵌入 $0.005/M 起 |
 | **Novita AI** | 公开 **46 款**，目录**无 Llama 8B**；GLM-5.3 Flash **$0.15 / $0.50**、DS V4.1 Flash **$0.30 / $1.20** | Batch 5 折；无免费 token |
-| **Nebius Token Factory** | 更名 **Nemotron 3.5 Super VL $0.30 / $0.90**、**Nemotron 3.5 Lightning $0.06 / $0.24**；gpt-oss-120b $0.15 / $0.60；GLM-5.3-Flash $0.15 / $0.50；**gpt-oss output $0.60 未证实，待核** | 组织级 ZDR；价目页需核实 |
+| **Nebius Token Factory** | 更名 **Nemotron 3.5 Super VL $0.30 / $0.90**、**Nemotron 3.5 Lightning $0.06 / $0.24**；GLM-5.3-Flash $0.15 / $0.50；[gpt-oss-120b](https://nebius.com/models/openai/gpt-oss-120b) **$0.15 / $0.10 / $0.60**；[DeepSeek V4 Pro 0813](https://nebius.com/models/deepseek-ai/DeepSeek-V4-Pro-0813) **$1.32 / $0.04 / $3.96**（后两款为每百万 tokens 未缓存输入 / 缓存命中 / 输出） | 组织级 ZDR；两款精确 ID 已在公开模型页核实，账户可用性未实测 |
 | **Hyperbolic** | 推理目录**已无 Llama**；GPU **H100 SXM $3.19/GPU/hr、H200 $3.99、B200 $5.99**；删除「H100 约 $2/hr」 | 默认零留存 |
 | **Parasail** | 已有公开 serverless 价：GLM-5.3 Flash **$0.15 / $0.50**、DS V4.1 Flash **$0.30 / $1.20**、Llama 3.3 70B FP8 **$0.22 / $0.50** | 按量计费 |
 | **Portkey** | 无公开价 | 已被 Palo Alto 收购 |
@@ -599,12 +599,14 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 🔴 | **12/06** | **Adobe Firefly** 折扣结束（页面 403，`🔍 待核`） |
 | 🟡 | **一周，起止待核** | **OpenDesign Motion Week**：DS V4.1 Flash 1017 全日谷价一周（四档每周等效 `$60/$80/$180/$300`，不另赠额度）；另有新月订首月 8 折 / 年付卡面 7 折 |
 | 🟡 | **12/07** | 腾讯云 `Hy4-preview` 下线；[Grok Build](https://grok.com/news/cursor-is-now-grok-build) 集成提及由 `@Cursor` 改用 `@Build`；火山方舟 GLM-5.4 8 折抵扣截止；**Claude** 自当天起[新购额外用量点数](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)通常于购买 12 个月后到期（含用量点数包与自动充值，部分地区例外）；**OpenAI ChatGPT Business** 新建工作区 window（`11/23–12/07`）截止 |
+| 🟡 | **12/09** | [Together AI](https://docs.together.ai/docs/deprecations#scheduled-deprecations) 下线 Serverless DeepSeek V4 Pro 0813 与 gpt-oss-120b（按需专用端点仍支持）；未公布具体时刻 |
 | 🟢 | **12/09 12:00** | **DMXAPI** Agnes Video 2.5 五折结束 |
 | 🟡 | **12/10 00:00（北京）** | [腾讯云 TokenHub / CloudBase](https://cloud.tencent.com/announce/detail/2568) 下线 4 个旧版 DeepSeek V4 Flash 原厂直供 ID；迁往 `deepseek/deepseek-flash`（1017），TokenHub 自动切换有条件 |
 | 🟢 | **12/10 14:00（PT）** | **Anthropic（Claude）** 1 次免费全量额度重置领取截止 |
-| 🟢 | **12/14** | **Together AI** B200 后训练 $9/GPU 时截止 |
+| 🟢 | **12/14** | **Together AI** B200 后训练 $9/GPU 时截止；[Copilot](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/) 下线 6 款模型（含 Gemini 4 Argon；个人年付保留 Haiku 4.5） |
 | 🟢 | **12/15 12:00（北京）** | [腾讯云个人 Token Plan](https://cloud.tencent.com/document/product/1823/140042)本轮指定模型积分折扣结束；原厂直供 1017 不参与 |
 | 🟢 | **12/15** | **Gemini 4 Argon** API 请求自动路由至 Gemini 4 Carbon 并按 Carbon 费率计费；**Perplexity** Orchestrator DeepSeek V4.1 Flash / GLM-5.3 Flash 免费窗口截止；**GlobalGPT** 用量促销结束（窗口未找到，`🔍 待核`） |
+| 🟢 | **12/15–12/20** | [硅基流动国内站](https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91) Xing4.1-Preview 12/15 限免截止，12/16–12/20 两折；具体切换时刻未公布 |
 | 🟢 | **12/21** | **百度千帆** 双十二新客 5 折 / 老客首续 6 折结束 |
 | 🟢 | **12/24** | **智谱 / Z.ai** Coding Plan GLM-5.3-Flash 抵扣 5 折结束 |
 | 🟢 | **12/25–12/26** | **CodingPass** 早鸟 12/25 截止，12/26 起涨价生效（Go $20、Plus $40 `+33.3%`、Studio $299） |
@@ -852,14 +854,14 @@ flowchart LR
 | 6 | **Atlas Cloud BF 20% 加赠日期** | 倒计时空占位，以结账页为准 |
 | 7 | **火山方舟 Ark Lite/Pro 套餐价 / DS V4.1 口径** | 页面未命中；DS V4.1 口径待核 |
 | 8 | **OpenRouter DS V4-Pro 与 GLM-5.3 价格** | 无 $1.28/$2.56 档；按 provider $0.0999–$2.00 / $1.98–$5.94（官方 $0.66/$1.98、Wafer $0.111/$4.44、主流 $1.32/$3.96）；GLM-5.3 $0.0699/$1.4 仍属离群低价 |
-| 9 | **Nebius output / Leonardo / Lambda Inference（无 token 价）** | Nebius gpt-oss output $0.60 未证实；Leonardo 定价页 403、API 价待核；Lambda 无 token 价 |
+| 9 | **Leonardo / Lambda Inference（无 token 价）** | Leonardo 定价页 403、API 价待核；Lambda 无 token 价。Nebius gpt-oss-120b 输出 $0.60/百万 tokens 已由[官方模型卡](https://nebius.com/models/openai/gpt-oss-120b)确认。 |
 | 10 | **Kimi K2 系列下线** | 10/31 起停止新注册（已生效），计划 12 月底全部下线 |
 | 11 | **智谱 GLM-5.4 国内 API 人民币价格** | Coding Plan 已全量开放（1.5× GLM-5.3 额度），国际 API 报价已公布（见 §五），国内人民币定价待核 |
 | ~~12~~ | ~~Amazon Q 停售传闻~~ | **✅ 已解除（分功能）**：[IDE 插件](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/genai-guide.html) 2026-05-15 停新注册、2027-04-30 停止支持；[GitHub App](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/github-register-app-install.html) 2026-11-18 停新安装、2027-01-30 停止支持；并非整个产品停售 |
 | 13 | **Grok Build（原 Cursor） / X Subscription 价格** | 待核（`12/07` 起集成由 `@Cursor` 切换为 `@Build`） |
 | ~~14~~ | ~~Azure 初创额度~~ | **✅ 已解除**：$150K 为可获 Startup credits 上限；$350K 为历史累计获赠免费 Azure credits 的申请资格门槛。[微软申请指南](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application) |
 | 15 | **Together 注册 credit** | 约 $25 待核 |
-| 16 | **硅基流动生图价** | Qwen-Image / MOSS-Image ¥0.30/张待核 |
+| ~~16~~ | ~~硅基流动生图价~~ | **✅ 已解除**：[国内官方价目表](https://www.siliconflow.cn/pricing)确认 Qwen-Image、Qwen-Image-Edit、Qwen-Image-Edit-2509 和 MOSS-Image ¥0.30/张；Z-Image-Turbo ¥0.10/张。 |
 | 17 | **OpenCode Go Gemini 4 Argon 限额 / 50% 优惠** | 12/03 03:05Z 官网 Go 页核当前限额 `$15/$60`；官方文档所记 50% 优惠至 11/30 已结束；12/05 实采 `31` 款（含 `GLM-5.4` / `MiniMax M4`） |
 | 18 | **CommandCode Provider API** | $15 公开页已消失；现行 MOAT $10/月·$60/年，待核 |
 | 19 | **GlobalGPT 折扣窗口** | 10/15–12/15 未找到，待核 |
