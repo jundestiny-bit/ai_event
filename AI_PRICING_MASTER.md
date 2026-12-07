@@ -350,7 +350,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 ### 2.13a Ollama Cloud（ollama.com）—「3× 额度池 + 严格 ZDR + 本地混合」🥈 82 / 4.1★
 
-`复核 2026-12-07 18:34` · `计量：取消旧版 session/weekly 限额，改按月度美元额度池（不结转）；超额平滑切 PAYG；Off-Peak 半价`
+`复核 2026-12-07 18:34` · `计量：取消旧版 session/weekly 限额，改按月度美元额度池（不结转）；超额平滑切 PAYG；Off-Peak 半价` · `生态：支持 OpenAI/Anthropic 兼容端点及 ollama CLI / Claude Code / Codex / OpenCode / Cline`
 
 | 档位 | 月价 | 计费与额度机制 | 核心优势 | 注意事项 / 边界 |
 | :--- | ---: | :--- | :--- | :--- |
