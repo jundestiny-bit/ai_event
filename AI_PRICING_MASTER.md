@@ -446,6 +446,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **Sourcegraph Cody / Amp** | Enterprise 最低 $16K/年 | Amp Enterprise 强制 ZDR/MDR |
 | **Z.ai GLM Coding Plan** | **季付 8 折、年付 7 折（`✅ 官方确认`）**；Lite 年付 ≈$12.60/月（原 $18）；**GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度）** | 支持 20+ 工具；谷时（非周一至周五 14:00–18:00 UTC+8）半价积分；GLM-5.4 国际 API 已公布报价（见 §五），国内 API 人民币价格待核 |
 | **通义灵码 / Qoder CN** | 体验版 300 credits/月；Pro ¥59/月、Pro+ ¥169/月；企业 ¥99/席·月 | 常规定价 |
+| **Qoder International（Service Accounts）** | [旧档与模型下线](https://docs.qoder.com/release-notes/model-retirement-notice)：2026-12-11 停止提供 Performance、Qwen3.7-Max / Flash / Plus、GLM-5.2、MiniMax-M2.7 / M3（客户端已先行下线） | 不自动切换集成。可按公告将 Qwen3.7-Max 改为 Qwen4-Max、GLM-5.2 改为 GLM-5.3、MiniMax-M2.7/M3 改为 MiniMax-M3.1-Flash；其余改用可用选项。未公布具体时刻。 |
 | **文心快码 Comate** | 标准版**永久免费**；专业版 ¥59–100/月；旗舰 ¥299/月 | 常规定价 |
 | **腾讯 CodeBuddy** | 标准 ¥99（连续包月 ¥70）；高级 ¥199（¥140）；旗舰 ¥999（¥700）；SaaS ¥198/人·月 | 官网按连续包月 7 折列价 |
 | **字节 Trae / MarsCode** | Lite ¥49 / Pro ¥99 / Pro+ ¥239 / Ultra ¥699；国际版 Pro $10 或 $3/月 | 常规定价 |
@@ -491,7 +492,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **阿里云百炼（Qwen4-Max）** | 正式版 `qwen4-max`：输入 ¥10/百万、输出 ¥30、缓存命中 ¥0.5（1M 上下文，兼容 OpenAI 与 Anthropic API）；qwen3.8-max 12/36；qwen3.7-flash 0.2/0.8；kimi-k3.1-pro 托管 13/68 | 预览期于 **11/25 10:00（北京时间）**结束 | [旧 ID 仍可调用](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)，自动路由至 `qwen4-max` 并按正式版标准价计费；建议更新配置为正式版 ID |
 | **智谱 / Z.ai（GLM）** | Coding Plan 季付 8 折 / 年付 7 折 `✅ 官方确认`，Lite 年付 ≈$12.60/月；**GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度）**；**GLM-5.3-Flash 抵扣 5 折（限 Coding Plan）**；文档价 GLM-5.3 ¥8/¥28、-Flash ¥0.8/¥2.8、-FlashX ¥2/¥7、GLM-5.1 ¥6/¥24（≥32K ¥8/¥28）；海外 GLM-5.3 $1.4/$4.4、-Flash $0.15/$0.50、-FlashX $0.37/$1.25 | 常年 + GLM-5.3-Flash 5 折 `🟢 11/24–12/24` | 缓存存储限时免费；Batch 5 折；[Z.ai 国际 API](https://docs.z.ai/guides/overview/pricing) GLM-5.4：`$1.40 / $0.26 / $4.40`（未缓存输入 / 缓存命中 / 输出，每百万 token），缓存存储限时免费；智谱国内 API 人民币价格待核 |
 | **Moonshot Kimi** | kimi-k3.1-pro 13/68；-highspeed 26/136；kimi-k3 20/100；k2.7-code 6.5/27；k2.6 6.5/27；Batch 6 折 | 无黑五 | **K2 系列 10/31 起停止向新用户开放（已生效）、计划 12 月底全部下线**；无通用免费 token |
-| **MiniMax** | M3.1-Flash 1/4；M3 4.2/16.8（「永久五折」→ 约 2.1/8.4）；4K 生图限时 5 折 | M Plan 首月 5 折已于 10/14 结束 | 无通用 token 赠送；视频前 5 张输入图免费 |
+| **MiniMax** | M3.1-Flash 1/4；M3 4.2/16.8（「永久五折」→ 约 2.1/8.4）；4K 生图限时 5 折 | M Plan 首月 5 折已于 10/14 结束 | 无通用 token 赠送；视频前 5 张输入图免费。国际 [M Plan](https://platform.minimax.io/docs/m-plan/intro)：Go / Explore / Build 的 M4、图像、视频只计周额度，其他模型同时计 5 小时与周额度；Scale 全模型只计周额度。仅指套餐，不套用到直接 API。 |
 | **火山引擎方舟（豆包）** | doubao-seed-2.1-pro 6/30；2.1-lite 0.8/2.7；2.0-mini 0.2/2；DS V4.1 Flash 闲 1/忙 2；新用户 50 万 tokens、企业协作计划至 500 万 | Coding Plan 抵扣：DS V4.1 Flash 11-25 起 `0.75`；GLM-5.4 3.6（8 折）`🟡 11-23~12-07`；kimi-k3 折扣 `⚫ 已结束`；kimi-k3.1-pro 5 折 `🟢 至 2027-01-31` | Coding Plan 额度不可用于普通 API；低优 / 批量延迟高；DS V4.1 口径 `🔍 待核` |
 | **硅基流动（SiliconFlow）** | 国际站 DS V4.1-Flash ¥2/¥8（2–8 点 ¥1/¥4）、GLM-5.3 ¥8/¥28、Kimi K2.7-Code ¥6.5/¥27；国内站 DS V4.1-Flash 忙 2/闲 1（输出 8/4） | 无黑五 | 免费：GLM-Z1-9B、Hunyuan-MT-7B、SenseVoiceSmall、bge、Kolors 等；TokenPlus 4.2 折起；**[Xing4.1-Preview](https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91) 国内站限免至 12/15，12/16–12/20 两折**（折扣基准价及具体切换时刻未公布）；**[生图](https://www.siliconflow.cn/pricing)：Qwen-Image / Qwen-Image-Edit / Qwen-Image-Edit-2509 / MOSS-Image ¥0.30/张，Z-Image-Turbo ¥0.10/张** |
 | **百度千帆 Token Plan** | 新客首购 5 折 + 叠赠积分（最高 74%）；老客首续 6 折；闲时 22:00–08:00 DeepSeek/GLM 2 折**非长期**；Mini ¥4.9/月、Lite ¥19.9/月（首月 5 折）；ERNIE Lite 免费、Speed ¥0.3/¥0.6、4.5 ¥6/¥14 | 闲时券 10/12–11/30 `⚫ 已到期`；双十二新客 5 折 + 老客首续 6 折 `🟢 11/23–12/21`；Mini ¥4.9 5 折 `🟢 至 12/31 23:59` | 闲时 2 折不可按长期价预算 |
@@ -521,6 +522,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 | 平台 | 活动 | 时间窗口 | 力度 | 限制 / 备注 |
 | :--- | :--- | :--- | :--- | :--- |
+| **EvoLink** | [豆包 Seed 2.1 / Seed Evolving 与 Seed Audio 1.5](https://evolink.ai/changelog) | Seed 2.1 / Evolving 自 12/05（UTC+8）；Seed Audio 1.5 至 12/13 13:00（北京，05:00 UTC） | Seed 2.1 Pro / Turbo / Lite 与 Seed Evolving 指定 token 项较官价低约 10%；四款 Seed Audio 1.5 为官价 47% | 搜索按次与缓存存储价格不变；Seed Audio 到期恢复原价 |
 | **HiAPI** | 黑五充值加赠 + 消费返还 + 注册积分 | `⚫ 11/24 16:00 – 12/01 15:59（北京）已结束`（官网标题已标结束） | 曾送 DS V4.1 Flash 日 1000 万、充值加赠最高 10%、注册 200 积分；图像/视频/音频消费返还封顶 $100（**12/03 到账**） | 已过充值窗口，仅剩 12/03 返利到账 |
 | **CometAPI** | 黑五：官方价折上加折 | `11/24 05:00 – 12/03 05:00 UTC`（北京 `12/03 13:00` 截止） | 日常折扣改 **10%–20%**，再叠 5%–15.56%，合计最高省 **28%**；覆盖 14 款 | 自动生效；已有余额按促销价；⚠️ 页脚「每日 20% off」与字节系日常 10% 不符 |
 | **APIXO** | 黑五：图像 / 视频直降 | `🟢 11/05 – 12/31 07:59（PT）` | 「最高 66% off」是**对市场参考价**；对自有价最高 50%：MiniMax H3 5 折、Seedream / Wan 3.0 Video 7 折、Seedance 2.0 Fast 7 折、Seedance 2.5 Flash 9 折、Qwen Image 3.0 8 折、GPT Image 2.6 8.5 折 | 无需优惠码；仅表格列出的模型 / 规格参与 |
@@ -650,6 +652,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 🟢 | **12/09 12:00** | **DMXAPI** Agnes Video 2.5 五折结束 |
 | 🟡 | **12/10 00:00（北京）** | [腾讯云 TokenHub / CloudBase](https://cloud.tencent.com/announce/detail/2568) 下线 4 个旧版 DeepSeek V4 Flash 原厂直供 ID；迁往 `deepseek/deepseek-flash`（1017），TokenHub 自动切换有条件 |
 | 🟢 | **12/10 14:00（PT）** | **Anthropic（Claude）** 1 次免费全量额度重置领取截止 |
+| 🟡 | **12/11** | [Qoder Service Accounts](https://docs.qoder.com/release-notes/model-retirement-notice) 旧档及模型退役，脚本和自动化须手动换型 |
+| 🟢 | **12/13 13:00（北京）** | [EvoLink](https://evolink.ai/changelog) Seed Audio 1.5 官价 4.7 折窗口结束 |
 | 🟢 | **12/14** | **Together AI** B200 后训练 $9/GPU 时截止；[Copilot](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/) 下线 6 款模型（含 Gemini 4 Argon；个人年付保留 Haiku 4.5） |
 | 🟢 | **12/15 12:00（北京）** | [腾讯云个人 Token Plan](https://cloud.tencent.com/document/product/1823/140042)本轮指定模型积分折扣结束；原厂直供 1017 不参与 |
 | 🟢 | **12/15** | **Gemini 4 Argon** API 请求自动路由至 Gemini 4 Carbon 并按 Carbon 费率计费；**Perplexity** Orchestrator DeepSeek V4.1 Flash / GLM-5.3 Flash 免费窗口截止；**GlobalGPT** 用量促销结束（窗口未找到，`🔍 待核`） |
