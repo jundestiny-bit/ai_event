@@ -9,7 +9,7 @@
 [![Models](https://img.shields.io/badge/在售模型-40%20款-16a34a?style=flat-square)](#2026-12-07-实时接口与实测快照40-款16-聊天--24-视频🚫-不推荐购买)
 [![Status](https://img.shields.io/badge/推荐状态-🚫%20不推荐购买-dc2626?style=flat-square)](#2026-12-07-实时接口与实测快照40-款16-聊天--24-视频🚫-不推荐购买)
 
-[🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 专节](./AI_PRICING_MASTER.md#29-openkodoopenkododev🚫-不推荐购买硬限额回滚--暗倍率反弹暂不评分)
+[🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./AI_PRICING_MASTER.md#111-openkodoopenkododev-避坑硬限额回滚--暗倍率反弹已清空评分)
 
 ---
 
