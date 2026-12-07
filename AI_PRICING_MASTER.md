@@ -184,7 +184,7 @@
 - 按量包（90 天有效）：$99→280M / $299→850M / $599→1,700M points。
 - **17 个纯开源模型**：DeepSeek 6 / GLM 4 / Kimi 3 / 豆包 2 / Qwen 2。**无 MiniMax 行**（页面文案仍提），**无任何 Claude/GPT/Gemini**。
 - 倍率示例：`deepseek-v4.1-flash` 0.5/1.98（省 50%）、`glm-5.3-flash` 0.4/3.96、`kimi-k2.7-code` 1.72/7.26；**12/05 调价**：`qwen/qwen3.8-max` 由 `1.19/5.94`（省 40%）调为 **`3.96/11.88`**（cache 写 `4.95`/读 `0.5`，省 40% 不变）。
-- **黑五文案**：「Get up to 20% extra credits when you top up」，倒计时 `--d--h--m--s` 空占位、无日期；属充值加赠，不是套餐折扣（🔍 待核）。
+- **黑五文案**：「Get up to 20% extra credits when you top up」充值加赠文案已于 `12/07 21:15` 实采确认从官网下线（`⚫ 已结束`）。
 - 客户端覆盖最广：Claude Code、Cursor / Grok Build、Cline、Codex CLI、Roo Code、Kilo Code、OpenCode、OpenClaw 等 20+。
 - 全站唯一公开全部 token 倍率表；Seedance 2.5 Flash 视频 **35% off** 官方明确 `ends Nov 30`（`⚫ 已结束`，此前页面显示 `$0.167 → $0.109`，与套餐无关）。
 
@@ -844,7 +844,7 @@ flowchart LR
 | 3 | **Charm Hyper 四档实际价格** | 三个定价入口均 JS 空壳；Free 档存续性存疑 |
 | ~~4~~ | ~~Z.ai Coding Plan 常年折扣口径~~ | **✅ 已解除**：官方确认季付 8 折 / 年付 7 折；GLM-5.4 已向 Coding Plan 全量开放，国际 API 报价已公布，国内 API 人民币价格待核 |
 | 5 | **Google AI Plus / AI Pro 黑五价** | 计划页 AI Plus **$9.99/月 / $99.99/年**、AI Pro $19.99/月 / $199.99/年；**AI Pro $99.99 首年价未显示、待核**（$99.99 为 AI Plus 年付价），需看结算页 |
-| 6 | **Atlas Cloud BF 20% 加赠日期** | 倒计时空占位，以结账页为准 |
+| ~~6~~ | ~~Atlas Cloud BF 20% 加赠日期~~ | **✅ 已下线**：`12/07 21:15` 官网复核原 `20% extra credits` 充值加赠文案已撤下 |
 | 7 | **火山方舟 Ark Lite/Pro 套餐价 / DS V4.1 口径** | 页面未命中；DS V4.1 口径待核 |
 | 8 | **OpenRouter DS V4-Pro 与 GLM-5.3 价格** | 无 $1.28/$2.56 档；按 provider $0.0999–$2.00 / $1.98–$5.94（官方 $0.66/$1.98、Wafer $0.111/$4.44、主流 $1.32/$3.96）；GLM-5.3 $0.0699/$1.4 仍属离群低价 |
 | 9 | **Leonardo / Lambda Inference（无 token 价）** | Leonardo 定价页 403、API 价待核；Lambda 无 token 价。Nebius gpt-oss-120b 输出 $0.60/百万 tokens 已由[官方模型卡](https://nebius.com/models/openai/gpt-oss-120b)确认。 |
