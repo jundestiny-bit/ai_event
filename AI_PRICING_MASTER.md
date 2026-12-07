@@ -18,11 +18,10 @@
 </div>
 
 > [!IMPORTANT]
-> **口径与状态图例约定**
-> 1. 能抓到官方结构化数据以最新一轮为准；遇到 JS 空壳或访问受限则保留旧值并标 `🔍 待核`，不把第三方转述写成官方事实。
-> 2. 信息严格区分 **「官方确认」/「第三方平台活动」/「未确认-传闻」**；价格、额度与截止时间变动极快，订阅前务必回官方页复核。
-> 3. **时间基准（`2026-12-07`）**：黑五（`11/27`）、网一（`11/30`）及 Adobe Firefly（`12/06`）已结束；今日（`12/07`）为 **OpenAI Business 新建 / 火山 GLM-5.4 8 折 / 腾讯云 `Hy4-preview` 免费 / Grok `@Build`** 截止窗口；**OpenKodo `12/07` 起明确不推荐购买**。
-> 4. **状态标签**：`🟢 进行中` · `🔴 今日截止` · `🟡 即将截止` · `⚫ 已结束` · `🔍 待核` · `✅ 已确认`
+> **口径与状态图例约定（`2026-12-08`）**
+> 1. **严谨区分来源**：官方确认 vs 第三方活动 vs 未确认传闻；JS 空壳保留旧值标 `🔍 待核`。
+> 2. **已截止归档**：黑五（`11/27`）、网一（`11/30`）、Adobe Firefly（`12/06`）及 `12/07` 窗口已过；**OpenKodo 明确不推荐购买**。
+> 3. **状态标签**：`🟢 进行中` · `🔴 今日截止` · `🟡 即将截止` · `⚫ 已结束` · `🔍 待核` · `✅ 已确认`
 
 ---
 
@@ -643,56 +642,54 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 flowchart LR
     Start(["🎯 10 秒选型入口"]) --> Q1{"💰 月度预算"}
 
-    Q1 -->|"$0 零成本"| Free["🆓 OpenCode 免费(限客户端) · 文心快码<br/>AWS Kiro Free · Ollama 本地 (⚠️FreeBuff无ZDR)"]
+    Q1 -->|"$0 零成本"| Free["🆓 OpenCode 免费(限客户端) · 文心快码<br/>AWS Kiro Free · Ollama 本地"]
     Q1 -->|"$9–$12 入门高性价比"| Low{"⚙️ 核心偏好"}
     Q1 -->|"$19–$30 进阶与旗舰"| Mid{"🚀 主要需求"}
     Q1 -->|"IDE 原生 / 企业"| IDE["💻 Copilot (Fusion 30% off) · AWS Kiro<br/>Grok Build(原Cursor) · Windsurf · CodeBuddy · Trae"]
+    Q1 -.->|"⚠️ 避坑 / 慎入"| WarnBox["🚫 OpenKodo(硬限额/暗倍率) · ⚠️ Charm(37)<br/>⚠️ FreeBuff(58 无ZDR可售) · DeepAI(56) · 🟡 CommandCode(63)"]
 
-    subgraph Tier10 ["💎 $9–$12 档 · 极客主力"]
+    subgraph Tier10 ["💎 $9–$12 档 · 极客主力（A/B 级）"]
         direction TB
-        OC["🥈 OpenCode Go · 4.3★<br/>$10 · 31款/美国实体(曾有Console泄密史)"]
-        OD["🥉 OpenDesign Go · 3.9★<br/>$10→标准Flash $30/周 · 宣传与FAQ冲突"]
-        SYN["🥈 Synthetic Go · 4.0★<br/>$9周再生(+2%/3.4h) · 最长14天留存"]
-        NANO["🥉 NanoGPT Pro · 3.8★<br/>$12/月 · 60M周池(含缓存/17款2×)"]
-        CC["🟡 CommandCode · 3.2★<br/>GO $1试水 · 条款仅保1:1/不结转"]
+        OC["🥈 OpenCode Go · 85/4.3★<br/>$10 · 31款/美国实体(CLI存Key防Console泄密)"]
+        SYN["🥈 Synthetic Go · 80/4.0★<br/>$9周再生(+2%/3.4h) · 最长14天留存"]
+        OD["🥉 OpenDesign Go · 78/3.9★<br/>$10→标准Flash $30/周 · 无日常闲时半价"]
+        NANO["🥉 NanoGPT Pro · 76/3.8★<br/>$12/月 · 60M周池(含缓存/17款2×)"]
     end
 
-    subgraph Tier20 ["🔥 $19–$30 档 · 旗舰与生态"]
+    subgraph Tier20 ["🔥 $19–$30 档 · 旗舰与生态（A/B 级）"]
         direction TB
-        AC["🥈 Atlas Cloud Lite · 4.1★<br/>$20 · 倍率全公开+20+客户端"]
-        OLL["🥈 Ollama Cloud Pro · 4.1★<br/>$20→$60额度 · 严格ZDR+本地无限"]
-        KILO["🥈 Kilo Pass Starter · 4.1★<br/>$19 · 无速限+最高50%续订加赠"]
+        OLL["🥈 Ollama Cloud Pro · 82/4.1★<br/>$20→$60额度 · 严格ZDR+本地无限"]
+        AC["🥈 Atlas Cloud Lite · 82/4.1★<br/>$20 · 倍率全公开+20+客户端"]
+        KILO["🥈 Kilo Pass Starter · 82/4.1★<br/>$19 · 无速限+最高50%续订加赠"]
         ZAI["🥈 Z.ai GLM Plan<br/>年付7折 · GLM-5.4 1.5×额度"]
-        CP["🥉 CodingPass Plus · 3.7★<br/>$30早鸟 · Claude Opus 5.5(隐实体)"]
+        CP["🥉 CodingPass Plus · 73/3.7★<br/>$30早鸟 · Claude+Gemini4/Grok(隐实体)"]
     end
 
     Low -->|"透明矩阵 + 美国实体"| OC
-    Low -->|"最高杠杆 + 团队共享"| OD
     Low -->|"14天上限隐私 / 周再生"| SYN
+    Low -->|"多人不限席 + 团队工作空间"| OD
     Low -->|"60M/周开源大流量"| NANO
-    Low -->|"$1试水(留意1:1条款)"| CC
 
-    Mid -->|"精算倍率 + 20+客户端"| AC
     Mid -->|"严格ZDR + $60开源池/本地混合"| OLL
+    Mid -->|"精算倍率 + 20+客户端"| AC
     Mid -->|"无速限 + 500+模型加赠"| KILO
     Mid -->|"GLM-5.4 / 国内生态"| ZAI
-    Mid -->|"重度 Claude 旗舰"| CP
+    Mid -->|"Claude旗舰 + Gemini4/Grok4.7"| CP
 
     classDef entry fill:#4f46e5,stroke:#4338ca,color:#ffffff,stroke-width:2px,rx:12,ry:12;
     classDef gate fill:#f8fafc,stroke:#64748b,color:#0f172a,stroke-width:1.5px;
     classDef free fill:#ecfdf5,stroke:#10b981,color:#065f46,stroke-width:1.5px;
-    classDef gold fill:#eef2ff,stroke:#6366f1,color:#1e1b4b,stroke-width:1.5px;
     classDef silver fill:#f0f9ff,stroke:#0ea5e9,color:#0c4a6e,stroke-width:1.5px;
     classDef bronze fill:#f8fafc,stroke:#94a3b8,color:#334155,stroke-width:1.5px;
-    classDef warn fill:#fefce8,stroke:#ca8a04,color:#713f12,stroke-width:1.5px;
+    classDef warn fill:#fef2f2,stroke:#ef4444,color:#7f1d1d,stroke-width:1.5px;
     classDef ide fill:#fef3c7,stroke:#f59e0b,color:#78350f,stroke-width:1.5px;
 
     class Start entry;
     class Q1,Low,Mid gate;
     class Free free;
-    class OC,SYN,ZAI,AC,OLL,KILO silver;
+    class OC,SYN,OLL,AC,KILO,ZAI silver;
     class OD,NANO,CP bronze;
-    class CC warn;
+    class WarnBox warn;
     class IDE ide;
 ```
 

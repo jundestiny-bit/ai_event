@@ -14,11 +14,10 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-08 核心速报**（[变更详情](./changelog.md#review-2026-12-08) · 已完成 `02:04` 全库条款/黑历史深挖与方案 A 重算）
-> - 🔍 **全库 14 家条款/黑历史深挖重算（`方案 A` · 全场暂空 S 级）**：**OpenCode Go（`88→85 / 4.3★` A 级）**补录 `2026-10` Console `1.4%` 托管 Key 泄露、`01` 月 Anthropic OAuth 封号、缺 `x-opencode-session` 缓存失效与误封续费；**CommandCode（`72→63 / 3.2★` 降 C 级）**官网 Terms 明文写最多仅保 `1:1`、未用不结转、赠额随时无通知撤销、JAMS 仲裁且 `/internal/usage` 失真/`#392` 缓存暴扣；**CodingPass（`75→73 / 3.7★` B 级）**官网 Company 栏仍空白、`SOC 2: not yet`、非欧盟区默认启 OpenAI 广告像素回传邮箱哈希/金额且 Go 开源限 `$40/月`；**Chutes.ai** 已停月付订阅；**FreeBuff（`58`）/ DeepAI（`56`）**降至避坑。
-> - ⚠️ **OpenDesign 核实后下调至 `78 / 3.9★`（B 级）**：`12/08` 实查证实 `corouter` 模型页写“立省 78% + 闲时再降 50%”，帮助中心 FAQ 却明写“**日常全天统一固定费率，不区分高峰与闲时**”；`$220` 月额度仅针对 `Eco`，标准 `DS V4.1 Flash` 每周上限仅 **`$30`（`5h $10`，全月 `$120`）**；另有社区反馈 4 位小数向上进一（待核）。
-> - 📊 **6 维评分梯队（12 家在售 + 2 家移出/停售 · 暂无 S 级）**：`OpenCode Go (85/4.3★, A级领跑)` > `Ollama Cloud (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B级)` > `NanoGPT (76, B级)` > `CodingPass (73, B级)` > `CommandCode (63, C级)`；⚠️ 避坑：`FreeBuff (58)` · `DeepAI (56)` · `Charm Hyper (37)` · `OpenKodo (已清空评分)`；⚫ 停订阅：`Chutes.ai`。
-> - ⏰ **近期关键窗口**：🔴 **`12/07` 窗口**：OpenAI Business 新建 / 火山 GLM-5.4 8 折 / 腾讯云 `Hy4-preview` 免费 / Grok `@Build`（`12/06` Adobe Firefly 已截止）· 🟡 `12/10` 腾讯云旧版 Flash 4 ID 下线 & Anthropic 免费重置 · 🟢 `12/15` 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity 免费 · 🟢 `12/21` 千帆双 12 · `12/24` 智谱 Flash 5 折 · `12/25` CodingPass · `12/31` Copilot / Hy4 / SCNet。
+> **2026-12-08 核心速报**（详情见 [changelog.md](./changelog.md#review-2026-12-08)）
+> - 📊 **6 维重算梯队（暂无 S 级）**：`OpenCode Go (85)` > `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B)` > `NanoGPT (76, B)` > `CodingPass (73, B)` > `CommandCode (63, C)`。
+> - ⚠️ **避坑与停售**：**OpenCode** 补 `10` 月泄密/`01` 月 OAuth 封号史；**CommandCode** Terms 仅保 `1:1`/不结转；**CodingPass** 隐实体+默认 OpenAI 像素追踪；**FreeBuff (`58`) / DeepAI (`56`) / OpenKodo (🚫 停推)** 在避坑区；**Chutes.ai** 停订阅转按量。
+> - ⏰ **后续窗口**：🟡 `12/10` 腾讯云旧版 Flash 下线 & Anthropic 免费重置 · 🟢 `12/15` 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity · `12/21` 千帆 · `12/24` 智谱 Flash · `12/25` CodingPass · `12/31` Copilot / Hy4 / SCNet。
 
 <details>
 <summary><b>🔎 展开查看：12/05 补充核验、12/03 技术细节 &amp; 已截止归档</b></summary>
