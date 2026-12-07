@@ -33,6 +33,9 @@
 | 🟡 | **Together AI / Nebius** | [Together](https://docs.together.ai/docs/deprecations#scheduled-deprecations) 将于 12/09 下线 Serverless Pro 0813 和 gpt-oss-120b；建议迁至 Flash 1017 / GLM-5.3 Flash，按需专用端点仍支持原 ID。 | 迁移需选定替代型号；[Nebius gpt-oss-120b](https://nebius.com/models/openai/gpt-oss-120b) 输出 `$0.60/百万 tokens` 已确认，[Pro 0813](https://nebius.com/models/deepseek-ai/DeepSeek-V4-Pro-0813) 也仍列原 ID。 |
 | 🟡 | **GitHub Copilot 模型下线** | [12/14 下线](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/) Fable 5、Haiku 4.5、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6、Kimi K3；个人年付保留 Haiku 4.5，Kimi K3 替代待官宣。 | Copilot Argon 推荐改用 Carbon；与 Gemini Developer API 12/15 自动路由为不同变更。GPT-6 Luna 不在此次名单。 |
 | ✅ | **硅基流动国内站** | [Xing4.1-Preview](https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91) 免费至 12/15，12/16–12/20 两折；[模型卡](https://www.siliconflow.cn/models/XingChenAGI%2FXing4.1-Preview)当前输入、输出、缓存命中均标免费。 | 折扣基准价及切换时刻未公布；[生图价目表](https://www.siliconflow.cn/pricing)确认 Qwen-Image、Edit、Edit-2509、MOSS-Image ¥0.30/张，Z-Image-Turbo ¥0.10/张。此处仅核当前价。 |
+| 🟡 | **Qoder Service Accounts** | [12/11 退役](https://docs.qoder.com/release-notes/model-retirement-notice) Performance、Qwen3.7-Max / Flash / Plus、GLM-5.2、MiniMax-M2.7 / M3；客户端已先下线。 | 服务账号集成须明确改用可用模型，不自动切换。 |
+| ✅ | **MiniMax M Plan** | [周额度口径](https://platform.minimax.io/docs/m-plan/intro)：Go / Explore / Build 的 M4、图像和视频只计周额度，其余同时计 5 小时和周额度；Scale 所有模型只计周额度。 | 按套餐及模型区分，不外推至直接 API。 |
+| 🟢 | **EvoLink 豆包** | [12/05（UTC+8）起](https://evolink.ai/changelog)，Seed 2.1 Pro / Turbo / Lite 和 Seed Evolving 指定 token 价格较官价低约 10%；搜索与缓存存储不变。 | 四款 Seed Audio 1.5 另享官价 4.7 折，至北京时间 12/13 13:00（05:00 UTC）。 |
 
 ---
 
