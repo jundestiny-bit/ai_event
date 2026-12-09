@@ -185,6 +185,8 @@
 
 > **`2026-12-09 10:17` 实时增量复核**：在 `12/07 01:13` 硬限额回滚基础上，接口已扩至 **`43` 款**（`12/07 23:44` 回架 `qwen-image-3.0` `$0.026987/张`、`wan2.7-image` `$0.029985/张`、`wan2.7-image-pro` `$0.074963/张` 均标 **`wallet_only: true`**；`deepseek-v4.1-flash-1017` 与 `economy` 恢复显式 `offpeak` 半价 `$0.15/$0.003/$0.60`；`12/09 00:03` `glm-5.3` / `-flash` / `-flashx` / `hy4-flash` 新增 `vision` 标签；`M4` 于 `09:50` 刷新时间戳）。**`allowances_enforced: true` 及 Go 踢出 GPT+FlashX、Pro 暴砍 `67%–88%`、24 视频 `wallet_only` 均无松动！**
 
+> **`2026-12-09 11:03` 接口新增 `model_requests`（各模型 5h / 月请求数硬上限，接口直出）**：Go — `DS Flash 1017/Eco` `12,000 / 48,000`、`hy4-flash` `22,000 / 90,000`、`glm-5.3-flash` `5,600 / 15,000`、`glm-5.3` `630 / 2,500`、`Haiku 5.5` `9,300 / 9,300`、`M4` `1,000 / 1,000`；Pro — `Opus 5.5` `360 / 360`、`Sonnet 5.5` `730 / 730`、`gpt-6.2-astra` `180 / 180`、`M4` `2,100 / 2,100`；Max — `Fable 5.2` `1,000 / 1,000`、`Opus 5.5` `1,800`、`astra` `910`。`plan_promo`：Max `20%` off（`12/06 13:13Z–12/31 23:59:59Z`）；`checkout_enabled/card_checkout/usdt_checkout/invite_enabled` 均为 `true`，`wechat_pay_available: false`。价目与上限结论无松动，仍 🚫 不推荐。
+
 | 模型 | 接口标价 ($/M) | `12/07` 实测倍率 | 真实扣费单价 ($/M) | 12/07 权限与硬上限（Go / Pro / Max） |
 | :--- | ---: | :---: | ---: | :--- |
 | `claude-fable-5-2` | `8.0000 / 40.0000` | *（仅 Max）* | *（待测）* | 🔒 **仅限 `Max`**（Go `402`）；Max `$125` |
