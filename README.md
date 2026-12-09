@@ -4,7 +4,7 @@
 
 **定时巡检并复核 AI 大模型厂商、Coding Plan 订阅、推理云及 API 聚合平台的真实定价、优惠窗口与避坑情报**
 
-[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--08-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-08)
+[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--09-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-09)
 [![Update Cadence](https://img.shields.io/badge/更新机制-定时巡检-16a34a?style=for-the-badge)](#-定时更新与维护约定)
 [![Window](https://img.shields.io/badge/当前窗口-双12%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
 [![PRs Welcome](https://img.shields.io/badge/社区纠错-PRs%20Welcome-ea580c?style=for-the-badge)](https://github.com/jundestiny-bit/ai_event/pulls)

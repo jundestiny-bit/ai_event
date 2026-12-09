@@ -4,7 +4,7 @@
 
 **全面追踪大模型订阅、Coding Plan、API 中转与推理云的真实定价、额度矩阵与窗口状态**
 
-[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--08-2563eb?style=flat-square)](#latest-change-2026-12-08)
+[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--09-2563eb?style=flat-square)](#latest-change-2026-12-09)
 [![Black Friday](https://img.shields.io/badge/黑五-2026--11--27-111827?style=flat-square)](#九黑五--网一活动时间线)
 [![Cyber Monday](https://img.shields.io/badge/网一-2026--11--30%20已收官-64748b?style=flat-square)](#九黑五--网一活动时间线)
 [![Coding Plans](https://img.shields.io/badge/Coding%20Plan-12%2B2%20家对比-16a34a?style=flat-square)](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)
@@ -13,7 +13,7 @@
 
 ---
 
-**快速直达**：[〇、本次变更](#latest-change-2026-12-08) · [一、TL;DR](#一快速结论tldr) · [二、12+2 家 Coding Plan](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)（[评分总表](#214-订阅制横向推荐与-6-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
+**快速直达**：[〇、本次变更](#latest-change-2026-12-09) · [一、TL;DR](#一快速结论tldr) · [二、12+2 家 Coding Plan](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)（[评分总表](#214-订阅制横向推荐与-6-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
 
 </div>
 
@@ -25,19 +25,23 @@
 
 ---
 
-<a id="latest-change-2026-12-08"></a>
+<a id="latest-change-2026-12-09"></a>
 
-## 〇、本次变更（2026-12-08 OpenDesign 降级 · 全库 14 家条款/黑历史重算 · 全场暂空 S 级）
+## 〇、本次变更（2026-12-09 CodingPass 扩容 `15/22/27` 款 · OpenKodo `43` 款 · `12/09` 窗口）
 
-> 本期核心：**`12/08` 完成全库 14 家隐私/计费条款及 OpenCode / CommandCode / CodingPass 黑历史深挖并按方案 A 重算**——**OpenCode Go（`88→85 / 4.3★` 降 A 级）**补录 `2026-10` Console `1.4%` Key 泄露、`01` 月 OAuth 封号、缺失 `x-opencode-session` 缓存失效与误封续费；**CommandCode（`72→63 / 3.2★` 降 C 级）**官网 Terms 明文仅保 `1:1`、赠额随时无通知撤销、未用不结转、`non-refundable`、JAMS 仲裁；**CodingPass（`75→73 / 3.7★` B 级）**隐实体/`SOC 2: not yet`/非欧盟默认 OpenAI 广告像素追踪/Go 开源 `$40` 帽；**OpenDesign（`87→78` B 级）**；**Chutes.ai** 停订阅；**FreeBuff（`58`）/ DeepAI（`56`）**降至避坑。详见 **[changelog.md](./changelog.md#review-2026-12-08)**。
+> 本期核心：**`12/09 10:17` 全库实时复核**——**CodingPass** 模型全线 `+3`（`15/22/27` 款，新增 `GLM-5.4 / MiniMax-M4 / Qwen3.8 Flash / Qwen4 Max` 且 Go 子上限仅 `$24/月 · $4/5h`，维持 `73/3.7★`）；**OpenKodo** 扩至 `43` 款（`3` 款回架图像全 `wallet_only` + Flash 恢复 `offpeak` + `4` 款新增 `vision`，硬限额无松动）；**`12/07` 窗口已归档，今日 `12/09` Together AI 下线两款 Serverless & DMXAPI `12:00` 结束**。详见 **[changelog.md](./changelog.md#review-2026-12-09)**。
 
 <details>
-<summary><b>🕒 展开查看：12/03–12/07 前次变更入口存档</b></summary>
+<summary><b>🕒 展开查看：12/03–12/08 前次变更入口存档</b></summary>
+
+- **`2026-12-08`**：完成全库 14 家隐私/计费条款与 OpenCode/CommandCode/CodingPass 黑历史深挖并按方案 A 重算（OpenCode Go `85` / Ollama·Atlas·Kilo `82` / Synthetic `80` / OpenDesign `78` / NanoGPT `76` / CodingPass `73` / CommandCode `63` C 级 / FreeBuff `58`·DeepAI `56` 避坑 / Chutes 停订阅）。见 [12/08 变更记录](./changelog.md#review-2026-12-08)。
 
 - **`2026-12-07`**：新增 **Ollama Cloud Plans（`82 / 4.1★`）**；**OpenKodo 启用 `allowances_enforced: true` 硬限额回滚、清空所有评分并移入避坑专区（§11.1）**；确认 Atlas Cloud BF 20% 加赠下线。见 [12/07 变更记录](./changelog.md#review-2026-12-07)。
 
 - **`2026-12-05`**：定向复核腾讯云 TokenHub / CloudBase 旧版 Flash `12/10` 下线、Google Cloud Deferred 5 折（强制留存 7 天）、OpenKodo 40 款与 `17:08–17:46` 实测、OpenCode 31 款、CodingPass 24 款、Atlas `qwen3.8-max` 上调、OpenDesign 旗舰 22 款及黑五收官。见 [12/05 变更记录](./changelog.md#review-2026-12-05)。
 - **`2026-12-03`**：OpenKodo `credit_multiplier` 揭露、OpenCode Go Argon `$15/$60`、Perplexity 免费窗口至 `12/15`、CodingPass Go 单模型额度。见 [12/03 变更记录](./changelog.md#review-2026-12-03)。
+
+| 12.09 | 全库实时复核（`10:17`） | **CodingPass** 目录扩至 `15/22/27` 款（新增 `GLM-5.4 / MiniMax-M4 / Qwen3.8 Flash / Qwen4 Max`，Go 子帽 `$24/月 · $4/5h`，维持 `73`）；**OpenKodo** 接口扩至 `43` 款（`3` 图像回架全 `wallet_only` + DS Flash 恢复 `offpeak` + `4` 款加 `vision` 标签，硬限额无松动）；`12/07` 窗口已归档，推进 `12/09` 今日截止项 |
 
 </details>
 
@@ -123,7 +127,7 @@
 
 ### 2.3 CodingPass（codingpass.ai）—「Claude 旗舰中心」🥉 73 / 3.7★
 
-> 官网条款复核 `2026-12-08`（Go/Plus/Pro 为 `12 / 19 / 24` 款；`12/26` Plus 涨幅 `+33.3%`）：**通篇官网（`about`/`terms`/`privacy`/`security`）Company 栏空白、`SOC 2: not yet`、无大陆 `fapiao`；非欧盟区默认启 `oaiq.min.js` 向 OpenAI 广告像素回传购买套餐/金额及邮箱/账户 ID 的 SHA-256 哈希；Go 档 7 款开源模型单模型封顶 `$40/月`（`$6.66/5h`），且 `2/4/10` 并发配额计入 Subagent 与后台请求（超限直接 `429`）**。
+> 官网条款复核 `2026-12-09`（Go/Plus/Pro 扩至 **`15 / 22 / 27` 款**；`12/26` Plus 涨幅 `+33.3%`）：**通篇官网（`about`/`terms`/`privacy`/`security`）Company 栏空白、`SOC 2: not yet`、无大陆 `fapiao`；非欧盟区默认启 `oaiq.min.js` 向 OpenAI 广告像素回传购买套餐/金额及邮箱/账户 ID 的 SHA-256 哈希；Go 档原有 `7` 款开源模型封顶 `$40/月`（`$6.66/5h`），`12/09` 新增 `4` 款开源（`GLM-5.4 / MiniMax-M4 / Qwen3.8 Flash / Qwen4 Max`）子上限更严至 `$24/月`（`$24/周 · $4/5h`），Plus `$75/$75/$12.50`、Pro `$180/$180/$30`；`2/4/10` 并发计入 Subagent**。
 
 `复核 2026-12-06` · `计量：共用月度美元额度（按官方 API 价计）+ 5h / 周限额` · `不结转、无超额扣费`
 
@@ -133,9 +137,9 @@
 
 | 档位 | 早鸟月付 | 12.26 后 | 旗舰主打 | 旗舰月额度 | 模型数 | 并发 |
 | :--- | ---: | ---: | :--- | ---: | ---: | ---: |
-| **Go** | $10 | **$20** | Claude Sonnet 5.5 | $60（≈2,050 次） | 12 | 2 |
-| **Plus（推荐）** | $30 | **$40** | Claude Opus 5.5 | $200（≈3,420 次） | 19 | 4 |
-| **Pro** | $100 | $100 | Claude Fable 5.2 | $500（≈5,090 次） | 24 | 10 |
+| **Go** | $10 | **$20** | Claude Sonnet 5.5 | $60（≈2,050 次） | 15 | 2 |
+| **Plus（推荐）** | $30 | **$40** | Claude Opus 5.5 | $200（≈3,420 次） | 22 | 4 |
+| **Pro** | $100 | $100 | Claude Fable 5.2 | $500（≈5,090 次） | 27 | 10 |
 | **Team** | $200 | — | 5 席共享 $800，**无 5 小时上限** | — | — | — |
 | **Business** | $500 | — | 10 席共享 $2,000 | — | — | — |
 
@@ -330,6 +334,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | `nemotron-3-super` | `$0.015` | `$0.015` | `$0.60` | — |
 | `nemotron-3-ultra` | `$0.10` | `$0.10` | `$3.00` | — |
 
+| 12.09 | 全库实时复核（`10:17`） | **CodingPass** 目录扩至 `15/22/27` 款（新增 `GLM-5.4 / MiniMax-M4 / Qwen3.8 Flash / Qwen4 Max`，Go 子帽 `$24/月 · $4/5h`，维持 `73`）；**OpenKodo** 接口扩至 `43` 款（`3` 图像回架全 `wallet_only` + DS Flash 恢复 `offpeak` + `4` 款加 `vision` 标签，硬限额无松动）；`12/07` 窗口已归档，推进 `12/09` 今日截止项 |
+
 </details>
 
 ### 2.14 订阅制横向推荐与 6 维度评分总表
@@ -345,6 +351,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 6. **主体合规与数据安全（15 分）**：海外有实体 `13–15` > 国人出海有实体 `10–12` > 海外无实体 `7–9` > 国人无实体 `3–6`（结合 ZDR/TEE/广告风险微调）。
 
 - **S 级（88–100 / 4.4★–5★）** · **A 级（80–87 / 4.0★–4.3★）** · **B 级（70–79 / 3.5★–3.9★）** · **C 级/观察（60–69 / 3.0★–3.4★）** · **⚠️ 避坑（<60 / ≤2.9★）**
+
+| 12.09 | 全库实时复核（`10:17`） | **CodingPass** 目录扩至 `15/22/27` 款（新增 `GLM-5.4 / MiniMax-M4 / Qwen3.8 Flash / Qwen4 Max`，Go 子帽 `$24/月 · $4/5h`，维持 `73`）；**OpenKodo** 接口扩至 `43` 款（`3` 图像回架全 `wallet_only` + DS Flash 恢复 `offpeak` + `4` 款加 `vision` 标签，硬限额无松动）；`12/07` 窗口已归档，推进 `12/09` 今日截止项 |
 
 </details>
 
@@ -584,13 +592,10 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 | 状态 | 截止时间（2026） | 平台与活动事件 |
 | :---: | :--- | :--- |
-| 🔴 | **12/06** | **Adobe Firefly** 折扣结束（页面 403，`🔍 待核`） |
 | 🟡 | **一周，起止待核** | **OpenDesign Motion Week**：DS V4.1 Flash 1017 全日谷价一周（四档每周等效 `$60/$80/$180/$300`，不另赠额度）；另有新月订首月 8 折 / 年付卡面 7 折 |
-| 🟡 | **12/07** | 腾讯云 `Hy4-preview` 下线；[Grok Build](https://grok.com/news/cursor-is-now-grok-build) 集成提及由 `@Cursor` 改用 `@Build`；火山方舟 GLM-5.4 8 折抵扣截止；**Claude** 自当天起[新购额外用量点数](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)通常于购买 12 个月后到期（含用量点数包与自动充值，部分地区例外）；**OpenAI ChatGPT Business** 新建工作区 window（`11/23–12/07`）截止 |
-| 🟡 | **12/09** | [Together AI](https://docs.together.ai/docs/deprecations#scheduled-deprecations) 下线 Serverless DeepSeek V4 Pro 0813、gpt-oss-120b、旧 Inkling 和 Tev1-4B-experimental；前三款仍支持按需专用端点；未公布具体时刻 |
-| 🟢 | **12/09 12:00** | **DMXAPI** Agnes Video 2.5 五折结束 |
+| 🔴 | **12/09（今日）** | [Together AI](https://docs.together.ai/docs/deprecations#scheduled-deprecations) 下线 Serverless DeepSeek V4 Pro 0813、gpt-oss-120b、旧 Inkling 和 Tev1-4B-experimental（前三款仍支持按需专用端点）；**DMXAPI** Agnes Video 2.5 五折今日 `12:00`（北京）截止 |
 | 🟡 | **12/10 00:00（北京）** | [腾讯云 TokenHub / CloudBase](https://cloud.tencent.com/announce/detail/2568) 下线 4 个旧版 DeepSeek V4 Flash 原厂直供 ID；迁往 `deepseek/deepseek-flash`（1017），TokenHub 自动切换有条件 |
-| 🟢 | **12/10 14:00（PT）** | **Anthropic（Claude）** 1 次免费全量额度重置领取截止 |
+| 🟡 | **12/10 14:00（PT）** | **Anthropic（Claude）** 1 次免费全量额度重置领取截止 |
 | 🟡 | **12/11** | [Qoder Service Accounts](https://docs.qoder.com/release-notes/model-retirement-notice) 旧档及模型退役，脚本和自动化须手动换型 |
 | 🟢 | **12/13 13:00（北京）** | [EvoLink](https://evolink.ai/changelog) Seed Audio 1.5 官价 4.7 折窗口结束 |
 | 🟢 | **12/14** | **Together AI** B200 后训练 $9/GPU 时截止；[Copilot](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/) 下线 6 款模型（含 Gemini 4 Argon；个人年付保留 Haiku 4.5） |
@@ -614,7 +619,9 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **11/27 – 11/29** | 11/27 Black Friday；11/28 OpenDesign 撤 BF 文案；11/29 OpenKodo Pro 池涨至 $250、DeepAI 上线黑五、Copilot Fusion 延长至 12/31 |
 | **11/30（Cyber Monday）** | ChatGPT Business 2× 每周加量新建工作区窗口（原记 11/30 截止，12/03 按官方条款更正为 12/07）；Gemini 4 Argon API `$2/$10` + 50% 返积分结束；Muapi、Autom、PoYo、ImagineArt、Runway、SCNet 客户端不限量、千帆闲时 2 折券包、腾讯云 Token Plan 活动 1/4/5（12:00）、阿里百炼新客 5 折、Atlas Seedance 2.5 Flash 35% off、Fireworks Muse Glimmer 训练免费、InVideo（08:00 UTC）、Swarms 免费 token 日均已结束；OpenCode Argon 50% 优惠（官网文档记至 11/30，已结束）；当前月限额已于 12/03 官方页核为 `$15/$60` |
 | **12/01 – 12/02** | **Higgsfield**（12/01 00:00 UTC）、**Magnific**（12/01 08:00 CET）、**HiAPI**（12/01 15:59 北京，返利 12/03 到账）、**ElevenLabs** 首月试用、**AppSumo**（12/01 12:00 CT = 北京 12/02 02:00）、**Swarms Cloud**（12/02 PT）均已结束；Gemini 4 Argon API 恢复 **$4 / $20** |
-| **12/03 – 12/05** | **CometAPI**（`12/03 05:00Z`/13:00 北京）、**LinkModel**（`12/03 07:59Z`/15:59 北京）、**DeepAI `BLACKFRIDAY`**（`12/04 07:59` 北京，回归标准年付 75 折）、**OpenDesign 黑五**（`12/05 00:00` 北京，`blackFridayEnd=""` 清空）均已结束 |
+| **12/03 – 12/07** | **CometAPI**（`12/03 05:00Z`）、**LinkModel**（`12/03 07:59Z`）、**DeepAI `BLACKFRIDAY`**（`12/04 07:59`）、**OpenDesign 黑五**（`12/05 00:00`）、**Adobe Firefly**（`12/06`）、**OpenAI Business 新建窗口 / 火山 GLM-5.4 8 折 / 腾讯云 `Hy4-preview`**（`12/07`）均已结束归档（Grok `@Build` 与 Claude 新点数 12 个月到期规则已于 `12/07` 生效） |
+
+| 12.09 | 全库实时复核（`10:17`） | **CodingPass** 目录扩至 `15/22/27` 款（新增 `GLM-5.4 / MiniMax-M4 / Qwen3.8 Flash / Qwen4 Max`，Go 子帽 `$24/月 · $4/5h`，维持 `73`）；**OpenKodo** 接口扩至 `43` 款（`3` 图像回架全 `wallet_only` + DS Flash 恢复 `offpeak` + `4` 款加 `vision` 标签，硬限额无松动）；`12/07` 窗口已归档，推进 `12/09` 今日截止项 |
 
 </details>
 
@@ -756,6 +763,8 @@ flowchart LR
 | 网关 100k 请求 | Vercel ZDR | **$10** | $0.10/1k，另加 provider token 费 |
 | 编程 10 人 | Amazon Q Pro（标价示例） | **$190** | $19/人/月，4,000 行/人/月 |
 
+| 12.09 | 全库实时复核（`10:17`） | **CodingPass** 目录扩至 `15/22/27` 款（新增 `GLM-5.4 / MiniMax-M4 / Qwen3.8 Flash / Qwen4 Max`，Go 子帽 `$24/月 · $4/5h`，维持 `73`）；**OpenKodo** 接口扩至 `43` 款（`3` 图像回架全 `wallet_only` + DS Flash 恢复 `offpeak` + `4` 款加 `vision` 标签，硬限额无松动）；`12/07` 窗口已归档，推进 `12/09` 今日截止项 |
+
 </details>
 
 <a id="selection-summary-105"></a>
@@ -869,6 +878,8 @@ flowchart LR
 
 > 已解除：Z.ai Coding Plan 季付 8 折 / 年付 7 折（11.30 官方确认，原 #4）；Amazon Q 分功能生命周期（12.01 同步 PR #3，原 #12）；Azure 初创额度上限与门槛区分（12.01 同步 PR #2，原 #14）；FreeBuff「Unlimited」名单（11.29 确认 5 款并集）；APIXO 截止时间（确认 12/31 07:59 PT）。
 
+| 12.09 | 全库实时复核（`10:17`） | **CodingPass** 目录扩至 `15/22/27` 款（新增 `GLM-5.4 / MiniMax-M4 / Qwen3.8 Flash / Qwen4 Max`，Go 子帽 `$24/月 · $4/5h`，维持 `73`）；**OpenKodo** 接口扩至 `43` 款（`3` 图像回架全 `wallet_only` + DS Flash 恢复 `offpeak` + `4` 款加 `vision` 标签，硬限额无松动）；`12/07` 窗口已归档，推进 `12/09` 今日截止项 |
+
 </details>
 
 ---
@@ -900,6 +911,8 @@ flowchart LR
 - OpenDesign 区分服务端标准页与黑五模板（模板由 `blackFridayStart/End` 常量驱动）。
 - OpenCode 以页面额度表 + 同页 JS bundle 交叉。
 - Charm Hyper / OpenKodo 因页面需 JS 渲染，分别以其 `/v1/models` API、`api/public/plans` API 为权威源。
+
+| 12.09 | 全库实时复核（`10:17`） | **CodingPass** 目录扩至 `15/22/27` 款（新增 `GLM-5.4 / MiniMax-M4 / Qwen3.8 Flash / Qwen4 Max`，Go 子帽 `$24/月 · $4/5h`，维持 `73`）；**OpenKodo** 接口扩至 `43` 款（`3` 图像回架全 `wallet_only` + DS Flash 恢复 `offpeak` + `4` 款加 `vision` 标签，硬限额无松动）；`12/07` 窗口已归档，推进 `12/09` 今日截止项 |
 
 </details>
 
@@ -976,5 +989,7 @@ flowchart LR
 | 12.06 | 全库对齐 & 实时复核 | 对齐 `ai-subscription` **6 维度评分体系**；OpenKodo `12/06 09:56` 接口 `40→38` 款（移出 `Haiku/Luna` `404`）、`GPT-6.2` `2.67×–2.89×`、`6.1-terra` 注入 `~5,225` 系统 token；补录腾讯云个人 Token Plan `12/04–12/15 12:00` 积分折扣 |
 | 12.07 | OpenKodo 🚫 不推荐购买 & 新增 Ollama Cloud | OpenKodo 启用 `allowances_enforced: true`（硬限额回滚）、Go 踢出 GPT+FlashX（`402`）、Pro 砍 `67%–88%`、`Haiku` `4.69×`、`M4` `1.44×`、24 视频全改 `wallet_only`；新增 **Ollama Cloud Plans**（`82/4.1★`，Pro `$20→$60` 严格 ZDR + 本地无限），主榜扩至 `14` 家 |
 | 12.08 | OpenDesign 降级 + 全库条款/黑历史重算（方案 A） | **OpenDesign**（`87→78`）；**OpenCode Go**（`88→85` 降 A 级，全场暂空 S 级）补录 `2026-10` Console `1.4%` Key 泄露、`01` 月 OAuth 封号、缓存与误封续费；**CommandCode**（`72→63` 降 C 级）补录 Terms 仅保 `1:1`/赠额可撤/不结转/`non-refundable`/JAMS 仲裁与 `/internal/usage` 失真/`#392` 缓存暴扣；**CodingPass**（`75→73`）补录隐实体/`SOC 2: not yet`/默认 OpenAI 广告像素追踪与 Go 开源 `$40` 帽；**Chutes.ai** 停订阅移出；**FreeBuff**（`58`）/ **DeepAI**（`56`）降至避坑；**NanoGPT**（`76`）/ **Synthetic**（`80`）扣分 |
+
+| 12.09 | 全库实时复核（`10:17`） | **CodingPass** 目录扩至 `15/22/27` 款（新增 `GLM-5.4 / MiniMax-M4 / Qwen3.8 Flash / Qwen4 Max`，Go 子帽 `$24/月 · $4/5h`，维持 `73`）；**OpenKodo** 接口扩至 `43` 款（`3` 图像回架全 `wallet_only` + DS Flash 恢复 `offpeak` + `4` 款加 `vision` 标签，硬限额无松动）；`12/07` 窗口已归档，推进 `12/09` 今日截止项 |
 
 </details>

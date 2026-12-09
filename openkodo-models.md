@@ -4,16 +4,16 @@
 
 **OpenKodo 接口历史价格快照与当前目录差异记录**
 
-[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--07-2563eb?style=flat-square)](./openkodo-models.md)
-[![API Updated](https://img.shields.io/badge/接口更新-2026--12--07%2001%3A13-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
-[![Models](https://img.shields.io/badge/在售模型-40%20款-16a34a?style=flat-square)](#2026-12-07-实时接口与实测快照40-款16-聊天--24-视频-不推荐购买)
-[![Status](https://img.shields.io/badge/推荐状态-🚫%20不推荐购买-dc2626?style=flat-square)](#2026-12-07-实时接口与实测快照40-款16-聊天--24-视频-不推荐购买)
+[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--09-2563eb?style=flat-square)](./openkodo-models.md)
+[![API Updated](https://img.shields.io/badge/接口更新-2026--12--09%2010%3A17-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
+[![Models](https://img.shields.io/badge/在售模型-43%20款-16a34a?style=flat-square)](#openkodo-live-snapshot)
+[![Status](https://img.shields.io/badge/推荐状态-🚫%20不推荐购买-dc2626?style=flat-square)](#openkodo-live-snapshot)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./AI_PRICING_MASTER.md#111-openkodoopenkododev-避坑硬限额回滚--暗倍率反弹已清空评分)
 
 ---
 
-**本页目录**：[1. 聊天模型（19）](#1-聊天模型19-款1201-接口历史快照) · [2. 图像模型（0）](#2-图像模型0-款1201-已全部下架) · [3. 视频模型（18）](#3-视频模型18-款1201-接口历史快照) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示) · [12/07 实时快照](#2026-12-07-实时接口与实测快照40-款16-聊天--24-视频-不推荐购买)
+**本页目录**：[1. 聊天模型（19）](#1-聊天模型19-款1201-接口历史快照) · [2. 图像模型（0→3）](#2-图像模型0-款1201-已全部下架) · [3. 视频模型（18）](#3-视频模型18-款1201-接口历史快照) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示) · [最新实时快照](#openkodo-live-snapshot)
 
 </div>
 
@@ -179,9 +179,11 @@
 
 </details>
 
-### 2026-12-07 实时接口与实测快照（40 款：16 聊天 + 24 视频 · 🚫 不推荐购买）
+<a id="openkodo-live-snapshot"></a>
 
-> `2026-12-07 01:13` 实时拉取 [`api/public/plans`](https://api.openkodo.dev/api/public/plans) 并完成 Go 档实测：新增 `"allowances_enforced": true`（单模型硬限额回滚）、Go 档踢出 GPT 三款与 `GLM-5.3-FlashX`（`402`）、Pro 档主力上限暴砍 `67%–88%`、24 款视频全数改为 `wallet_only`：
+### 2026-12-07 ~ 12-09 实时接口与实测快照（43 款：16 聊天 + 3 图像 + 24 视频 · 🚫 不推荐购买）
+
+> **`2026-12-09 10:17` 实时增量复核**：在 `12/07 01:13` 硬限额回滚基础上，接口已扩至 **`43` 款**（`12/07 23:44` 回架 `qwen-image-3.0` `$0.026987/张`、`wan2.7-image` `$0.029985/张`、`wan2.7-image-pro` `$0.074963/张` 均标 **`wallet_only: true`**；`deepseek-v4.1-flash-1017` 与 `economy` 恢复显式 `offpeak` 半价 `$0.15/$0.003/$0.60`；`12/09 00:03` `glm-5.3` / `-flash` / `-flashx` / `hy4-flash` 新增 `vision` 标签；`M4` 于 `09:50` 刷新时间戳）。**`allowances_enforced: true` 及 Go 踢出 GPT+FlashX、Pro 暴砍 `67%–88%`、24 视频 `wallet_only` 均无松动！**
 
 | 模型 | 接口标价 ($/M) | `12/07` 实测倍率 | 真实扣费单价 ($/M) | 12/07 权限与硬上限（Go / Pro / Max） |
 | :--- | ---: | :---: | ---: | :--- |
