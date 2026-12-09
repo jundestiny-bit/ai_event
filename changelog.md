@@ -26,6 +26,7 @@
 | :---: | :--- | :--- | :--- |
 | 🆕 | **CodingPass（维持 `73 / 3.7★` · B 级）** | Go/Plus/Pro 在售模型数全线 `+3`（`12/19/24 → 15/22/27`）：新增/重列 **`GLM-5.4` · `MiniMax-M4` · `Qwen3.8 Flash` · `Qwen4 Max`**（`Hy4` 归入 `$40/$125/$300` 档），但这 `4` 款新开源模型被设为更严子上限：**Go `$24/月 · $24/周 · $4/5h`**、Plus `$75/$75/$12.50`、Pro `$180/$180/$30` | 覆盖扩大但新开源子上限收紧，总分维持 `73 / 3.7★`（SVG 注释微调为 `开源$24-40帽`） |
 | 🚫 | **OpenKodo（`40 → 43` 款 · 维持不推荐）** | `12/07 23:44` 回架 `3` 款图像（`qwen-image-3.0` / `wan2.7-image` / `wan2.7-image-pro`）全部 `wallet_only: true`；DS Flash 两款恢复 `offpeak`（`$0.15/$0.003/$0.60`）；`12/09 00:03` `glm-5.3` 系及 `hy4-flash` 加 `vision` 标签；`M4` `09:50` 刷新 | `allowances_enforced: true` 及 Go 踢出 GPT+FlashX、Pro 暴砍 `67%–88%`、24 视频 `wallet_only` 均无松动 |
+| 🆕 | **国内 4 家 Coding Plan 补齐同步** | 补充/核实 `§3` & `§5`：**Kimi Code**（`Plus ¥99/Pro ¥199/Max ¥699/Ultra ¥1,399`，取消周限改 `5h+月池`）；**智谱 GLM Coding Plan**（国内 `¥118/¥538/¥1,078` 季 8 年 7 折，`GLM-5.4` 系数 `4.6/1.1/16` 等效 `1.5×` + 谷时半价）；**阶跃星辰 Step Plan**（12 月随 `Step 5` 升级 Credit 月池：`Plus ¥99/1,600M · Pro ¥199/8,000M · Max ¥399/20,000M`，高峰 `2×`）；**MiniMax M Plan**（`M4` 全模态按 Token，海外 `$22/$55/$132/$200`，`Scale` 无 5h 限，国内 `Go ¥49/月起`） | 补齐国内编码订阅最新价目与时段/积分系数 |
 | ⚫ | **`12/09` 时间线推进** | `12/07` 窗口（OpenAI Business 新建、火山 GLM-5.4 8 折、腾讯云 `Hy4-preview`）归档；今日（`12/09`）Together AI 下线 Serverless `DS V4 Pro 0813` 与 `gpt-oss-120b`，DMXAPI `12:00` 结束 | 明日（`12/10`）关注腾讯云旧版 Flash 4 ID 下线与 Anthropic 免费重置截止 |
 
 ---
