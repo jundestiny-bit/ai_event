@@ -24,11 +24,14 @@
 
 | 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
 | :---: | :--- | :--- | :--- |
-| 🆕 | **CodingPass（维持 `73 / 3.7★` · B 级）** | Go/Plus/Pro 在售模型数全线 `+3`（`12/19/24 → 15/22/27`）：新增/重列 **`GLM-5.4` · `MiniMax-M4` · `Qwen3.8 Flash` · `Qwen4 Max`**（`Hy4` 归入 `$40/$125/$300` 档），但这 `4` 款新开源模型被设为更严子上限：**Go `$24/月 · $24/周 · $4/5h`**、Plus `$75/$75/$12.50`、Pro `$180/$180/$30` | 覆盖扩大但新开源子上限收紧，总分维持 `73 / 3.7★`（SVG 注释微调为 `开源$24-40帽`） |
+| 🆕 | **CodingPass（维持 `73 / 3.7★` · B 级）** | Go/Plus/Pro 在售模型数全线 `+3`（`12/19/24 → 15/22/27`）：[官网 12/08](https://codingpass.ai/changelog)新增 **`GLM-5.4` · `MiniMax-M4` · `Qwen4 Max`**；既有 `Qwen3.8 Flash` [改列较低子帽](https://codingpass.ai/zh/usage-limits)（`Hy4` 归入 `$40/$125/$300` 档），这 `4` 款分别适用较低的单模型子上限：**Go `$24/月 · $24/周 · $4/5h`**、Plus `$75/$75/$12.50`、Pro `$180/$180/$30` | 扩大覆盖；既有账号生效时点未核，子帽仍扣共享池，总分维持 `73 / 3.7★`（SVG 注释微调为 `开源$24-40帽`） |
 | 🚫 | **OpenKodo（`40 → 43` 款 · 维持不推荐）** | `12/07 23:44` 回架 `3` 款图像（`qwen-image-3.0` / `wan2.7-image` / `wan2.7-image-pro`）全部 `wallet_only: true`；DS Flash 两款恢复 `offpeak`（`$0.15/$0.003/$0.60`）；`12/09 00:03` `glm-5.3` 系及 `hy4-flash` 加 `vision` 标签；`M4` `09:50` 刷新 | `allowances_enforced: true` 及 Go 踢出 GPT+FlashX、Pro 暴砍 `67%–88%`、24 视频 `wallet_only` 均无松动 |
 | 🆕 | **国内 9 家独立体系（含小米 MiMo & WorkBuddy + IDE 加分）** | ① 新增 **小米 MiMo Token Plan**（`¥39–¥659` 不设 5h 限流、夜间 `0.8×`、`ultraspeed` 仅 Pro/Max 可用，与百炼并列第 2 `84` 分）；② 将 **自研 IDE / WorkBuddy** 纳入第 6 维「生态/IDE 配套」加分（[ai-subscription 国内榜](https://github.com/jundestiny-bit/ai-subscription/blob/main/docs/ide-and-domestic.md#2-国内-coding-plan-订阅独立-6-维评判体系--9-家主力)：`智谱 85` > `阿里云百炼 84` = `小米 MiMo 84` > `腾讯云 79` = `阶跃 Step 79` > `Kimi Code 78` > `火山方舟 77` > `MiniMax 75` > `百度千帆 70`）；③ 同步腾讯 **WorkBuddy + CodeBuddy** 统一积分与各 Plan 旗舰/主力/实惠三层限制 | 完整覆盖国内 9 家主力与 IDE 配套联动加分 |
 | ✅ | **OpenKodo `model_requests` 补录（`12/09 11:03`）** | 接口直出各模型 5h/月请求硬上限（Go `glm-5.3` `630/2,500`、`Haiku` `9,300`、`M4` `1,000`；Pro `Opus` `360`、`astra` `180`；Max `Fable` `1,000`）；`plan_promo` Max 20% off 至 `12/31`；Together / OpenCode / CodingPass / OpenDesign / DeepAI / Atlas 与上午记录一致 | 仅补充硬上限细节，不改变不推荐结论 |
 | ⚫ | **`12/09` 时间线推进** | `12/07` 窗口（OpenAI Business 新建、火山 GLM-5.4 8 折、腾讯云 `Hy4-preview`）归档；今日（`12/09`）Together AI 下线 Serverless `DS V4 Pro 0813` 与 `gpt-oss-120b`，DMXAPI `12:00` 结束 | 明日（`12/10`）关注腾讯云旧版 Flash 4 ID 下线与 Anthropic 免费重置截止 |
+| 🆕 | **OpenDesign / OpenCode** | [Nano Banana 3 活动](https://banana3.live/)新注册赠 100 张 Lite，Pro / Max 年付卡面分别为 7 天 1K / 30 天 2K 不限量；[Muse Ember 1.1 Free](https://opencode.ai/docs/console/models/) 有独立日上限，[官宣](https://x.com/opencode/status/2130354508513657010)截至 12/15 午夜（时区未标）。[Console Batch](https://opencode.ai/docs/console/api/batches)折扣依模型和缓存类型 | OpenDesign 活动与标准价、OpenCode 免费预览与 Go / 付费 Batch 分开计 |
+| ✅ | **Devin / 腾讯云 TokenHub** | [SWE-2.1](https://docs.devin.ai/desktop/chat/models) 标准版在付费 Desktop / CLI 免费，试用改按 token 计；[腾讯云](https://cloud.tencent.com/document/product/1823/133811)原厂直供 Flash 迁移由旧文本平价积分改为输入 / 输出 / 缓存读及峰谷计量 | 核对调用端、实际计量与对应套餐；评分不变 |
+| ✅ | **Google / Modal / Together** | Nano Banana 3 直连 API 单列输出价、免费 Gemini App 单列；Modal Flash 1017 Model APIs 与算力赠额分开；Together 旧注册赠额已结束，最低预付 $5 | 按实际产品与入口预算，不并入既有优惠或赠额 |
 
 ---
 
