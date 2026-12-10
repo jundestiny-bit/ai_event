@@ -4,7 +4,7 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--09-2563eb?style=flat-square)](./changelog.md)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--10-2563eb?style=flat-square)](./changelog.md)
 [![PR Synced](https://img.shields.io/badge/PR%20同步-PR%20%231~%235%20%2B%2012%2F03%20抽查-16a34a?style=flat-square)](#review-2026-12-03)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
@@ -15,6 +15,19 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="review-2026-12-10"></a>
+
+## 2026-12-10 复核（限免窗口、独立额度与模型迁移）
+
+| 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| 🟢 | Qoder / SubQ | [M4 活动](https://docs.qoder.com/events/minimax-m4-discount)至北京时间 12/13 零点；[SubQ 直连](https://subq.ai/)限免至 12/13，未标时区 | Qoder 免费额有资格和每日上限，两家的截止不可混用 |
+| 🆕 | OpenCode / Google | [Ultra Fast](https://opencode.ai/docs/console/models/#pricing)单独按量；[Google Ultra 试点](https://aistudio.google.com/docs/google-ai-plan-in-other-apps)至 2027-01-09 | 不视为 OpenCode Go 权益 |
+| ✅ | Meta / OpenDesign | [Meta](https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1)补 Ember 直连常规价及合作活动时区；[OpenDesign](https://x.com/OpenDesignHQ/status/2130610822896562319)补已有订户权益与 API 范围 | 第三方扣费不等于直连报价；开放 API 不代表 API 不限量 |
+| 🟡 | 腾讯云 | [三平台 Kimi 退役公告](https://cloud.tencent.com/announce/detail/2607)：2027-01-07 00:00（北京）起 | 提前核对目标模型价格及自动切换条件 |
 
 ---
 
