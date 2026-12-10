@@ -4,9 +4,9 @@
 
 **OpenKodo 接口历史价格快照与当前目录差异记录**
 
-[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--09-2563eb?style=flat-square)](./openkodo-models.md)
-[![API Updated](https://img.shields.io/badge/接口更新-2026--12--09%2018%3A00-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
-[![Models](https://img.shields.io/badge/在售模型-44%20款-16a34a?style=flat-square)](#openkodo-live-snapshot)
+[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--10-2563eb?style=flat-square)](./openkodo-models.md)
+[![API Updated](https://img.shields.io/badge/接口更新-2026--12--10%2009%3A54-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
+[![Models](https://img.shields.io/badge/在售模型-45%20款-16a34a?style=flat-square)](#openkodo-live-snapshot)
 [![Status](https://img.shields.io/badge/推荐状态-🚫%20不推荐购买-dc2626?style=flat-square)](#openkodo-live-snapshot)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./AI_PRICING_MASTER.md#111-openkodoopenkododev-避坑硬限额回滚--暗倍率反弹已清空评分)
@@ -181,9 +181,9 @@
 
 <a id="openkodo-live-snapshot"></a>
 
-### 2026-12-07 ~ 12-09 实时接口与实测快照（44 款：17 聊天 + 3 图像 + 24 视频 · 🚫 不推荐购买）
+### 2026-12-07 ~ 12-10 实时接口与实测快照（45 款：18 聊天 + 3 图像 + 24 视频 · 🚫 不推荐购买）
 
-> **`2026-12-09 18:00` API Key 实测增量**：`12/09 15:29` 新增 **`muse-ember-1.1`**（Meta `Muse` 系列，`1M/512K`，`Lite/Go/Pro/Max` 可用），官网与接口标价 `$0.07 / $0.35 / $0.002`，但**真实 Key 实测 `14` & `165` tokens 均返回 `x-openkodo-credits-used-micros: 0`（剩余额度未扣减）**，暂处隐藏限免状态（随时可能恢复扣费）。
+> **`2026-12-10 09:54` 实时增量 + API Key 复测**：① 接口目录扩至 **`45` 款**，新增 **`subq-savant-1.4`**（SubQ，`4M` 上下文 / `4M` 输出，标价 `0/0/0`，`daily_request_limit: 1,000`，限免至 `12/13`，四档可用）；② **`muse-ember-1.1`** 于 **`12/10 09:52`** 再次 API Key 实测 `115 tokens` 仍返回 `x-openkodo-credits-used-micros: 0`；③ `glm-5.3` / `-flash` 于 `12/10 03:17` 刷新时间戳。
 
 > **`2026-12-09 10:17` 实时增量复核**：在 `12/07 01:13` 硬限额回滚基础上，接口已扩至 **`43` 款**（`12/07 23:44` 回架 `qwen-image-3.0` `$0.026987/张`、`wan2.7-image` `$0.029985/张`、`wan2.7-image-pro` `$0.074963/张` 均标 **`wallet_only: true`**；`deepseek-v4.1-flash-1017` 与 `economy` 恢复显式 `offpeak` 半价 `$0.15/$0.003/$0.60`；`12/09 00:03` `glm-5.3` / `-flash` / `-flashx` / `hy4-flash` 新增 `vision` 标签；`M4` 于 `09:50` 刷新时间戳）。**`allowances_enforced: true` 及 Go 踢出 GPT+FlashX、Pro 暴砍 `67%–88%`、24 视频 `wallet_only` 均无松动！**
 
@@ -203,7 +203,8 @@
 | `glm-5.3-flash` | `0.1500 / 0.5000` | **`1.31×`** | **`$0.20 / $0.66`** | Go `$70` / Pro `$175` / Max `$875` |
 | `glm-5.3-flashx` | `0.3700 / 1.2500` | *(已移出 Go)* | *(Pro 仅 `$25`)* | ❌ **Go 踢出（`402`）**；**Pro `-86%`（`$175 → $25`）** |
 | `hy4-flash` | `0.0700 / 0.2810` | **`0.78×`** *(谷时)* | **`$0.05 / $0.22`** | Go `$100` / Pro `$250` / Max `$1,250` |
-| `muse-ember-1.1` | `0.0700 / 0.3500` | **`0.00×`** *(12/09 实测)* | **`$0 / $0`** *(暂未扣费)* | 🆕 `Lite/Go/Pro/Max` 可用（`1M/512K`）；标价 `$0.07/$0.35` 但实测 `0 micros`（随时可能恢复扣费） |
+| `muse-ember-1.1` | `0.0700 / 0.3500` | **`0.00×`** *(12/10 09:52 实测)* | **`$0 / $0`** *(暂未扣费)* | 🆕 `Lite/Go/Pro/Max` 可用（`1M/512K`）；标价 `$0.07/$0.35` 但 `12/09 & 12/10` 实测均 `0 micros`（随时可能恢复扣费） |
+| `subq-savant-1.4` | `0.0000 / 0.0000` | **`0.00×`** *(接口限免)* | **`$0 / $0`** *(限免至 12/13)* | 🆕 `4M/4M` 上下文；`daily_request_limit: 1,000`，`Lite/Go/Pro/Max` 可用 |
 | `deepseek-v4-pro-0813` / `glm-5.3` / `hy4` | `1.32/3.96` · `1.4/4.4` · `0.834/2.501` | *(参考)* | *(Go `$70/$100/$70`)* | Pro `$175 / $250 / $175` |
 
 > 🚫 **明确不推荐购买**（维持画中线暂不评分）；完整 `16` 聊天 + `24` 全 `wallet_only` 视频逐模型明细另见 [ai-subscription/openkodo-models.md](https://github.com/jundestiny-bit/ai-subscription/blob/main/openkodo-models.md)。
