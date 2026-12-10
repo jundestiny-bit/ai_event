@@ -27,6 +27,7 @@
 | 🟢 | Qoder / SubQ | [M4 活动](https://docs.qoder.com/events/minimax-m4-discount)至北京时间 12/13 零点；[SubQ 直连](https://subq.ai/)限免至 12/13，未标时区 | Qoder 免费额有资格和每日上限，两家的截止不可混用 |
 | 🆕 | OpenCode / Google | [Ultra Fast](https://opencode.ai/docs/console/models/#pricing)单独按量；[Google Ultra 试点](https://aistudio.google.com/docs/google-ai-plan-in-other-apps)至 2027-01-09 | 不视为 OpenCode Go 权益 |
 | ✅ | Meta / OpenDesign | [Meta](https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1)补 Ember 直连常规价及合作活动时区；[OpenDesign](https://x.com/OpenDesignHQ/status/2130610822896562319)补已有订户权益与 API 范围 | 第三方扣费不等于直连报价；开放 API 不代表 API 不限量 |
+| 🚫 | **OpenKodo（`45 → 46` 款 · GPT 下放 Go + 阴阳账单复发）** | `12/10 18:01` 实测：`gpt-6.2-astra`（Go `$10/70次`）与 `sol`（`$15/440次`）下放 Go，但**控制台显示 `$0.003731`/`$0.001058` 实扣却达 `37,310`/`6,223 μ$`（`10.00×`/`5.88×` 阴阳账单，标价 `10.57×`/`6.32×`）**；`terra` 仍 `402`、`luna` `404` | 同步两仓 [openkodo-models.md](./openkodo-models.md)，维持 🚫 不推荐购买 |
 | 🚫 | **OpenKodo（`44 → 45` 款 · `12/10` 实测）** | 接口新增 **`subq-savant-1.4`**（`4M/4M`，标价 `0/0/0`，日限 `1,000` 次，限免至 `12/13`）；**`muse-ember-1.1`** 于 `12/10 09:52` 再次实测仍 **`0 micros`**；`glm-5.3` / `-flash` 刷新时间戳 | 同步两仓 [openkodo-models.md](./openkodo-models.md)，核心砍额与暗倍率未松动 |
 | 🟡 | 腾讯云 | [三平台 Kimi 退役公告](https://cloud.tencent.com/announce/detail/2607)：2027-01-07 00:00（北京）起 | 提前核对目标模型价格及自动切换条件 |
 
