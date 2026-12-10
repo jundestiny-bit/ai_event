@@ -128,7 +128,7 @@
 - **Step 5 限时加量**：[Go 额度表](https://opencode.ai/console/go)：Step 5 的 Go / Plus 单模型月等价上限 **$60 / $180**，5h 估算 **1,700 / 5,110 次**，仍扣共享池。[StepFun 公告](https://x.com/StepFun_ai/status/2129999710362718286)窗口为 **12/08 00:00–12/22 00:00（北京时间）**，活动后额度未公布。
 - **Muse Ember 1.1 Free**：[官宣](https://x.com/opencode/status/2130354508513657010)免费至 **12/15 午夜**（未标时区）；[Console 目录](https://opencode.ai/docs/console/models/)列 `muse-ember-1.1-free`，仅部分地区，有独立每日上限，不等同 Go 付费池。
 - **Meta 直连与合作方活动**：[Meta 公告](https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1)明确截止 **12/15 23:59 PST（北京 12/16 15:59）**，列入 OpenCode 等合作方；具体路由和限额以平台为准。Meta Model API 常规输入 / 缓存读 / 输出为 **$0.07 / $0.002 / $0.35** 每百万 tokens，无长上下文加价；不能据此推断其他平台收费。
-- **Flash Ultra Fast（按量）**：[Console 价格表](https://opencode.ai/docs/console/models/#pricing)与[模型目录](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode/models/deepseek-v4.1-flash-ultra-fast.toml)列 `deepseek-v4.1-flash-ultra-fast`，底模仍是 Flash 1017；未缓存输入 / 缓存读 / 输出 **$1.20 / $0.024 / $4.80** 每百万 tokens。不是免费 Flash 路由，不计作 Go 已含权益。
+- **Flash Ultra Fast（按量）**：[Console 价格表](https://opencode.ai/docs/console/models/#pricing)与[模型目录](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode/models/deepseek-v4.1-flash-ultra-fast.toml)列 `deepseek-v4.1-flash-ultra-fast`，底模仍是 Flash 1017；未缓存输入 / 缓存读 / 输出 **$1.20 / $0.024 / $4.80** 每百万 tokens。[上线公告](https://x.com/opencode/status/2130716914465042700)称该路由限时提供，未公布截止日；不是免费 Flash 路由，不计作 Go 已含权益。
 - **Console Batch（另计）**：[官方文档](https://opencode.ai/docs/console/api/batches)列 Claude / GPT 和指定图像模型为常规价 5 折；Gemini 5 折但部分缓存读仍原价；Grok 4.5–4.7 为 8 折。仅付费 Console，Go 额度、免费模型和 BYOK 不适用；创建时预留估算余额 / 预算，结束后释放预留并按实际用量结算。
 - ⚠️ 维护者实测：**有人发现缓存命中被人为干预**，重度依赖 Prompt Caching 的实际成本高于宣传价。
 - ⚠️ **`12/08` 黑历史与官方条款隐患实查（`88 → 85 / A 级`）**：
@@ -621,7 +621,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 状态 | 截止时间（2026） | 平台与活动事件 |
 | :---: | :--- | :--- |
 | 🟡 | **一周，起止待核** | **OpenDesign Motion Week**：DS V4.1 Flash 1017 全日谷价一周（四档每周等效 `$60/$80/$180/$300`，不另赠额度）；另有新月订首月 8 折 / 年付卡面 7 折 |
-| ⚫ | **12/09（公告日期已过）** | [Together AI](https://docs.together.ai/docs/deprecations#scheduled-deprecations) 下线 Serverless DeepSeek V4 Pro 0813、gpt-oss-120b、旧 Inkling 和 Tev1-4B-experimental（前三款仍支持按需专用端点）；**DMXAPI** Agnes Video 2.5 五折今日 `12:00`（北京）截止 |
+| ⚫ | **12/09（公告日期已过）** | [Together AI](https://docs.together.ai/docs/deprecations#scheduled-deprecations) 下线 Serverless DeepSeek V4 Pro 0813、gpt-oss-120b、旧 Inkling 和 Tev1-4B-experimental（前三款仍支持按需专用端点）；**DMXAPI** Agnes Video 2.5 五折已于 `12/09 12:00`（北京）截止 |
 | ⚫ | **12/10 00:00（北京）** | [腾讯云 TokenHub / CloudBase](https://cloud.tencent.com/announce/detail/2568) 公告下线时点已过；涉及 4 个旧版 DeepSeek V4 Flash 原厂直供 ID；迁往 `deepseek/deepseek-flash`（1017），TokenHub 自动切换有条件 |
 | 🟡 | **12/10 14:00（PT）** | **Anthropic（Claude）** 1 次免费全量额度重置领取截止 |
 | 🟡 | **12/11** | [Qoder Service Accounts](https://docs.qoder.com/release-notes/model-retirement-notice) 旧档及模型退役，脚本和自动化须手动换型 |
