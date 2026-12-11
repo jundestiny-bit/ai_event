@@ -28,6 +28,10 @@
 | ⚫ | **Qoder International** | 今日（`12/11`）[Service Accounts 旧档及模型](https://docs.qoder.com/release-notes/model-retirement-notice)按期退役，不自动切换 | 需手动切换至可用新模型 |
 | ✅ | **首页、时间线与 `deals-timeline.svg` 对齐 `12/11`** | 刷新 `README.md` 速报、归档 `12/09–12/10` 到期项（Together/DMXAPI、腾讯云旧 Flash、Anthropic 免费重置）及 `OpenDesign` 历史 `Motion Week` 残留横幅，重绘 `deals-timeline.svg` 至 `12/11→12/31` | 首页与时间轴全面对齐 `2026-12-11` 最新窗口 |
 | 🔍 | **4 家重点平台逐项实价复核（Synthetic / NanoGPT / Z.ai / CommandCode）** | ① **Synthetic**：补全官网 `Big $90/月` 与 `Bigger $300/月` 两档；② **Z.ai**：纠偏积分半价窗口为**非高峰时段（高峰为工作日 `14:00–18:00 UTC+8`）**并补齐海外 V3 **`Lite $18 / Pro $80 / Max $168`**；③ **CommandCode**：核实 `MOAT` 为 PAYG 折扣会员（`GLM-5.3 Flash 70% off` / `5.3 65% off` / `DS V4.1 Flash 60% off`）；④ **NanoGPT Pro**：`$12/月`、`60M/周` 与 `17` 款 `2×` 核实无变动 | 两仓主表与国际/国内专题价目、时段规则完全对齐官网实时口径 |
+| 🟡 | **CommandCode Provider API 限免** | [官方](https://commandcode.ai/docs/provider) Ember 1.1 至 `12/15`（未公布时刻、时区），不扣点数、未设每日请求上限；SubQ Savant 1.4 至 `12/13 08:00`（北京），上限 `2,000 次/日` | 免费 ID 和窗口不同，不代表 Go 内含额度或无速率限制 |
+| 🟡 | **Kimi Code Plan 模型迁移** | [官方](https://www.kimi.com/code/docs/kimi-code/models.html) `k3`、`k3-256k` 于 `12/18 20:00`（北京）下线 | 提前切到 `k3.1-pro` 或其他可用模型；不外推到公共 API |
+| ✅ | **Gemini Developer API 语音转写** | [官方价目](https://aistudio.google.com/docs/pricing#gemini-transcribe-1)预录、实时各有免费层，付费官估约 `$0.19`、`$0.38` / 音频小时 | 实际按音频输入及文本输出 token 计，不是订阅额度 |
+| ✅ | **OpenKodo 钱包生效日** | [官方条款](https://openkodo.ai/docs/billing#changes-in-december-2026)：视频 `12/06` 起所有账户仅扣钱包；图片及指定模型月上限调整对老订户是 `12/12`（含）以后第一次续费 | 不把老订户续费规则套到视频，也不把公开条款覆盖到原账户实测 |
 
 ---
 
