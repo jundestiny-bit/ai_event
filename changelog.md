@@ -18,6 +18,17 @@
 
 ---
 
+<a id="review-2026-12-11"></a>
+
+## 2026-12-11 复核（OpenKodo `subq` 改标收费 & `gpt-6-luna` 恢复 `4.96×` · Qoder `12/11` 退役落地）
+
+| 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| 🚫 | **OpenKodo（维持 `46` 款 · `12/11` 实测）** | ① **`subq-savant-1.4`** 接口标价已从 `0/0/0` 改为 **`$0.10 / $0.50 / $0.01`**（实测 `123 tokens` 暂仍 `used=0`）；② **`gpt-6-luna`** 从 `404` 恢复可用，实测 **`315 μ$`（`4.96×` 暗倍率）**；③ **`muse-ember-1.1`** 实测仍 `0 micros` | 同步两仓 [openkodo-models.md](./openkodo-models.md)，标价与扣费持续脱节 |
+| ⚫ | **Qoder International** | 今日（`12/11`）[Service Accounts 旧档及模型](https://docs.qoder.com/release-notes/model-retirement-notice)按期退役，不自动切换 | 需手动切换至可用新模型 |
+
+---
+
 <a id="review-2026-12-10"></a>
 
 ## 2026-12-10 复核（限免窗口、独立额度与模型迁移）
