@@ -27,6 +27,7 @@
 | 🚫 | **OpenKodo（维持 `46` 款 · `12/11` 实测）** | ① **`subq-savant-1.4`** 接口标价已从 `0/0/0` 改为 **`$0.10 / $0.50 / $0.01`**（实测 `123 tokens` 暂仍 `used=0`）；② **`gpt-6-luna`** 从 `404` 恢复可用，实测 **`315 μ$`（`4.96×` 暗倍率）**；③ **`muse-ember-1.1`** 实测仍 `0 micros` | 同步两仓 [openkodo-models.md](./openkodo-models.md)，标价与扣费持续脱节 |
 | ⚫ | **Qoder International** | 今日（`12/11`）[Service Accounts 旧档及模型](https://docs.qoder.com/release-notes/model-retirement-notice)按期退役，不自动切换 | 需手动切换至可用新模型 |
 | ✅ | **首页、时间线与 `deals-timeline.svg` 对齐 `12/11`** | 刷新 `README.md` 速报、归档 `12/09–12/10` 到期项（Together/DMXAPI、腾讯云旧 Flash、Anthropic 免费重置）及 `OpenDesign` 历史 `Motion Week` 残留横幅，重绘 `deals-timeline.svg` 至 `12/11→12/31` | 首页与时间轴全面对齐 `2026-12-11` 最新窗口 |
+| 🔍 | **4 家重点平台逐项实价复核（Synthetic / NanoGPT / Z.ai / CommandCode）** | ① **Synthetic**：补全官网 `Big $90/月` 与 `Bigger $300/月` 两档；② **Z.ai**：纠偏积分半价窗口为**非高峰时段（高峰为工作日 `14:00–18:00 UTC+8`）**并补齐海外 V3 **`Lite $18 / Pro $80 / Max $168`**；③ **CommandCode**：核实 `MOAT` 为 PAYG 折扣会员（`GLM-5.3 Flash 70% off` / `5.3 65% off` / `DS V4.1 Flash 60% off`）；④ **NanoGPT Pro**：`$12/月`、`60M/周` 与 `17` 款 `2×` 核实无变动 | 两仓主表与国际/国内专题价目、时段规则完全对齐官网实时口径 |
 
 ---
 
