@@ -4,7 +4,7 @@
 
 **定时巡检并复核 AI 大模型厂商、Coding Plan 订阅、推理云及 API 聚合平台的真实定价、优惠窗口与避坑情报**
 
-[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--10-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-10)
+[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--11-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-11)
 [![Update Cadence](https://img.shields.io/badge/更新机制-定时巡检-16a34a?style=for-the-badge)](#-定时更新与维护约定)
 [![Window](https://img.shields.io/badge/当前窗口-双12%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
 [![PRs Welcome](https://img.shields.io/badge/社区纠错-PRs%20Welcome-ea580c?style=for-the-badge)](https://github.com/jundestiny-bit/ai_event/pulls)
@@ -14,10 +14,10 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-08 核心速报**（详情见 [changelog.md](./changelog.md#review-2026-12-08)）
-> - 📊 **6 维重算梯队（暂无 S 级）**：`OpenCode Go (85)` > `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B)` > `NanoGPT (76, B)` > `CodingPass (73, B)` > `CommandCode (63, C)`。
-> - ⚠️ **避坑与停售**：**OpenCode** 补 `10` 月泄密/`01` 月 OAuth 封号史；**CommandCode** Terms 仅保 `1:1`/不结转；**CodingPass** 隐实体+默认 OpenAI 像素追踪；**FreeBuff (`58`) / DeepAI (`56`) / OpenKodo (🚫 停推)** 在避坑区；**Chutes.ai** 停订阅转按量。
-> - ⏰ **后续窗口**：🟡 `12/10` 腾讯云旧版 Flash 下线 & Anthropic 免费重置 · 🟢 `12/15` 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity · `12/21` 千帆 · `12/24` 智谱 Flash · `12/25` CodingPass · `12/31` Copilot / Hy4 / SCNet。
+> **2026-12-11 核心速报**（详情见 [12/11 变更记录](./changelog.md#review-2026-12-11)）
+> - 🌍 **海外 Coding Plan（暂无 S 级）**：`OpenCode Go (85, 30款)` > `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B)` > `NanoGPT (76, B)` > `CodingPass (73, B · 扩容至 15/22/27 款)` > `CommandCode (63, C)`；**OpenKodo（`46` 款 · 🚫 不推荐）** `12/10–12/11` 实测 GPT 下放 Go 复发 **`5.88×–10.00×` 阴阳账单**、`gpt-6-luna` 恢复即 **`4.96×`**、`subq-savant-1.4` 改标 `$0.10/$0.50`。
+> - 🇨🇳 **国内 9 家独立体系（含 IDE 配套加分）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `腾讯云 (79)` = `阶跃 Step (79)` > `Kimi Code (78)` > `火山方舟 (77)` > `MiniMax (75)` > `百度千帆 (70)`。
+> - ⏰ **近期关键节点**：🔴 **`12/11` 今日** Qoder Service Accounts 旧档/模型退役（`12/10` 腾讯云旧 Flash 下线 & Anthropic 免费重置已过）· 🟡 `12/13` Qoder M4 免费 / SubQ 限免 / EvoLink Seed Audio 4.7 折 · 🟡 `12/14` Copilot 下线 6 模型 · 🟢 `12/15` 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity / 硅基 Xing4.1 · `12/21` 千帆 · `12/24` 智谱 Flash · `12/25` CodingPass · `12/31` Copilot / Hy4 / SCNet。
 
 <details>
 <summary><b>🔎 展开查看：12/05 补充核验、12/03 技术细节 &amp; 已截止归档</b></summary>
@@ -40,16 +40,16 @@
 
 | 文档 | 最后复核 | 核心内容 |
 | :--- | :---: | :--- |
-| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-08（全库深挖重算与实时复核）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
-| **[📝 changelog.md](./changelog.md)** | `2026-12-08（OpenDesign & 全库隐私/计费重算）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
-| **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-07（40 款实时接口 + 实测 · 🚫 不推荐）` | **附录 A**：`12/07 01:13` 实时 `40` 款目录、`allowances_enforced: true` 硬限额与实测倍率表 |
+| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-11（全库同步与实时复核）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
+| **[📝 changelog.md](./changelog.md)** | `2026-12-11（OpenKodo 46 款 & Qoder 退役）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
+| **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-11（46 款实时接口 + 实测 · 🚫 不推荐）` | **附录 A**：`12/11` 实时 `46` 款目录（`19` 聊 + `3` 图 + `24` 视）、`allowances_enforced: true` 硬限额与实测倍率表 |
 
 ### 🏆 12 家在售 Coding Plan 6 维度评分 & 主体合规象限（+ 2 家停售/避坑）
 
 ![12 家 Coding Plan 6 维度评分与主体合规象限](./assets/coding-plan-scores.svg)
 
 <details>
-<summary><b>📊 展开对比图：为什么 OpenCode Go 排第一（88 分）而 OpenKodo 明确不推荐购买？（含 11/26–12/07 每日变动详单）</b></summary>
+<summary><b>📊 展开对比图：为什么 OpenCode Go 排第一（85 分）而 OpenKodo 明确不推荐购买？（含 11/26–12/07 每日变动详单）</b></summary>
 
 ![OpenCode Go vs OpenKodo 变更频率与透明度全景对比](./assets/opencode-vs-openkodo.svg)
 

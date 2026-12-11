@@ -4,7 +4,7 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--10-2563eb?style=flat-square)](./changelog.md)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--11-2563eb?style=flat-square)](./changelog.md)
 [![PR Synced](https://img.shields.io/badge/PR%20同步-PR%20%231~%235%20%2B%2012%2F03%20抽查-16a34a?style=flat-square)](#review-2026-12-03)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
@@ -26,6 +26,7 @@
 | :---: | :--- | :--- | :--- |
 | 🚫 | **OpenKodo（维持 `46` 款 · `12/11` 实测）** | ① **`subq-savant-1.4`** 接口标价已从 `0/0/0` 改为 **`$0.10 / $0.50 / $0.01`**（实测 `123 tokens` 暂仍 `used=0`）；② **`gpt-6-luna`** 从 `404` 恢复可用，实测 **`315 μ$`（`4.96×` 暗倍率）**；③ **`muse-ember-1.1`** 实测仍 `0 micros` | 同步两仓 [openkodo-models.md](./openkodo-models.md)，标价与扣费持续脱节 |
 | ⚫ | **Qoder International** | 今日（`12/11`）[Service Accounts 旧档及模型](https://docs.qoder.com/release-notes/model-retirement-notice)按期退役，不自动切换 | 需手动切换至可用新模型 |
+| ✅ | **首页、时间线与 `deals-timeline.svg` 对齐 `12/11`** | 刷新 `README.md` 速报、归档 `12/09–12/10` 到期项（Together/DMXAPI、腾讯云旧 Flash、Anthropic 免费重置）及 `OpenDesign` 历史 `Motion Week` 残留横幅，重绘 `deals-timeline.svg` 至 `12/11→12/31` | 首页与时间轴全面对齐 `2026-12-11` 最新窗口 |
 
 ---
 

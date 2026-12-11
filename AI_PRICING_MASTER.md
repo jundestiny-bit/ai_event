@@ -614,17 +614,13 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 ## 九、黑五 / 网一活动时间线
 
-`时间基准：2026-12-06` · `按紧迫度分为：🔴 今日截止 · 🟡 本周截止 · 🟢 12 月活跃 · ⚫ 已结束归档`
+`时间基准：2026-12-11` · `按紧迫度分为：🔴 今日截止/生效 · 🟡 本周截止 · 🟢 12 月活跃 · ⚫ 已结束归档`
 
 ### 9.1 近期截止与活跃窗口
 
 | 状态 | 截止时间（2026） | 平台与活动事件 |
 | :---: | :--- | :--- |
-| 🟡 | **一周，起止待核** | **OpenDesign Motion Week**：DS V4.1 Flash 1017 全日谷价一周（四档每周等效 `$60/$80/$180/$300`，不另赠额度）；另有新月订首月 8 折 / 年付卡面 7 折 |
-| ⚫ | **12/09（公告日期已过）** | [Together AI](https://docs.together.ai/docs/deprecations#scheduled-deprecations) 下线 Serverless DeepSeek V4 Pro 0813、gpt-oss-120b、旧 Inkling 和 Tev1-4B-experimental（前三款仍支持按需专用端点）；**DMXAPI** Agnes Video 2.5 五折已于 `12/09 12:00`（北京）截止 |
-| ⚫ | **12/10 00:00（北京）** | [腾讯云 TokenHub / CloudBase](https://cloud.tencent.com/announce/detail/2568) 公告下线时点已过；涉及 4 个旧版 DeepSeek V4 Flash 原厂直供 ID；迁往 `deepseek/deepseek-flash`（1017），TokenHub 自动切换有条件 |
-| 🟡 | **12/10 14:00（PT）** | **Anthropic（Claude）** 1 次免费全量额度重置领取截止 |
-| 🟡 | **12/11** | [Qoder Service Accounts](https://docs.qoder.com/release-notes/model-retirement-notice) 旧档及模型退役，脚本和自动化须手动换型 |
+| 🔴 | **12/11（今日生效）** | [Qoder Service Accounts](https://docs.qoder.com/release-notes/model-retirement-notice) 旧档及模型退役，脚本和自动化须手动换型 |
 | 🟡 | **12/13 00:00（北京）** | [Qoder 国际版](https://docs.qoder.com/events/minimax-m4-discount) M4 每日免费额度活动结束；[SubQ 直连](https://subq.ai/)另标 12/13，未公布时区，不能按同一时点计算 |
 | 🟢 | **12/13 13:00（北京）** | [EvoLink](https://evolink.ai/changelog) Seed Audio 1.5 官价 4.7 折窗口结束 |
 | 🟢 | **12/14** | **Together AI** B200 后训练 $9/GPU 时截止；[Copilot](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/) 下线 6 款模型（含 Gemini 4 Argon；个人年付保留 Haiku 4.5） |
@@ -648,7 +644,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **11/27 – 11/29** | 11/27 Black Friday；11/28 OpenDesign 撤 BF 文案；11/29 OpenKodo Pro 池涨至 $250、DeepAI 上线黑五、Copilot Fusion 延长至 12/31 |
 | **11/30（Cyber Monday）** | ChatGPT Business 2× 每周加量新建工作区窗口（原记 11/30 截止，12/03 按官方条款更正为 12/07）；Gemini 4 Argon API `$2/$10` + 50% 返积分结束；Muapi、Autom、PoYo、ImagineArt、Runway、SCNet 客户端不限量、千帆闲时 2 折券包、腾讯云 Token Plan 活动 1/4/5（12:00）、阿里百炼新客 5 折、Atlas Seedance 2.5 Flash 35% off、Fireworks Muse Glimmer 训练免费、InVideo（08:00 UTC）、Swarms 免费 token 日均已结束；OpenCode Argon 50% 优惠（官网文档记至 11/30，已结束）；当前月限额已于 12/03 官方页核为 `$15/$60` |
 | **12/01 – 12/02** | **Higgsfield**（12/01 00:00 UTC）、**Magnific**（12/01 08:00 CET）、**HiAPI**（12/01 15:59 北京，返利 12/03 到账）、**ElevenLabs** 首月试用、**AppSumo**（12/01 12:00 CT = 北京 12/02 02:00）、**Swarms Cloud**（12/02 PT）均已结束；Gemini 4 Argon API 恢复 **$4 / $20** |
-| **12/03 – 12/07** | **CometAPI**（`12/03 05:00Z`）、**LinkModel**（`12/03 07:59Z`）、**DeepAI `BLACKFRIDAY`**（`12/04 07:59`）、**OpenDesign 黑五**（`12/05 00:00`）、**Adobe Firefly**（`12/06`）、**OpenAI Business 新建窗口 / 火山 GLM-5.4 8 折 / 腾讯云 `Hy4-preview`**（`12/07`）均已结束归档（Grok `@Build` 与 Claude 新点数 12 个月到期规则已于 `12/07` 生效） |
+| **12/03 – 12/10** | **CometAPI**（`12/03 05:00Z`）、**LinkModel**（`12/03 07:59Z`）、**DeepAI `BLACKFRIDAY`**（`12/04 07:59`）、**OpenDesign 黑五**（`12/05 00:00`）、**Adobe Firefly**（`12/06`）、**OpenAI Business 新建窗口 / 火山 GLM-5.4 8 折 / 腾讯云 `Hy4-preview`**（`12/07`）、**Together AI Serverless 4 模型下线 & DMXAPI Agnes 五折**（`12/09`）、**腾讯云旧版 Flash 4 ID 下线 & Anthropic 1 次免费全量重置**（`12/10 14:00 PT`）均已结束或落地归档 |
 
 | 12.09 | 全库实时复核（`10:17`） | **CodingPass** 目录扩至 `15/22/27` 款（新增 `GLM-5.4 / MiniMax-M4 / Qwen4 Max`，既有 `Qwen3.8 Flash` 下调子帽，Go 子帽 `$24/月 · $4/5h`，维持 `73`）；**OpenKodo** 接口扩至 `43` 款（`3` 图像回架全 `wallet_only` + DS Flash 恢复 `offpeak` + `4` 款加 `vision` 标签，硬限额无松动）；`12/07` 窗口已归档，推进 `12/09` 今日截止项 |
 

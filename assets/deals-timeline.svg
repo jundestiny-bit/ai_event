@@ -26,76 +26,76 @@
   <rect x="1" y="1" width="1118" height="463" rx="13" fill="none" stroke="#334155" stroke-width="1"/>
 
   <text x="32" y="38" fill="#f8fafc" font-size="19" font-weight="700">2026 年 12 月 AI 优惠、迁移与涨价时间轴（截止日预警）</text>
-  <text x="32" y="60" fill="#94a3b8" font-size="12.5">基准时间：2026-12-07（已剔除 12/03–12/05 到期窗口 · 含今日 12/07、腾讯云 12/10 旧 Flash 下线与 12/15 折抵 · 按截止紧迫度排序）</text>
+  <text x="32" y="60" fill="#94a3b8" font-size="12.5">基准时间：2026-12-11（已归档 12/06–12/10 到期窗口 · 聚焦 12/11 Qoder 退役、12/13–15 集中截止与年底收官 · 按紧迫度排序）</text>
 
   <!-- Legend -->
   <g transform="translate(32, 76)">
     <rect x="0" y="0" width="12" height="12" rx="3" fill="url(#urgentGrad)"/>
-    <text x="18" y="10" fill="#cbd5e1" font-size="11.5">极紧迫（≤ 5 天截止）</text>
+    <text x="18" y="10" fill="#cbd5e1" font-size="11.5">极紧迫（≤ 4 天截止）</text>
     <rect x="155" y="0" width="12" height="12" rx="3" fill="url(#warnGrad)"/>
-    <text x="173" y="10" fill="#cbd5e1" font-size="11.5">中旬截止（12/15）</text>
-    <rect x="300" y="0" width="12" height="12" rx="3" fill="url(#infoGrad)"/>
-    <text x="318" y="10" fill="#cbd5e1" font-size="11.5">下旬涨价/折扣截止（12/21–25）</text>
-    <rect x="505" y="0" width="12" height="12" rx="3" fill="url(#stableGrad)"/>
-    <text x="523" y="10" fill="#cbd5e1" font-size="11.5">年底收官窗口（12/31）</text>
+    <text x="173" y="10" fill="#cbd5e1" font-size="11.5">中旬节点（12/15–18）</text>
+    <rect x="310" y="0" width="12" height="12" rx="3" fill="url(#infoGrad)"/>
+    <text x="328" y="10" fill="#cbd5e1" font-size="11.5">下旬涨价/折扣截止（12/21–25）</text>
+    <rect x="515" y="0" width="12" height="12" rx="3" fill="url(#stableGrad)"/>
+    <text x="533" y="10" fill="#cbd5e1" font-size="11.5">年底收官窗口（12/31）</text>
   </g>
 
-  <!-- Exact scale: x=260 (12/06) to x=1060 (12/31), span=800px / 25 days = 32px/day -->
-  <!-- 12/06: 260 | 12/07: 292 | 12/10: 388 | 12/15: 548 | 12/21: 740 | 12/24: 836 | 12/25: 868 | 12/31: 1060 -->
+  <!-- Exact scale: x=260 (12/11) to x=1060 (12/31), span=800px / 20 days = 40px/day -->
+  <!-- 12/11: 260 | 12/13: 340 | 12/14: 380 | 12/15: 420 | 12/18: 540 | 12/21: 660 | 12/25: 820 | 12/31: 1060 -->
   <g stroke="#334155" stroke-width="1" stroke-dasharray="4,4">
     <line x1="260" y1="104" x2="260" y2="416"/>
-    <line x1="292" y1="104" x2="292" y2="416"/>
-    <line x1="388" y1="104" x2="388" y2="416"/>
-    <line x1="548" y1="104" x2="548" y2="416"/>
-    <line x1="740" y1="104" x2="740" y2="416"/>
-    <line x1="868" y1="104" x2="868" y2="416"/>
+    <line x1="340" y1="104" x2="340" y2="416"/>
+    <line x1="420" y1="104" x2="420" y2="416"/>
+    <line x1="540" y1="104" x2="540" y2="416"/>
+    <line x1="660" y1="104" x2="660" y2="416"/>
+    <line x1="820" y1="104" x2="820" y2="416"/>
     <line x1="1060" y1="104" x2="1060" y2="416"/>
   </g>
 
   <g fill="#94a3b8" font-size="11.5" font-weight="600" text-anchor="middle">
-    <text x="254" y="438" fill="#64748b" text-anchor="end">12/06</text>
-    <text x="298" y="438" fill="#38bdf8" text-anchor="start">12/07 今日</text>
-    <text x="388" y="438" fill="#fb923c">12/10</text>
-    <text x="548" y="438">12/15</text>
-    <text x="740" y="438">12/21</text>
-    <text x="868" y="438">12/25</text>
+    <text x="256" y="438" fill="#38bdf8" text-anchor="end">12/11 今日</text>
+    <text x="340" y="438" fill="#f87171">12/13</text>
+    <text x="420" y="438" fill="#fb923c">12/15</text>
+    <text x="540" y="438">12/18</text>
+    <text x="660" y="438">12/21</text>
+    <text x="820" y="438">12/25</text>
     <text x="1060" y="438" fill="#34d399">12/31</text>
   </g>
 
-  <!-- Row 1: 12/06 (260, w=14 marker, ended) -->
-  <text x="246" y="130" fill="#94a3b8" font-size="12.5" font-weight="600" text-anchor="end">Adobe Firefly 折扣（12/06 已过）</text>
-  <rect x="260" y="114" width="14" height="22" rx="4" fill="#475569"/>
-  <text x="284" y="129" fill="#94a3b8" font-size="11.5" font-weight="600">⚪ 12/06 已截止：Pro 50% off / Pro Plus 前 6 个月 60% off（官网 403）</text>
+  <!-- Row 1: 12/11 TODAY (260, w=14) -->
+  <text x="246" y="130" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Qoder Service Accounts</text>
+  <rect x="260" y="114" width="14" height="22" rx="4" fill="#ef4444"/>
+  <text x="284" y="129" fill="#fca5a5" font-size="11.5" font-weight="600">🔴 12/11 今日生效：旧档及 Qwen3.7/GLM-5.2/M2.7 等退役（不自动切换）</text>
 
-  <!-- Row 2: 12/07 (292, w=14 marker, TODAY) -->
-  <text x="246" y="168" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">OpenAI Business / 腾讯云 Hy4</text>
-  <rect x="292" y="152" width="14" height="22" rx="4" fill="#ef4444"/>
-  <text x="314" y="167" fill="#fca5a5" font-size="11.5" font-weight="600">🔴 12/07 今日截止：OpenAI 新建窗口 · 火山 GLM-5.4 8 折 · 腾讯云 Hy4-preview 免费 · Grok @Build</text>
+  <!-- Row 2: 12/13 (260 -> 340, w=80) -->
+  <text x="246" y="168" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Qoder M4 / SubQ / EvoLink</text>
+  <rect x="260" y="152" width="80" height="22" rx="5" fill="url(#urgentGrad)"/>
+  <text x="350" y="167" fill="#fca5a5" font-size="11.5" font-weight="600">12/13：Qoder M4 免费(00:00) · SubQ 限免 · EvoLink Seed Audio 4.7 折(13:00)</text>
 
-  <!-- Row 3: 12/10 (260 -> 388, w=128) -->
-  <text x="246" y="206" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">腾讯云旧版 Flash / Anthropic</text>
-  <rect x="260" y="190" width="128" height="22" rx="5" fill="url(#urgentGrad)"/>
-  <text x="398" y="205" fill="#fdba74" font-size="11.5" font-weight="600">12/10：腾讯云旧版 Flash 4 个 ID 正式下线；Anthropic 免费重置（14:00 PT）</text>
+  <!-- Row 3: 12/14 (260 -> 380, w=120) -->
+  <text x="246" y="206" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Copilot 模型 / Together B200</text>
+  <rect x="260" y="190" width="120" height="22" rx="5" fill="url(#urgentGrad)"/>
+  <text x="390" y="205" fill="#fdba74" font-size="11.5" font-weight="600">12/14：Copilot 下线 6 款模型（含 Argon）· Together B200 后训练 $9/h 截止</text>
 
-  <!-- Row 4: 12/15 (260 -> 548, w=288) -->
-  <text x="246" y="244" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">腾讯云 Token Plan / Argon</text>
-  <rect x="260" y="228" width="288" height="22" rx="5" fill="url(#warnGrad)"/>
-  <text x="558" y="243" fill="#fde047" font-size="11.5" font-weight="600">12/15：腾讯云折抵(12:00) · Argon 转 Carbon · Perplexity 免费</text>
+  <!-- Row 4: 12/15 (260 -> 420, w=160) -->
+  <text x="246" y="244" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">腾讯云折抵 / Argon / 硅基</text>
+  <rect x="260" y="228" width="160" height="22" rx="5" fill="url(#warnGrad)"/>
+  <text x="430" y="243" fill="#fde047" font-size="11.5" font-weight="600">12/15：腾讯云折抵(12:00) · Argon→Carbon · Perplexity · 硅基 Xing4.1 限免止</text>
 
-  <!-- Row 5: 12/21 (260 -> 740, w=480) -->
-  <text x="246" y="282" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">百度千帆双十二专场</text>
-  <rect x="260" y="266" width="480" height="22" rx="5" fill="url(#infoGrad)"/>
-  <text x="750" y="281" fill="#7dd3fc" font-size="11.5" font-weight="600">12/21 截止：新客 5 折 / 老客首续 6 折</text>
+  <!-- Row 5: 12/18 (260 -> 540, w=280) -->
+  <text x="246" y="282" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Together Beam / OpenCode</text>
+  <rect x="260" y="266" width="280" height="22" rx="5" fill="url(#warnGrad)"/>
+  <text x="550" y="281" fill="#fde68a" font-size="11.5" font-weight="600">12/18：Together Beam-1.0 退出 Serverless · 12/22 OpenCode Step 5 加量止</text>
 
-  <!-- Row 6: 12/24 (260 -> 836, w=576) -->
-  <text x="246" y="320" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">智谱 GLM-5.3-Flash 5 折</text>
-  <rect x="260" y="304" width="576" height="22" rx="5" fill="url(#infoGrad)"/>
-  <text x="846" y="319" fill="#7dd3fc" font-size="11.5" font-weight="600">12/24 截止：Coding Plan 抵扣 5 折</text>
+  <!-- Row 6: 12/21 (260 -> 660, w=400) -->
+  <text x="246" y="320" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">百度千帆双十二专场</text>
+  <rect x="260" y="304" width="400" height="22" rx="5" fill="url(#infoGrad)"/>
+  <text x="670" y="319" fill="#7dd3fc" font-size="11.5" font-weight="600">12/21 截止：新客 5 折 / 老客首续 6 折</text>
 
-  <!-- Row 7: 12/25 (260 -> 868, w=608) -->
-  <text x="246" y="358" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">CodingPass 早鸟锁定</text>
-  <rect x="260" y="342" width="608" height="22" rx="5" fill="url(#infoGrad)"/>
-  <text x="878" y="357" fill="#93c5fd" font-size="11.5" font-weight="600">12/25 截止（12/26 Plus 涨 33.3%）</text>
+  <!-- Row 7: 12/24-25 (260 -> 820, w=560) -->
+  <text x="246" y="358" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">智谱 Flash / CodingPass</text>
+  <rect x="260" y="342" width="560" height="22" rx="5" fill="url(#infoGrad)"/>
+  <text x="830" y="357" fill="#93c5fd" font-size="11.5" font-weight="600">12/24 GLM-5.3-Flash 5 折 · 12/25 早鸟截止</text>
 
   <!-- Row 8: 12/31 (260 -> 1060, w=800) -->
   <text x="246" y="396" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">年底收官活动集群</text>
