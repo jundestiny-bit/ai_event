@@ -32,6 +32,8 @@
 | 🟡 | **Kimi Code Plan 模型迁移** | [官方](https://www.kimi.com/code/docs/kimi-code/models.html) `k3`、`k3-256k` 于 `12/18 20:00`（北京）下线 | 提前切到 `k3.1-pro` 或其他可用模型；不外推到公共 API |
 | ✅ | **Gemini Developer API 语音转写** | [官方价目](https://aistudio.google.com/docs/pricing#gemini-transcribe-1)预录、实时各有免费层，付费官估约 `$0.19`、`$0.38` / 音频小时 | 实际按音频输入及文本输出 token 计，不是订阅额度 |
 | ✅ | **OpenKodo 钱包生效日** | [官方条款](https://openkodo.ai/docs/billing#changes-in-december-2026)：视频 `12/06` 起所有账户仅扣钱包；图片及指定模型月上限调整对老订户是 `12/12`（含）以后第一次续费 | 不把老订户续费规则套到视频，也不把公开条款覆盖到原账户实测 |
+| 🟢 | **火山方舟个人计划** | [Coding Plan](https://console.volcengine.com/ark/region:cn-beijing/docs/coding-plan-personal-model-discount) GLM-5.4 等效可用量优惠延至 `2027-01-31`；[Agent Plan](https://docs.volcengine.com/docs/ark/agent-plan-personal-model-discount?lang=zh) GLM-5.4 AFP 系数 `3.6` 同期延长，M4 输入 / 输出 `2 → 1.6` 至 `12/21` | 两个计划的计量口径分开；M4 是个人 Agent Plan 的 AFP 活动，不降月费 |
+| ✅ | **Claude Duet 订阅内用量** | [官方说明](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) 自动晨报及定期检查占共享周额度，不占 5 小时额度；支持地区 Claude Team `12/17` 默认开启，所有者可保持关闭，部分组织例外 | 无单独费用，不等于有额外用量余额 |
 
 ---
 
