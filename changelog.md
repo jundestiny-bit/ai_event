@@ -5,7 +5,7 @@
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
 [![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--12-2563eb?style=flat-square)](./changelog.md)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-PR%20%231~%235%20%2B%2012%2F03%20抽查-16a34a?style=flat-square)](#review-2026-12-03)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F12%20增量复核-16a34a?style=flat-square)](#review-2026-12-12)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -37,6 +37,7 @@
 | 🟢 | **Cuddler Platform** | [Kling 4.0 Flash](https://platform.cuddler.ai/docs/changelog) 首发半价 $0.0705/秒，至 12/20 07:59 北京 | 每组织每 UTC 日限 600 秒，预算用完即止 |
 | ✅ | **Google / Together AI** | [Omni 1.1 Flash](https://aistudio.google.com/docs/changelog#12-10-2026) 旧 ID 转 1.2 生效日更正为 12/10；[Together 退役表](https://docs.together.ai/docs/deprecations#deprecation-history) Pro 0813 不支持按需专用端点 | 同步标注原记录的更正，不改历史实测 |
 | 🟡 | **12/15 下线** | [OpenAI 自助微调](https://developers.openai.com/api/docs/deprecations)新任务截止提前；[Google Lyria RealTime](https://aistudio.google.com/docs/changelog) 与 Live Music API 下线 | 提前保存微调任务记录；Lyria 不自动转发 |
+| ✅ | **首页时间轴** | `deals-timeline.svg` 复核日期更新为 12/12（北京时间），12/11 退役保留为已生效记录 | 图示为重点提醒，完整活动与到期条件见主总纲时间线 |
 
 ---
 
