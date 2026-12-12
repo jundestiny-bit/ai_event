@@ -4,7 +4,7 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--11-2563eb?style=flat-square)](./changelog.md)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--12-2563eb?style=flat-square)](./changelog.md)
 [![PR Synced](https://img.shields.io/badge/PR%20同步-PR%20%231~%235%20%2B%2012%2F03%20抽查-16a34a?style=flat-square)](#review-2026-12-03)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
@@ -15,6 +15,22 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="review-2026-12-12"></a>
+
+## 2026-12-12 复核（GPT-6.3 Astra、API 口径与 Go 赠送）
+
+| 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| 🆕 | **OpenAI GPT-6.3 Astra** | [官方发布](https://openai.com/index/introducing-gpt-6-3-astra/) Work / Codex 分批开放；[Business 额度说明](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)同套餐标准速度约 3× 6.2 Astra 内含用量，但付费积分每 token 同价。[官方模型卡](https://developers.openai.com/api/docs/models/gpt-6.3-astra)直连 Standard $8/$0.40/$40 每百万（输入 / 缓存读 / 输出）；超过 272,000 输入时整笔按 $16/$0.80/$60 | 区分内含用量、工作区积分和直接 API；缓存写入另计 |
+| ⚫ | **OpenAI API 退役** | [OpenAI API 下线表](https://developers.openai.com/api/docs/deprecations#upcoming-deprecations)列 12/11 下线原版 GPT-5、mini、nano、pro、o3、o3-pro 和所列快照 | 迁移按官方替代型号；网关日程另查 |
+| ✅ | **Google 开发者 API / Cloud** | [Gemini Developer API 价目](https://aistudio.google.com/docs/pricing#gemini-3.8-flash) 3.8 Flash 付费标准价 2027-01-01 起翻倍；[Google Cloud PT 活动](https://cloud.google.com/model-garden/pricing)仅按 3.8/3.7/3.6 Flash 合格 PT 支出返 50%，至 12/31 | 按量可抵扣不等于按量产生返积分 |
+| ✅ | **OpenDesign Go** | [官方价目](https://open-design.ai/pricing/#coding-plan-usage) Go 常规 Flash 1017 约 145,600 次 / 7 天；291,200 是活动估算。[活动条款](https://open-design.ai/model-credits/)披露旧活动时段 | 不把活动估算当普通周额度 |
+| ✅ | **DeepSeek** | [人民币价目](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)、[美元价目](https://api-docs.deepseek.com/quick_start/pricing/) 模型触发搜索 / 抓取免工具调用费，返回结果计模型 token；独立 Search / Fetch 各 ¥5 或 $0.75 / 千次成功请求 | 不是所有搜索 API 免费 |
+| 🆕 | **OpenCode Go 赠送** | [官方赠送条款](https://opencode.ai/docs/console/go/#gift-go) 仅基础 Go，1 / 3 / 6 / 12 个月 $10 / $28.50 / $55.50 / $108 未税，逐步开放 | 赠送不自动续费；未领取满 30 天自动退款 |
+| 🟢 | **七牛云 / Fireworks** | [七牛云活动条款](https://www.qiniu.com/ai/free-models/conatus-2026)合格实名账号 1 亿 token/日，12/31 23:59 北京停止；[Fireworks 公告](https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free) Inkling 2 Small / GLM-5.3-Flash 免费训练至 2027-01-07 | 七牛用尽不转付费；Fireworks 免费训练不含推理 |
 
 ---
 

@@ -4,7 +4,7 @@
 
 **定时巡检并复核 AI 大模型厂商、Coding Plan 订阅、推理云及 API 聚合平台的真实定价、优惠窗口与避坑情报**
 
-[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--11-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-11)
+[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--12-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-12)
 [![Update Cadence](https://img.shields.io/badge/更新机制-定时巡检-16a34a?style=for-the-badge)](#-定时更新与维护约定)
 [![Window](https://img.shields.io/badge/当前窗口-双12%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
 [![PRs Welcome](https://img.shields.io/badge/社区纠错-PRs%20Welcome-ea580c?style=for-the-badge)](https://github.com/jundestiny-bit/ai_event/pulls)
@@ -14,10 +14,11 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-11 核心速报**（详情见 [12/11 变更记录](./changelog.md#review-2026-12-11)）
+> **2026-12-12 核心速报**（详情见 [12/12 变更记录](./changelog.md#review-2026-12-12)）
+> - 🆕 **GPT-6.3 Astra**：Work / Codex 分批开放；合格 Business 席位约 3× 6.2 Astra 内含用量，不等于工作区积分打折。直连 API 标准 $8 / $0.40 / $40 每百万（输入 / 缓存读 / 输出），超过 272,000 输入 token 整笔按长上下文费率。
 > - 🌍 **海外 Coding Plan（暂无 S 级）**：`OpenCode Go (85, 30款)` > `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B)` > `NanoGPT (76, B)` > `CodingPass (73, B · 扩容至 15/22/27 款)` > `CommandCode (63, C)`；**OpenKodo（`46` 款 · 🚫 不推荐）** `12/10–12/11` 实测 GPT 下放 Go 复发 **`5.88×–10.00×` 阴阳账单**、`gpt-6-luna` 恢复即 **`4.96×`**、`subq-savant-1.4` 改标 `$0.10/$0.50`。
 > - 🇨🇳 **国内 9 家独立体系（含 IDE 配套加分）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `腾讯云 (79)` = `阶跃 Step (79)` > `Kimi Code (78)` > `火山方舟 (77)` > `MiniMax (75)` > `百度千帆 (70)`。
-> - ⏰ **近期关键节点**：🔴 **`12/11` 今日** Qoder Service Accounts 旧档/模型退役（`12/10` 腾讯云旧 Flash 下线 & Anthropic 免费重置已过）· 🟡 `12/13` Qoder M4 免费 / SubQ 限免 / EvoLink Seed Audio 4.7 折 · 🟡 `12/14` Copilot 下线 6 模型 · 🟢 `12/15` 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity / 硅基 Xing4.1 · `12/21` 千帆 · `12/24` 智谱 Flash · `12/25` CodingPass · `12/31` Copilot / Hy4 / SCNet。
+> - ⏰ **近期关键节点**：⚫ **`12/11`** Qoder Service Accounts 旧档/模型及 OpenAI API 所列旧模型退役（`12/10` 腾讯云旧 Flash 下线 & Anthropic 免费重置已过）· 🟡 `12/13` Qoder M4 免费 / SubQ 限免 / EvoLink Seed Audio 4.7 折 · 🟡 `12/14` Copilot 下线 6 模型 · 🟢 `12/15` 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity / 硅基 Xing4.1 · `12/21` 千帆 · `12/24` 智谱 Flash · `12/25` CodingPass · `12/31` Copilot / Hy4 / SCNet。
 
 <details>
 <summary><b>🔎 展开查看：12/05 补充核验、12/03 技术细节 &amp; 已截止归档</b></summary>
@@ -40,8 +41,8 @@
 
 | 文档 | 最后复核 | 核心内容 |
 | :--- | :---: | :--- |
-| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-11（全库同步与实时复核）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
-| **[📝 changelog.md](./changelog.md)** | `2026-12-11（OpenKodo 46 款 & Qoder 退役）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
+| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-12（定向复核）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
+| **[📝 changelog.md](./changelog.md)** | `2026-12-12（Astra 6.3、计费口径）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
 | **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-11（46 款实时接口 + 实测 · 🚫 不推荐）` | **附录 A**：`12/11` 实时 `46` 款目录（`19` 聊 + `3` 图 + `24` 视）、`allowances_enforced: true` 硬限额与实测倍率表 |
 
 ### 🏆 12 家在售 Coding Plan 6 维度评分 & 主体合规象限（+ 2 家停售/避坑）
@@ -63,7 +64,7 @@
 
 | 你的需求 | 推荐入口 |
 | :--- | :--- |
-| **只看本期变了什么** | [changelog.md · 2026-12-08 复核](./changelog.md#review-2026-12-08)（带复核时间，只列真实变动） |
+| **只看本期变了什么** | [changelog.md · 2026-12-12 复核](./changelog.md#review-2026-12-12)（带复核时间，只列真实变动） |
 | **只想看结论 / 值不值得买** | [总纲 · 一、快速结论（TL;DR）](./AI_PRICING_MASTER.md#一快速结论tldr) + [10.5 选型结论](./AI_PRICING_MASTER.md#selection-summary-105) |
 | **查 12+2 家 Coding Plan 评分与对比** | [总纲 · 二、订阅制 Coding Plan](./AI_PRICING_MASTER.md#二订阅制-coding-plan12-家在售--2-家避坑停售归档) · [2.14 6 维度评分总表](./AI_PRICING_MASTER.md#214-订阅制横向推荐与-6-维度评分总表) · [10 秒决策树](./AI_PRICING_MASTER.md#101-横向选型订阅制) |
 | **查某个官方 / 中转 / 国内平台价格** | [三、编程工具](./AI_PRICING_MASTER.md#三编程工具--国内-coding-plan) · [四、大厂官方](./AI_PRICING_MASTER.md#四大厂官方订阅与-api) · [五、国内平台](./AI_PRICING_MASTER.md#五国内大模型平台) · [六、API 中转](./AI_PRICING_MASTER.md#六api-中转--聚合平台) |
