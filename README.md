@@ -16,9 +16,9 @@
 > [!IMPORTANT]
 > **2026-12-12 核心速报**（详情见 [12/12 变更记录](./changelog.md#review-2026-12-12)）
 > - 🆕 **GPT-6.3 Astra**：Work / Codex 分批开放；合格 Business 席位约 3× 6.2 Astra 内含用量，不等于工作区积分打折。直连 API 标准 $8 / $0.40 / $40 每百万（输入 / 缓存读 / 输出），超过 272,000 输入 token 整笔按长上下文费率。
-> - 🌍 **海外 Coding Plan（暂无 S 级）**：`OpenCode Go (85, 30款)` > `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B)` > `NanoGPT (76, B)` > `CodingPass (73, B · 扩容至 15/22/27 款)` > `CommandCode (63, C)`；**OpenKodo（`46` 款 · 🚫 不推荐）** `12/10–12/11` 实测 GPT 下放 Go 复发 **`5.88×–10.00×` 阴阳账单**、`gpt-6-luna` 恢复即 **`4.96×`**、`subq-savant-1.4` 改标 `$0.10/$0.50`。
+> - 🌍 **海外 Coding Plan（暂无 S 级）**：`OpenCode Go (85, 31款)` > `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B)` > `NanoGPT (76, B)` > `CodingPass (73, B · 扩容至 15/22/28 款)` > `CommandCode (63, C)`；**OpenKodo（`46` 款 · 🚫 不推荐）** `12/10–12/11` 实测 GPT 下放 Go 复发 **`5.88×–10.00×` 阴阳账单**、`gpt-6-luna` 恢复即 **`4.96×`**、`subq-savant-1.4` 改标 `$0.10/$0.50`。
 > - 🇨🇳 **国内 9 家独立体系（含 IDE 配套加分）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `腾讯云 (79)` = `阶跃 Step (79)` > `Kimi Code (78)` > `火山方舟 (77)` > `MiniMax (75)` > `百度千帆 (70)`。
-> - ⏰ **近期关键节点**：⚫ **`12/11`** Qoder Service Accounts 旧档/模型及 OpenAI API 所列旧模型退役（`12/10` 腾讯云旧 Flash 下线 & Anthropic 免费重置已过）· 🟡 `12/13` Qoder M4 免费 / SubQ 限免 / EvoLink Seed Audio 4.7 折 · 🟡 `12/14` Copilot 下线 6 模型 · 🟢 `12/15` 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity / 硅基 Xing4.1 · `12/21` 千帆 · `12/24` 智谱 Flash · `12/25` CodingPass · `12/31` Copilot / Hy4 / SCNet。
+> - ⏰ **近期关键节点**：⚫ **`12/11`** Qoder Service Accounts 旧档/模型及 OpenAI API 所列旧模型退役（`12/10` 腾讯云旧 Flash 下线 & Anthropic 免费重置已过）· 🟡 `12/13` Qoder M4 免费 / SubQ 限免 / EvoLink Seed Audio 4.7 折 · 🟡 `12/14` Copilot 下线 6 模型 · 🟢 `12/15` 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity / 硅基 Xing4.1 / OpenAI 自助微调关闭 · `12/20` Cuddler 可灵首发价 · `12/21` 千帆 · `12/24` 智谱 Flash · `12/25` CodingPass · `12/31` Copilot / Hy4 / SCNet。
 
 <details>
 <summary><b>🔎 展开查看：12/05 补充核验、12/03 技术细节 &amp; 已截止归档</b></summary>
