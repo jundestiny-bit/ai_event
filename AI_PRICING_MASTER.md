@@ -439,7 +439,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **MiniMax M Plan（M4）** | 海外 **`Go $22` / `Explore $55` / `Build $132` / `Scale $200`**（`1× / 3× / 7.5× / 11.5×`，年付约买十送二）；国内 `Go ¥49/月起`（其余人民币分档 `🔍 待核`） | 演进为全模态按 Token 计费；`Go` 不含 `H3 Video`，`Scale` **无 5h 限制**仅周限；支持 `MiniMax Code` 与第三方 IDE/CLI |
 | **通义灵码 / Qoder CN** | 体验版 300 credits/月；Pro ¥59/月、Pro+ ¥169/月；企业 ¥99/席·月 | 常规定价 |
 | **Qoder International（Service Accounts）** | [旧档与模型下线](https://docs.qoder.com/release-notes/model-retirement-notice)：2026-12-11 停止提供 Performance、Qwen3.7-Max / Flash / Plus、GLM-5.2、MiniMax-M2.7 / M3（客户端已先行下线） | 不自动切换集成。可按公告将 Qwen3.7-Max 改为 Qwen4-Max、GLM-5.2 改为 GLM-5.3、MiniMax-M2.7/M3 改为 MiniMax-M3.1-Flash；其余改用可用选项。未公布具体时刻。 |
-| **Qoder International（MiniMax M4）** | [官方活动](https://docs.qoder.com/zh/events/minimax-m4-discount)：北京时间 `12/08 01:00` 至 `12/13 00:00`，新注册用户及现有个人 Lite / Pro / Pro+ / Ultra 每日共享一份 **0×** 额度（`⚫ 已于 12/13 00:00 结束`） | 活动结束后继续按 8 折 `0.16×` 扣积分；非新注册普通 Free 及 Teams / Enterprise 不享免费额 |
+| **Qoder International（MiniMax M4）** | [官方活动](https://docs.qoder.com/zh/events/minimax-m4-discount)：北京时间 `12/08 01:00` 至 `12/13 00:00`，新注册用户及现有个人 Lite / Pro / Pro+ / Ultra 每日共享一份 **0×** 额度（`⚫ 已于 12/13 00:00 结束`） | 活动期间用完免费额按 8 折 `0.16×` 扣积分，期后倍率待核；非新注册普通 Free 及 Teams / Enterprise 不享免费额 |
 | **文心快码 Comate** | 标准版**永久免费**；专业版 ¥59–100/月；旗舰 ¥299/月 | 常规定价 |
 | **腾讯云 Token Plan / CodeBuddy & WorkBuddy** | 通用版 `¥39/¥99/¥299/¥599`（`35M–650M` Tokens，多厂聚合）；Hy 版 `¥28/¥78/¥238/¥468`（混元自研）；IDE/WorkBuddy 统一积分共享（Pro 国际 `$10`/国内约 `¥58–¥140`，IDE 连包 `¥70/¥140/¥700`，SaaS 企业 `¥198/人·月`） | **Token Plan 个人版仅限 1 个 API Key**；`CodeBuddy + WorkBuddy` 双向协同工作台加分；`12/04–12/15` 有 Hy4 5 折等折抵（见 §五） |
 | **阿里云百炼 Token Plan（Coding）** | `Lite ¥39 (11.5K–20K Credits)` · `Essential ~¥79 (45K)` · `Standard ¥139 (45K–80K)` · `Pro ¥499 (180K–200K)` | 整合原 Coding Plan 并首发支持 `Qwen4-Max`；**须配 `sk-sp-` 专属 Key**；Pro 支持 `6–8` 并发 & 超额 88 折 |
@@ -665,7 +665,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | :---: | :--- | :--- |
 | ⚫ | **12/11（已生效）** | [Qoder Service Accounts](https://docs.qoder.com/release-notes/model-retirement-notice) 旧档及模型退役，脚本和自动化须手动换型 |
 | ⚫ | **12/11（官方下线日）** | [OpenAI API 下线表](https://developers.openai.com/api/docs/deprecations#upcoming-deprecations) 原版 GPT-5、mini、nano、pro 与 o3、o3-pro 及公告所列快照；未公布具体时刻，不外推至第三方网关 |
-| ⚫ | **12/13 00:00 / 08:00 / 13:00（北京）** | [Qoder 国际版](https://docs.qoder.com/events/minimax-m4-discount) M4 每日免费额度（`00:00` 止，后续按 `0.16×` 扣点）；[CommandCode Provider API](https://commandcode.ai/docs/provider) `subq-savant-1.4:free`（`08:00` 止）；[EvoLink](https://evolink.ai/changelog) Seed Audio 1.5 官价 4.7 折（`13:00` 止） |
+| ⚫ | **12/13 00:00 / 08:00 / 13:00（北京）** | [Qoder 国际版](https://docs.qoder.com/events/minimax-m4-discount) M4 每日免费额度（`00:00` 止，期后倍率待核）；[CommandCode Provider API](https://commandcode.ai/docs/provider) `subq-savant-1.4:free`（`08:00` 止）；[EvoLink](https://evolink.ai/changelog) Seed Audio 1.5 官价 4.7 折（`13:00` 止） |
 | 🔴 | **12/13（今日截止）** | [SubQ Savant 1.4 直连](https://subq.ai/)标免费至 `12/13`（未公布时刻/时区） |
 | 🟡 | **12/14** | **Groq 免费层收紧生效**（降至 `10 RPM / 100 RPD / 8K TPM / 200K TPD`）；**Together AI** B200 后训练 $9/GPU 时截止；[Copilot](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/) 下线 6 款模型（含 Gemini 4 Argon；个人年付保留 Haiku 4.5） |
 | 🟢 | **12/15 12:00（北京）** | [腾讯云个人 Token Plan](https://cloud.tencent.com/document/product/1823/140042)本轮指定模型积分折扣结束；原厂直供 1017 不参与 |
