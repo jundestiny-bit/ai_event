@@ -4,8 +4,8 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--12-2563eb?style=flat-square)](./changelog.md)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F12%20增量复核-16a34a?style=flat-square)](#review-2026-12-12)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--13-2563eb?style=flat-square)](./changelog.md#review-2026-12-13)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F13%20增量复核-16a34a?style=flat-square)](#review-2026-12-13)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -15,6 +15,21 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="review-2026-12-13"></a>
+
+## 2026-12-13 复核（12/13 窗口推进、6 项待核解除与全网新活动补充）
+
+| 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| ⚫ | **12/13 已过时刻窗口** | **Qoder 国际版 M4 每日免费**（`12/13 00:00` 北京止，恢复 `0.16×` 扣点）、**CommandCode `subq-savant-1.4:free`**（`12/13 08:00` 北京止）、**EvoLink Seed Audio 1.5 4.7 折**（`12/13 13:00` 北京止）按期结束；**SubQ Savant 1.4 直连**标免费至 `12/13`（时刻/时区未公布，标 `🔴 今日截止`） | 勿再按 0 费率/4.7 折预算；`muse-ember-1.1:free` 仍至 `12/15` |
+| 🟡 | **Groq 免费层收紧（12/14 生效）** | `12/14` 起免费层由 1,000 RPD 降至 **10 RPM / 100 RPD / 8K TPM / 200K TPD**（Whisper 100 RPD / 30 min·h / 2 h·d）；按量价 `gpt-oss-20b` `$0.075/$0.30`、`120b` `$0.15/$0.60`、`qwen3.8-27b` `$0.80/$4.00` | 解除待核 #20；免费开发测试需控制并发与日调用量 |
+| ✅ | **第十二章待核解除（#11/#13/#15/#17/#18/#21）** | **智谱 GLM-5.4** 国内 API 确认 `¥8 / ¥28 / ¥2`（输入/输出/缓存，1M 上下文）；**Grok X Subscription** 确认 5 档（Free `$0`/Plus `$8`/Premium `$30`/Super `$100`/Ultra `$200`）；**Together** 旧赠额结束最低预付 `$5`；**OpenCode Go Argon** 月上限 `$15/$60`；**CommandCode MOAT** `$10/月·$60/年`；**OVHcloud Batch** 确认 Base 价 5 折（无 SLA） | 共解除 6 项 + 1 项部分解除，仅剩 GlobalGPT（#19）与 Rev AI（#21 局部）等 |
+| 🆕 | **Anthropic Claude Security 企业促销** | 符合条件的 Claude Enterprise 组织（含 AWS Marketplace）启用后连续 2 个月每月最高 **$25,000**（总计最高 **$50,000**）免费用量额度，**至 `2026-12-31 UTC`** 结束（未用完不结转） | 仅限连续代码扫描，不覆盖普通 Claude 对话、Claude Code 或常规 API |
+| 🆕 | **Google AI 学生 12 月免费 & AI Studio 额度** | 高校学生（18+，SheerID + 个人 `@gmail.com`）美国可领 **1 年免费 AI Pro**、海外 140+ 市场领 **1 年免费 AI Plus**（申领至 `12/31`，到期自动续订）；AI Pro / Ultra 可在 AI Studio 绑定项目月领 Cloud / Gemini API 额度（Pro 约 `$10/月`、Ultra 最高 `$40–$100/月`） | 需注意自动续费节点；开发者可通过 AI Studio 账单绑定激活月度额度 |
+| 🟢 | **ElevenLabs / Runway / 硅基流动 / 火山方舟** | **ElevenLabs** `elevenlabs.io/pricing` 仍对新订户开放 Starter 首月 `$1` / Creator 首月 `$11`（限 1 次）；**Runway** 合作码 `MORNINGBREW` 月付首月 **75 折**（至 `12/31`）+ 教育 25% off；**硅基流动**新人实名领 ¥16+ 代金券（至 `12/31`）；**火山方舟个人 Agent Plan** M4 AFP 8 折（`12/08–12/21`）补入时间线 | 更正 ElevenLabs 归档状态，补全年末图像/视频与国内算力活动 |
 
 ---
 

@@ -4,7 +4,7 @@
 
 **定时巡检并复核 AI 大模型厂商、Coding Plan 订阅、推理云及 API 聚合平台的真实定价、优惠窗口与避坑情报**
 
-[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--12-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-12)
+[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--13-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-13)
 [![Update Cadence](https://img.shields.io/badge/更新机制-定时巡检-16a34a?style=for-the-badge)](#-定时更新与维护约定)
 [![Window](https://img.shields.io/badge/当前窗口-双12%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
 [![PRs Welcome](https://img.shields.io/badge/社区纠错-PRs%20Welcome-ea580c?style=for-the-badge)](https://github.com/jundestiny-bit/ai_event/pulls)
@@ -14,11 +14,12 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-12 核心速报**（详情见 [12/12 变更记录](./changelog.md#review-2026-12-12)）
-> - 🆕 **GPT-6.3 Astra**：Work / Codex 分批开放；合格 Business 席位约 3× 6.2 Astra 内含用量，不等于工作区积分打折。直连 API 标准 $8 / $0.40 / $40 每百万（输入 / 缓存读 / 输出），超过 272,000 输入 token 整笔按长上下文费率。
-> - 🌍 **海外 Coding Plan（暂无 S 级）**：`OpenCode Go (85, 31款)` > `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B)` > `NanoGPT (76, B)` > `CodingPass (73, B · 扩容至 15/22/28 款)` > `CommandCode (63, C)`；**OpenKodo（`46` 款 · 🚫 不推荐）** `12/10–12/11` 实测 GPT 下放 Go 复发 **`5.88×–10.00×` 阴阳账单**、`gpt-6-luna` 恢复即 **`4.96×`**、`subq-savant-1.4` 改标 `$0.10/$0.50`。
+> **2026-12-13 核心速报**（详情见 [12/13 变更记录](./changelog.md#review-2026-12-13)）
+> - 🆕 **全网新活动补充**：**Anthropic Claude Security** 企业促销至 `12/31`（连续 2 月每月最高 `$25K`）；**Google AI** 高校学生 1 年免费（美区 Pro / 海外 Plus，申领至 `12/31`）及 AI Studio 月度额度；**ElevenLabs** 首月试用（Starter `$1` / Creator `$11`）在售；**Runway** 合作码 `MORNINGBREW` 首月 75 折（至 `12/31`）；**Cuddler** Kling 4.0 Flash 首发半价至 `12/20 07:59`。
+> - ✅ **待核集中解除**：智谱 **GLM-5.4** 国内 API 确认 `¥8 / ¥28 / ¥2`；**Grok X Subscription** 确认 5 档（`$0/$8/$30/$100/$200`）；**Groq** `12/14` 起免费层大幅收紧至 `10 RPM / 100 RPD / 8K TPM / 200K TPD`。
+> - 🌍 **海外 Coding Plan（暂无 S 级）**：`OpenCode Go (85, 31款)` > `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B)` > `NanoGPT (76, B)` > `CodingPass (73, B · 扩容至 15/22/28 款)` > `CommandCode (63, C)`；**OpenKodo（`46` 款 · 🚫 不推荐）** 实测仍现 **`4.96×–10.00×` 阴阳账单**。
 > - 🇨🇳 **国内 9 家独立体系（含 IDE 配套加分）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `腾讯云 (79)` = `阶跃 Step (79)` > `Kimi Code (78)` > `火山方舟 (77)` > `MiniMax (75)` > `百度千帆 (70)`。
-> - ⏰ **近期关键节点**：⚫ **`12/11`** Qoder Service Accounts 旧档/模型及 OpenAI API 所列旧模型退役（`12/10` 腾讯云旧 Flash 下线 & Anthropic 免费重置已过）· 🟡 `12/13` Qoder M4 免费 / SubQ 限免 / EvoLink Seed Audio 4.7 折 · 🟡 `12/14` Copilot 下线 6 模型 · 🟢 `12/15` 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity / 硅基 Xing4.1 / OpenAI 自助微调关闭 · `12/20` Cuddler 可灵首发价 · `12/21` 千帆 · `12/24` 智谱 Flash · `12/25` CodingPass · `12/31` Copilot / Hy4 / SCNet。
+> - ⏰ **近期关键节点**：⚫ **`12/13` 已过窗口** Qoder M4（00:00）/ CommandCode `subq-savant-1.4:free`（08:00）/ EvoLink（13:00）· 🔴 **`12/13`** SubQ Savant 1.4 直连 · 🟡 **`12/14`** Groq 免费层收紧 & Copilot 下线 6 模型 · 🟡 **`12/15`** 腾讯云折抵(12:00) / Argon 转 Carbon / Perplexity / CommandCode Ember 1.1 / 硅基 Xing4.1 / OpenAI 自助微调关闭 · `12/20` Cuddler 可灵首发价 · `12/21` 千帆 & 火山 M4 AFP · `12/24` 智谱 Flash · `12/25` CodingPass · `12/31` Claude Security / Google 学生 / Runway / Copilot / Hy4 / SCNet。
 
 <details>
 <summary><b>🔎 展开查看：12/05 补充核验、12/03 技术细节 &amp; 已截止归档</b></summary>
@@ -41,8 +42,8 @@
 
 | 文档 | 最后复核 | 核心内容 |
 | :--- | :---: | :--- |
-| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-12（定向复核）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
-| **[📝 changelog.md](./changelog.md)** | `2026-12-12（Astra 6.3、计费口径）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
+| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-13（增量复核 + 新活动）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
+| **[📝 changelog.md](./changelog.md)** | `2026-12-13（12/13 窗口、待核解除与新活动）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
 | **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-11（46 款实时接口 + 实测 · 🚫 不推荐）` | **附录 A**：`12/11` 实时 `46` 款目录（`19` 聊 + `3` 图 + `24` 视）、`allowances_enforced: true` 硬限额与实测倍率表 |
 
 ### 🏆 12 家在售 Coding Plan 6 维度评分 & 主体合规象限（+ 2 家停售/避坑）
