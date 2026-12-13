@@ -26,7 +26,7 @@
   <rect x="1" y="1" width="1118" height="463" rx="13" fill="none" stroke="#334155" stroke-width="1"/>
 
   <text x="32" y="38" fill="#f8fafc" font-size="19" font-weight="700">2026 年 12 月 AI 优惠、迁移与涨价时间轴（截止日预警）</text>
-  <text x="32" y="60" fill="#94a3b8" font-size="12.5">复核时间：2026-12-12（北京时间）· 12/11 为已生效记录 · 12/13–15 集中截止与年底收官 · 详细条款见正文</text>
+  <text x="32" y="60" fill="#94a3b8" font-size="12.5">复核时间：2026-12-13（北京时间）· 12/11 为已生效记录 · 12/13–15 集中截止与年底收官 · 详细条款见正文</text>
 
   <!-- Legend -->
   <g transform="translate(32, 76)">
@@ -72,17 +72,17 @@
   <!-- Row 2: 12/13 (260 -> 340, w=80) -->
   <text x="246" y="168" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Qoder M4 / SubQ / EvoLink</text>
   <rect x="260" y="152" width="80" height="22" rx="5" fill="url(#urgentGrad)"/>
-  <text x="350" y="167" fill="#fca5a5" font-size="11.5" font-weight="600">12/13：Qoder M4 免费(00:00) · SubQ 限免 · EvoLink Seed Audio 4.7 折(13:00)</text>
+  <text x="350" y="167" fill="#fca5a5" font-size="11.5" font-weight="600">12/13：Qoder M4、CommandCode SubQ、EvoLink 已结束 · SubQ 直连仅标日期</text>
 
   <!-- Row 3: 12/14 (260 -> 380, w=120) -->
-  <text x="246" y="206" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Copilot 模型 / Together B200</text>
+  <text x="246" y="206" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Groq / Copilot / Together</text>
   <rect x="260" y="190" width="120" height="22" rx="5" fill="url(#urgentGrad)"/>
-  <text x="390" y="205" fill="#fdba74" font-size="11.5" font-weight="600">12/14：Copilot 下线 6 款模型（含 Argon）· Together B200 后训练 $9/h 截止</text>
+  <text x="390" y="205" fill="#fdba74" font-size="11.5" font-weight="600">12/14：Groq 免费层收紧 · Copilot 下线 6 款模型（含 Argon）· Together B200 后训练 $9/h 截止</text>
 
   <!-- Row 4: 12/15 (260 -> 420, w=160) -->
-  <text x="246" y="244" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">腾讯云折抵 / Argon / 硅基</text>
+  <text x="246" y="244" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">腾讯云 / Argon / 限时优惠</text>
   <rect x="260" y="228" width="160" height="22" rx="5" fill="url(#warnGrad)"/>
-  <text x="430" y="243" fill="#fde047" font-size="11.5" font-weight="600">12/15：腾讯云折抵(12:00) · Argon→Carbon · 自助微调和 Lyria RealTime 下线</text>
+  <text x="430" y="243" fill="#fde047" font-size="11.5" font-weight="600">12/15：腾讯云(12:00) · Argon→Carbon · 自助微调与 Lyria 退役 · Vercel Ember 限免、OpenKodo Astra 半价到期</text>
 
   <!-- Row 5: 12/18 (260 -> 540, w=280) -->
   <text x="246" y="282" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Together Beam / OpenCode</text>
