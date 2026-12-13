@@ -5,7 +5,7 @@
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
 [![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--13-2563eb?style=flat-square)](./changelog.md#review-2026-12-13)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F13%20增量复核-16a34a?style=flat-square)](#review-2026-12-13)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F13%20晚间补核-16a34a?style=flat-square)](#review-2026-12-13)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -24,8 +24,12 @@
 
 | 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
 | :---: | :--- | :--- | :--- |
+| 🆕 | **OpenKodo Ultra（晚间补核）** | [官方上线](https://x.com/OpenKodo/status/2132033814168023445) · [定价](https://openkodo.ai/pricing) `$500/月`，最高 `$6,250`，500 并发、250 Key；Astra 订阅期锁价扩至 Max / Ultra。[Ember 1.1](https://x.com/OpenKodo/status/2132038351289201058) 目前免费，积分制尚在设计 | [附录 A](./openkodo-models.md)区分 Flash 1017 / Eco / GLM-5.3；不把 Max 的 Astra `$250` 或首月 8 折套用至 Ultra |
+| ✅ | **OpenAI（晚间补核）** | [Tibo](https://x.com/thsottiaux/status/2131981965352116608)说明 Astra 3 倍用量并非限时；[付费重置](https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets)仅限符合条件的个人 Plus / Pro | 付费重置不叠加，非 Business 权益；[Enterprise Dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot#how-are-dots-priced) 自 `2027/01/14` 起计费，委托 Work / Codex 另计 |
+| ✅ | **Gemini 4（晚间补核）** | [Argon → Carbon](https://aistudio.google.com/docs/whats-new-gemini-4-carbon#migrate-from-gemini-4-argon) `12/15` 自动迁移，四个服务档单价各自不变 | 思考 token 也计费；Interactions API 关闭缓存写入须逐轮设置 |
+| 🆕 | **开发工具与免费层（晚间补核）** | [Factory Droid](https://factory.com/pricing) 个人四档，Free 可连 [Vercel 网关](https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory)；[Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/set-session-limit) 预览会话预算最低 30 点 | 免费连接不等于免费推理；Vercel 的 [Flash 1017](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1017) 和 [Fast](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1017-fast) 均须用已购点数；CLI 预算不是硬性止付 |
 | 🔄 | **OpenCode Go / Console** | [Go 目录](https://opencode.ai/console/go) `31 → 30` 款；[Go 文档](https://opencode.ai/docs/console/go/)也未再列 Flash Fast。另有 [Muse Ember 1.1 Free](https://opencode.ai/docs/console/models/) 限地区、有独立日限，不训练但留存 30 天 | 不再按旧 Fast 额度预算；未据目录变化判定接口停用 |
-| 🆕 | **OpenKodo** | [Astra 半价](https://x.com/OpenKodo/status/2131745336968561129)输入 / 输出 `$4 / $20` 每百万 tokens，[官网](https://openkodo.ai/pricing)标至 `12/15`，Max 可按期锁价；[公开目录](https://openkodo.ai/models) 38 款，Ember 标 `Free [Dec 16, 2026]` | [接口快照](https://github.com/jundestiny-bit/ai-subscription/blob/7fbae9a26725f5a69dc248decc9d222653664787/openkodo-models.md#L31-L32) 46 款，Go 估算与旗舰限制不一致；不推断账户权限或实扣 |
+| 🆕 | **OpenKodo** | [Astra 半价](https://x.com/OpenKodo/status/2131745336968561129)输入 / 输出 `$4 / $20` 每百万 tokens，[官网](https://openkodo.ai/pricing)标至 `12/15`，首发公告列 Max 锁价（晚间扩至 Ultra）；[公开目录](https://openkodo.ai/models) 38 款，Ember 标 `Free [Dec 16, 2026]` | [接口快照](https://github.com/jundestiny-bit/ai-subscription/blob/7fbae9a26725f5a69dc248decc9d222653664787/openkodo-models.md#L31-L32) 46 款，Go 估算与旗舰限制不一致；不推断账户权限或实扣 |
 | 🔄 | **CommandCode / Vercel** | [CommandCode](https://commandcode.ai/docs/resources/pricing-limits) Ember 用 `:free` ID，启动会话需有 `$1` 点数；[Vercel](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free) 用普通 ID，均标至 `12/15`。CommandCode [GPT-6.3 Astra](https://commandcode.ai/models/gpt-6-3-astra) 订阅需 Max 起 | Vercel 随后自动计费；[CommandCode Go](https://commandcode.ai/docs/provider#errors) 内含额度不能抵 Provider API |
 | 🆕 | **DeepSeek V4.1 Flash 免费入口** | [Zro](https://zro.moonmath.ai/pricing) 有免费日额度，数值未公开；[dl.new](https://dl.new/pricing) 标约 `10M/周`（假设 95.5% 缓存），[条款](https://dl.new/terms)另列一次性试用 | Zro 免费请求可留存，dl.new 以账户重置规则为准；不纳入评分 |
 | 🟡 | **Gemini 4 Developer API** | [2027/01/12 隐式缓存新规](https://aistudio.google.com/docs/caching#gemini-4-caching-pricing-changes)：新写入的合格输入总价 `1.25×`，命中仍 `0.05×`，默认最短 5 分钟 | 单次请求可关闭新写入；不把所有未命中都当成写入，Batch 暂不变 |
