@@ -18,6 +18,16 @@
 
 ---
 
+<a id="review-2026-12-14"></a>
+
+## 2026-12-14 复核（OpenKodo 中立恢复评分 `42 / 2.1★` + 周一实测）
+
+| 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| ⚠️ | **OpenKodo（恢复 `42 / 2.1★` · 避坑观察）** | `12/14 09:32` 周一实测：`DS Flash` 恢复非谷时 `0.98×`、`hy4-flash` `1.00×`、`glm-5.3-flash` `1.27×`、`muse-ember-1.1` 仍 `0 micros`；但 `gpt-6.2-astra` 仍 **`10.00×`**、`gpt-6.3-astra` **`5.24×`**、`gpt-6-luna` 仍 **`404`**。结合目录稳于 `46` 款及新增 `Lite/Ultra`，按海外 6 维标尺中立恢复 **`42 / 100`（`2.1★`）** | 量化呈现在 [ai-subscription](https://github.com/jundestiny-bit/ai-subscription) 与 [AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md#111-openkodoopenkododev-避坑观察恢复评分-42--21)，保留完整风险提示 |
+
+---
+
 <a id="review-2026-12-13"></a>
 
 ## 2026-12-13 复核（12/13 窗口推进、6 项待核解除与全网新活动补充）

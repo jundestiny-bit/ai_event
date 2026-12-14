@@ -410,7 +410,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | ⚠️ **避坑** | [**FreeBuff**](#27-freebufffreebuffcom无-zdr--广告画像--人工审查--数据可售卖-58--29) | **58 / 2.9★** | `Freebuff, Inc.`（YC 孵化） | Free `$0` / Starter `$8` | **30 小时/天**免费层；⚠️ **Prompt+击键广告画像、`GitHub` 人工审查、VPN 切训练且数据可授权/出售第三方、人脸锁** |
 | ⚠️ **避坑** | [**DeepAI**](#28-deepaideepaicom数据可售卖训练-ai--code-无-api--不退款-56--28) | **56 / 2.8★** | `Deep AI, Inc.`（美国实体） | Pro `$9.99/月`（年付 75 折） | 免费可碰旗舰；⚠️ **数据可授权第三方训练 AI 与定向广告/出售、`Code` 不含 API、超额计费且不退款** |
 | ⚠️ **避坑** | [**Charm Hyper**](#26-charm-hyperhypercharmland推理基础设施型-37--19改版缩水) | **37 / 1.9★** | `Charmbracelet, Inc.`（美国） | Shred Diet `$10/周` | **10.16 改版同价缩水约 7 倍**（日刷→周刷）、JS 空壳、Shred 存续性存疑 |
-| 🚫 **避坑** | [**OpenKodo**](#111-openkodoopenkododev-避坑硬限额回滚--暗倍率反弹已清空评分) | **— / 🚫 避坑**<br/><sub>(已清空评分·移入避坑专区)</sub> | 未公开实体（疑似华人团队 `@yunna11`） | Lite `$4.99` / Go `$9.9` / Pro `$19.9` / Max `$99` / Ultra `$500` | 🚫 **明确不推荐购买**：`12/07` 硬限额回滚、Go 踢出 GPT+FlashX（`402`）、Pro 砍 `67%–88%`、`Haiku` `4.69×`、24 视频全踢出套餐 |
+| ⚠️ **避坑** | [**OpenKodo**](#111-openkodoopenkododev-避坑观察恢复评分-42--21) | **42 / 2.1★**<br/><sub>(12/14 恢复中立评分)</sub> | 未公开实体（疑似华人团队 `@yunna11`） | Lite `$4.99` / Go `$9.9` / Pro `$19.9` / Max `$99` / Ultra `$500` | ⚖️ **恢复 `42` 分避坑观察**：开源 Flash 系与 `Ember` (`0 micros`) 趋稳，但 **`6.2-astra 10× / 6.3-astra 5.24× / sol 5.88×` 阴阳账单**、`luna 404`、老订户砍额及无实体风险仍在 |
 | ⚫ **停售** | [**Chutes.ai**](#213-chutesaichutesai已停月付订阅--转纯按量与-gpu-按秒-停售) | **— / ⚫ 停售**<br/><sub>(原 75·已停月付订阅)</sub> | `Chutes Global Corp.`（海外实体） | ~~Plus `$10` / Pro `$20`~~ → 纯 PAYG | ⚫ **已取消全部月付订阅制**：官网已转为 *Pay per token*（无订阅/无最低消费）+ GPU 按秒，保留 TEE 隐私按量 |
 ---
 
@@ -878,7 +878,9 @@ flowchart LR
 > 11. **免费日不是全窗口**：Swarms 免费 token 仅 11/27 与 11/30（已结束，per-agent / image / search 另计）；Muapi Wan 3.0 / Prime 11/23 已结束；PoYo `-bf` 仅 nano-banana。
 > 12. **别用旧推理锚点**：Cerebras 已删 Llama 3.1 8B/70B，公开价 GPT OSS 120B $0.35/$0.75、Qwen 3.8 27B $0.99/$1.49；Novita 公开 46 款、无 Llama 8B。
 
-### 11.1 OpenKodo（openkodo.dev）—「🚫 避坑：硬限额回滚 + 暗倍率反弹（已清空评分）」
+### 11.1 OpenKodo（openkodo.dev）—「⚠️ 避坑观察：恢复评分 `42 / 2.1★`（中立定性 + 风险提示）」
+
+> **⚖️ `2026-12-14` 中立恢复评分：`42 / 100`（`2.1★` · `杠杆 20/35 + 透明 2/18 + 稳定 2/13 + 覆盖 8/12 + 生态 7/12 + 合规 3/10`）**：鉴于目录稳于 `46` 款、新增 `Lite/Ultra` 档且开源 Flash 系（周一 `0.98×–1.27×`）及 `muse-ember-1.1`（`0 micros`）趋稳，恢复量化评分；但 `12/14 09:32` 实测 **`6.2-astra 10.00×` / `6.3-astra 5.24×` / `sol 5.88×` 阴阳账单未修**、`gpt-6-luna 404`、老订户 `12/12` 砍额与实体空白风险仍在，继续列于避坑警示区。
 
 `公示复核 2026-12-13；历史接口复核 2026-12-07 01:13` · `数据源：api.openkodo.dev/api/public/plans`（`allowances_enforced: true`、`plan_promo: Max 20% off` 至 `12/31`）
 
