@@ -9,7 +9,7 @@
 [![Models](https://img.shields.io/badge/在售模型-46%20款-16a34a?style=flat-square)](#openkodo-live-snapshot)
 [![Status](https://img.shields.io/badge/推荐状态-🚫%20不推荐购买-dc2626?style=flat-square)](#openkodo-live-snapshot)
 
-[🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./AI_PRICING_MASTER.md#111-openkodoopenkododev-避坑硬限额回滚--暗倍率反弹已清空评分)
+[🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./AI_PRICING_MASTER.md#111-openkodoopenkododev-避坑观察恢复评分-42--21中立定性--风险提示)
 
 ---
 
@@ -223,5 +223,5 @@
 | `subq-savant-1.4` | `0.1000 / 0.5000` | **`0.00×`** *(12/11 10:08 实测)* | **`$0 / $0`** *(标价已改收费)* | ⚠️ `12/11 01:17` 标价已改 **`$0.10/$0.50/$0.01`**，实测暂仍 `used=0`（限 `1,000次/日`） |
 | `deepseek-v4-pro-0813` / `glm-5.3` / `hy4` | `1.32/3.96` · `1.4/4.4` · `0.834/2.501` | *(参考)* | *(Go `$70/$100/$70`)* | Pro `$175 / $250 / $175` |
 
-> 🚫 **明确不推荐购买**（维持画中线暂不评分）；完整 `16` 聊天 + `24` 全 `wallet_only` 视频逐模型明细另见 [ai-subscription/openkodo-models.md](https://github.com/jundestiny-bit/ai-subscription/blob/main/openkodo-models.md)。
+> ⚠️ **12/14 中立恢复量化评分 `42 / 2.1★`（仍列避坑观察）**：目录稳于 `46` 款、开源 Flash 系与 `Ember`（`0 micros`）趋稳，但 `6.2-astra 10×` / `6.3-astra 5.24×` 阴阳账单与无实体风险仍在；完整 `46` 款逐模型明细另见 [ai-subscription/openkodo-models.md](https://github.com/jundestiny-bit/ai-subscription/blob/main/openkodo-models.md)。
 

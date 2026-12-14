@@ -18,7 +18,7 @@
   <rect x="1" y="1" width="1278" height="608" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
 
   <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">Coding Plan 六维综合评分与真实避坑象限看板（2026-12-08 重算版）</text>
-  <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 杠杆(25)+透明(20)+稳定(15)+覆盖(15)+生态(10)+合规(15) · 含实操暗坑扣分 · OpenKodo 清零 / Chutes 停售移出</text>
+  <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 杠杆(25)+透明(20)+稳定(15)+覆盖(15)+生态(10)+合规(15) · 含实操暗坑扣分 · OpenKodo 12/14 恢复 42 分(避坑)</text>
 
   <!-- Legend -->
   <g transform="translate(28, 72)">
@@ -201,8 +201,8 @@
 
   <!-- Row 13: OpenKodo (Cleared / No Score Bar) -->
   <g transform="translate(0, 494)">
-    <text x="166" y="14" fill="#fca5a5" font-size="12" font-weight="700" text-anchor="end">🚫 OpenKodo</text>
-    <text x="180" y="14" fill="#fca5a5" font-size="11.5" font-weight="700">已清空所有评分 · 移入避坑专区（硬限额回滚 + 4.69× 暗倍率）</text>
+    <text x="166" y="14" fill="#fca5a5" font-size="12" font-weight="700" text-anchor="end">⚠️ OpenKodo</text>
+    <text x="180" y="14" fill="#fca5a5" font-size="11.5" font-weight="700">42 · 2.1★ 避坑观察（12/14 中立恢复评分：Flash 稳，但阴阳账单 5×–10× / 无实体）</text>
   </g>
 
   <!-- Row 14: Chutes.ai (Discontinued Subscriptions) -->
