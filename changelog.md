@@ -4,8 +4,8 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--13-2563eb?style=flat-square)](./changelog.md#review-2026-12-13)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F13%20晚间补核-16a34a?style=flat-square)](#review-2026-12-13)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--14-2563eb?style=flat-square)](./changelog.md#review-2026-12-14)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F14%20午后补核-16a34a?style=flat-square)](#review-2026-12-14)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -20,11 +20,18 @@
 
 <a id="review-2026-12-14"></a>
 
-## 2026-12-14 复核（OpenKodo 中立恢复评分 `42 / 2.1★` + 周一实测）
+## 2026-12-14 复核（OpenKodo 中立恢复评分 `42 / 2.1★` + 周一实测 + 13:54 北京时间补核）
 
 | 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
 | :---: | :--- | :--- | :--- |
-| ⚠️ | **OpenKodo（恢复 `42 / 2.1★` · 避坑观察）** | `12/14 09:32` 周一实测：`DS Flash` 恢复非谷时 `0.98×`、`hy4-flash` `1.00×`、`glm-5.3-flash` `1.27×`、`muse-ember-1.1` 仍 `0 micros`；但 `gpt-6.2-astra` 仍 **`10.00×`**、`gpt-6.3-astra` **`5.24×`**、`gpt-6-luna` 仍 **`404`**。结合目录稳于 `46` 款及新增 `Lite/Ultra`，按海外 6 维标尺中立恢复 **`42 / 100`（`2.1★`）** | 量化呈现在 [ai-subscription](https://github.com/jundestiny-bit/ai-subscription) 与 [AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md#111-openkodoopenkododev-避坑观察恢复评分-42--21)，保留完整风险提示 |
+| ⚠️ | **OpenKodo（恢复 `42 / 2.1★` · 避坑观察）** | `12/14 09:32` 周一实测：`DS Flash` 恢复非谷时 `0.98×`、`hy4-flash` `1.00×`、`glm-5.3-flash` `1.27×`、`muse-ember-1.1` 仍 `0 micros`；但 `gpt-6.2-astra` 仍 **`10.00×`**、`gpt-6.3-astra` **`5.24×`**、`gpt-6-luna` 仍 **`404`**。结合目录稳于 `46` 款及新增 `Lite/Ultra`，按海外 6 维标尺中立恢复 **`42 / 100`（`2.1★`）** | 量化呈现在 [ai-subscription](https://github.com/jundestiny-bit/ai-subscription) 与 [AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md#openkodo-review)，保留完整风险提示 |
+| 🆕 | **OpenDesign 年末活动** | [Go 活动与 FAQ](https://go.open-design.ai/#faq)：Pro / Max 首年 `$720 / $1,200`，续费 `$1,200 / $2,400`；Ultra 三档促销月付 `$300 / $450 / $600`，首年年付折合每月 `$200 / $300 / $400` | 年费一次扣；10 款指定模型限时不限量，只有最高档年付 365 天，Claude / GPT 仅折扣 |
+| ✅ | **CodingPass 退款** | [官方条款](https://codingpass.ai/refund-policy)：每笔订阅付款后 14 天内申请且用量 ≤ 该笔覆盖首月额度的 5% | 年付不按全年额度算；重置卡、团队额外用量除外 |
+| 🔍 | **Groq 免费层 · 更正 12/13 记录** | 三款文本模型[官方表](https://console.groq.com/docs/rate-limits)仍列 `30 RPM / 1K RPD`；[收件人转述](https://note.com/zeroyen_ai_lab/n/nf81f8fd74194?hl=en)称 `12/14` 调整为 `10 RPM / 100 RPD`，未说明 token 上限 | 重新列为待核 #20；以组织 Limits 为准，不能拼接为已生效的四项上限 |
+| 🟡 | **腾讯云个人 Token Plan** | `12/15 12:00` 北京时间，[积分折扣](https://cloud.tencent.com/document/product/1823/140042)与[高峰时段](https://cloud.tencent.com/document/product/1823/133811)同时结束；托管 1017 在 §五示例中为 `3,745.2 → 6,242 → 12,484` 积分 / 十亿 tokens | 中午先转常规空闲价，14:00 进入常规高峰。非现金价格，不适用于原厂直供 |
+| ✅ | **火山方舟个人版** | `kimi-k2.8-preview` 列为长期：[Coding Plan](https://console.volcengine.com/ark/region%3Acn-beijing/docs/coding-plan-personal-model-discount) 可用量等效 6 折，[Agent Plan](https://docs.volcengine.com/docs/ark/agent-plan-personal-model-discount?lang=zh) 系数 `4.8` | 不把模型抵扣写成订阅降价；另补 Flash 与 Economy 的口径差异 |
+| 🟡 | **Gemini Developer API / SubQ** | [Argon 转 Carbon](https://aistudio.google.com/docs/whats-new-gemini-4-carbon#migrate-from-gemini-4-argon)同价但不支持显式缓存；[SubQ 直连](https://subq.ai/)标注免费日期 `12/13` 已过，[模型表](https://docs.subq.ai/using-the-api/models/#subq-savant-14)仍标 Free | Gemini 迁移前排查显式缓存引用；SubQ 期后收费或延期均待核 |
+| ✅ | **OpenKodo 并发与状态页** | [Ember 1.1 单并发](https://x.com/OpenKodo/status/2132175400457617774)；[状态页](https://openkodo.ai/status)展示分档性能中位数，详见[附录 A](./openkodo-models.md) | 不据速度反馈推断 Hy4 Flash 已解除限流，保留上午评分与实测 |
 
 ---
 
@@ -44,7 +51,7 @@
 | 🆕 | **DeepSeek V4.1 Flash 免费入口** | [Zro](https://zro.moonmath.ai/pricing) 有免费日额度，数值未公开；[dl.new](https://dl.new/pricing) 标约 `10M/周`（假设 95.5% 缓存），[条款](https://dl.new/terms)另列一次性试用 | Zro 免费请求可留存，dl.new 以账户重置规则为准；不纳入评分 |
 | 🟡 | **Gemini 4 Developer API** | [2027/01/12 隐式缓存新规](https://aistudio.google.com/docs/caching#gemini-4-caching-pricing-changes)：新写入的合格输入总价 `1.25×`，命中仍 `0.05×`，默认最短 5 分钟 | 单次请求可关闭新写入；不把所有未命中都当成写入，Batch 暂不变 |
 | ⚫ | **12/13 已过时刻窗口** | **Qoder 国际版 M4 每日免费**（`12/13 00:00` 北京止；`0.16×` 为活动期超额价，期后待核）、**CommandCode `subq-savant-1.4:free`**（`12/13 08:00` 北京止）、**EvoLink Seed Audio 1.5 4.7 折**（`12/13 13:00` 北京止）按期结束；**SubQ Savant 1.4 直连**标免费至 `12/13`（时刻/时区未公布，标 `🔴 今日截止`） | 勿再按 0 费率/4.7 折预算；`muse-ember-1.1:free` 仍至 `12/15` |
-| 🟡 | **Groq 免费层收紧（12/14 生效）** | `12/14` 起免费层由 1,000 RPD 降至 **10 RPM / 100 RPD / 8K TPM / 200K TPD**（Whisper 100 RPD / 30 min·h / 2 h·d）；按量价 `gpt-oss-20b` `$0.075/$0.30`、`120b` `$0.15/$0.60`、`qwen3.8-27b` `$0.80/$4.00` | 解除待核 #20；免费开发测试需控制并发与日调用量 |
+| 🟡 | **Groq 免费层收紧（12/14 生效）** | `12/14` 起免费层由 1,000 RPD 降至 **10 RPM / 100 RPD / 8K TPM / 200K TPD**（Whisper 100 RPD / 30 min·h / 2 h·d）；按量价 `gpt-oss-20b` `$0.075/$0.30`、`120b` `$0.15/$0.60`、`qwen3.8-27b` `$0.80/$4.00` | 解除待核 #20；免费开发测试需控制并发与日调用量。**此项已由 [12/14 复核](#review-2026-12-14)更正，非已确认的统一限额** |
 | ✅ | **第十二章待核解除（#11/#13/#15/#17/#18/#21）** | **智谱 GLM-5.4** 国内 API 确认 `¥8 / ¥28 / ¥2`（输入/输出/缓存，1M 上下文）；**Grok X Subscription** 确认 5 档（Free `$0`/Plus `$8`/Premium `$30`/Super `$100`/Ultra `$200`）；**Together** 旧赠额结束最低预付 `$5`；**OpenCode Go Argon** 月上限 `$15/$60`；**CommandCode MOAT** `$10/月·$60/年`；**OVHcloud Batch** 确认 Base 价 5 折（无 SLA） | 共解除 6 项 + 1 项部分解除，仅剩 GlobalGPT（#19）与 Rev AI（#21 局部）等 |
 | 🆕 | **Anthropic Claude Security 企业促销** | 符合条件的 Claude Enterprise 组织（含 AWS Marketplace）启用后连续 2 个月每月最高 **$25,000**（总计最高 **$50,000**）免费用量额度，**至 `2026-12-31 UTC`** 结束（未用完不结转） | 仅限连续代码扫描，不覆盖普通 Claude 对话、Claude Code 或常规 API |
 | 🆕 | **Google AI 学生 12 月免费 & AI Studio 额度** | 高校学生（18+，SheerID + 个人 `@gmail.com`）美国可领 **1 年免费 AI Pro**、海外 140+ 市场领 **1 年免费 AI Plus**（申领至 `12/31`，到期自动续订）；AI Pro / Ultra 可在 AI Studio 绑定项目月领 Cloud / Gemini API 额度（Pro 约 `$10/月`、Ultra 最高 `$40–$100/月`） | 需注意自动续费节点；开发者可通过 AI Studio 账单绑定激活月度额度 |

@@ -7,15 +7,20 @@
 [![Snapshot](https://img.shields.io/badge/快照日期-2026--12--11-2563eb?style=flat-square)](./openkodo-models.md)
 [![API Updated](https://img.shields.io/badge/接口更新-2026--12--11%2010%3A08-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
 [![Models](https://img.shields.io/badge/在售模型-46%20款-16a34a?style=flat-square)](#openkodo-live-snapshot)
-[![Status](https://img.shields.io/badge/推荐状态-🚫%20不推荐购买-dc2626?style=flat-square)](#openkodo-live-snapshot)
+[![Status](https://img.shields.io/badge/推荐状态-⚠️%2042%20避坑观察-dc2626?style=flat-square)](#openkodo-live-snapshot)
 
-[🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./AI_PRICING_MASTER.md#111-openkodoopenkododev-避坑观察恢复评分-42--21中立定性--风险提示)
+[🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./AI_PRICING_MASTER.md#openkodo-review)
 
 ---
 
 **本页目录**：[1. 聊天模型（19）](#1-聊天模型19-款1201-接口历史快照) · [2. 图像模型（0→3）](#2-图像模型0-款1201-已全部下架) · [3. 视频模型（18）](#3-视频模型18-款1201-接口历史快照) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示) · [12/07–12/11 实测快照](#openkodo-live-snapshot)
 
 </div>
+
+> [!NOTE]
+> **2026-12-14 并发与状态页补核**
+> - [官方回复](https://x.com/OpenKodo/status/2132175400457617774)确认 `muse-ember-1.1` 限单并发。批量任务应串行，未说明按账号还是 Key 限制；单并发不代表免费期或扣费方式改变。
+> - [官方状态页](https://openkodo.ai/status)按推理档展示近期请求首 token 延迟与首 token 后生成速度的中位数。[Hy4 Flash 流量说明](https://x.com/OpenKodo/status/2132307632543375688)中的 `约 2,000 → 6,000+ RPM` 是全站流量，不是个人上限；[后续提速回复](https://x.com/OpenKodo/status/2132351770487878019)不能证明所有账户的 `429` 已解除。
 
 > [!IMPORTANT]
 > **2026-12-13 晚间补核（公示与历史账单分列）**
