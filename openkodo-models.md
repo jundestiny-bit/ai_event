@@ -6,7 +6,7 @@
 
 [![Snapshot](https://img.shields.io/badge/快照日期-2026--12--11-2563eb?style=flat-square)](./openkodo-models.md)
 [![API Updated](https://img.shields.io/badge/接口更新-2026--12--11%2010%3A08-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
-[![Models](https://img.shields.io/badge/在售模型-46%20款-16a34a?style=flat-square)](#openkodo-live-snapshot)
+[![Models](https://img.shields.io/badge/公开目录-39%20款-16a34a?style=flat-square)](#openkodo-catalog-2026-12-15)
 [![Status](https://img.shields.io/badge/推荐状态-⚠️%2042%20避坑观察-dc2626?style=flat-square)](#openkodo-live-snapshot)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./AI_PRICING_MASTER.md#openkodo-review)
@@ -16,6 +16,14 @@
 **本页目录**：[1. 聊天模型（19）](#1-聊天模型19-款1201-接口历史快照) · [2. 图像模型（0→3）](#2-图像模型0-款1201-已全部下架) · [3. 视频模型（18）](#3-视频模型18-款1201-接口历史快照) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示) · [12/07–12/11 实测快照](#openkodo-live-snapshot)
 
 </div>
+
+<a id="openkodo-catalog-2026-12-15"></a>
+
+> [!IMPORTANT]
+> **2026-12-15 公开目录与套餐复核（北京时间）**
+> - [模型目录](https://openkodo.ai/models) **39 款**（12 聊天 + 3 图像 + 24 视频），较 12/13 网页多出 `deepseek-v4.1-flash-1214`；与 1017 分列，每百万输入 / 输出均为常规 **$0.15 / $0.60**、峰时 **$0.30 / $1.20**。不是套餐接口的模型总数；页首接口日期及下方实测原样保留。
+> - **1214**：[02:18 仅限钱包](https://x.com/OpenKodo/status/2132540763829657913) → [09:00 官宣全套餐](https://x.com/OpenKodo/status/2132642004568051967)。Lite / Go / Pro 月费 **$4.99 / $9.90 / $19.90**，仅用该模型的月等值上限 **$40 / $100 / $250**。[混用按比例分摊](https://openkodo.ai/docs/billing)，不能与其他模型相加。定价页单模型表本次仍只见 1017 与 Eco，未实测 1214 扣费。
+> - **[Max / Ultra 计划停售](https://x.com/OpenKodo/status/2132486061305831505)**：官方称现有订户不受影响，部分模型暂不可用。[定价页](https://openkodo.ai/pricing)说明仍提两档，但购买卡仅见 Lite / Go / Pro。停售生效时间、老客续费、Astra 锁价办理和两档 1214 额度待核。
 
 > [!NOTE]
 > **2026-12-14 并发与状态页补核**
