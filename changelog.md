@@ -4,8 +4,8 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--14-2563eb?style=flat-square)](./changelog.md#review-2026-12-14)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F14%20午后补核-16a34a?style=flat-square)](#review-2026-12-14)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--15-2563eb?style=flat-square)](./changelog.md#review-2026-12-15)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F15%20上午补核-16a34a?style=flat-square)](#review-2026-12-15)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -15,6 +15,23 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="review-2026-12-15"></a>
+
+## 2026-12-15 复核（10:07 北京时间起 · Flash 1214 迁移、Groq 限流与用量窗口）
+
+| 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| 🆕 | **OpenKodo** | [早间仅钱包](https://x.com/OpenKodo/status/2132540763829657913) → [09:00 更新](https://x.com/OpenKodo/status/2132642004568051967)：1214 已开放套餐，Lite / Go / Pro 单模型月等值 **$40 / $100 / $250**；[公开目录](https://openkodo.ai/models) 39 款 | 混用共享，不是赠金。[Max / Ultra 计划停售](https://x.com/OpenKodo/status/2132486061305831505)，现有订户据称不受影响；两档 1214 额度及实际扣费待核，不调整评分 |
+| ✅ | **DeepSeek / OpenCode** | [官方 API](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update) 同名同价升级 1214。[Go 普通版](https://models.opencode.ai/providers/opencode-go/) 和 [Console Fast](https://models.opencode.ai/providers/opencode/) 指向 1214，后者每百万输入 / 缓存读 / 输出 **$0.60 / $0.012 / $2.40** | 基础 Go 月等值 $100；Console 普通、Free、Ultra Fast 仍标 1017 |
+| 🆕 | **OpenDesign** | [额度规则](https://open-design.ai/model-credits/)确认 1214 标准版按 **0.5×**，含在符合条件的年末限时不限量活动中 | Eco **0.27×** 不等于已升级；[API 2 折](https://go.open-design.ai/models/deepseek-v4-1-flash-1214/)单列，实扣待核 |
+| ✅ | **腾讯云 / 千帆** | [TokenHub 原厂直供](https://cloud.tencent.com/document/product/1823/130051)已列 1214，托管 1017 另列；[千帆](https://cloud.baidu.com/doc/qianfan/s/Kmh4stnjp)公布 1214 文本生成 API V2 | 不将腾讯云托管 1017 的 3 折套到原厂；不推定千帆订阅同步 |
+| ⏰ | **Cloudflare / Vercel** | [Workers AI](https://developers.cloudflare.com/changelog/post/2026-12-14-deepseek-v4.1-flash-1214-workers-ai/) 1214 同价，默认 20 / 50 RPM；12/28 起旧 1017 ID 自动转 1214 | Workers Paid / 预付网关点数；[Vercel 1214](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1214) 不适用免费点数 |
+| ✅ | **Groq 免费层 · 解除 #20** | [官方表](https://console.groq.com/docs/rate-limits)已改：GPT OSS 20B / 120B、Qwen3.8 27B 各 **10 RPM / 100 RPD**，仍为 8K TPM / 200K TPD；Whisper Large v3 / Turbo 各 10 RPM / 100 RPD | 音频各 **30 分钟/小时、2 小时/日**；实际以组织 Limits 为准 |
+| 🧾 | **OpenAI** | [共享额度](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)自 12/14 分批推出：Plus / Business Standard 同时看 5 小时与周限，Pro / Business Premium 只看周限 | Instant 纯文字和 Dot 自行处理不扣此池，另行启动的 ChatGPT / Codex 任务计入 |
+| ⏰ | **Meta** | [直连限免与切换](https://dev.meta.ai/docs/pricing-rate-limits.md)：Ember 1.1 限免期 150 RPM / 3M TPM，至北京 12/16 15:59；北京 12/17 00:00 起 Spark 1.3 / 1.2 Contributor 按量 ID 停用 | Model API 与 Muse Code 按量须手动换标准 ID，费用不同；Muse Code 订阅不受此次停用影响 |
 
 ---
 
