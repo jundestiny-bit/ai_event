@@ -920,7 +920,7 @@ flowchart LR
 
 `套餐与目录复核 2026-12-15；并发与状态页补核 2026-12-14；公示复核 2026-12-13；历史接口复核 2026-12-07 01:13` · `历史数据源：api.openkodo.dev/api/public/plans`（`allowances_enforced: true`、`plan_promo: Max 20% off` 至 `12/31`）
 
-- **[12/15 套餐公告](https://x.com/OpenKodo/status/2132642004568051967)**：Flash 1214 从仅钱包改为全套餐可用；仅列出 Lite / Go / Pro 各 **$40 / $100 / $250** 月官价等值上限，混用共享。[公开目录](https://openkodo.ai/models)列 39 款，1017 与 1214 并列。具体扣费与老套餐上限未实测。
+- **[12/15 套餐公告](https://x.com/OpenKodo/status/2132642004568051967)**：Flash 1214 从仅钱包改为全套餐可用；仅列出 Lite / Go / Pro 各 **$40 / $100 / $250** 月官价等值上限，混用共享。较早[公开目录](https://openkodo.ai/models)快照为 39 款，1017 与 1214 并列。另见[10:35 套餐接口与实测快照](./openkodo-models.md#openkodo-live-snapshot)：接口 47 款，单次样本 1214 非谷时 `0.98×`、Astra 6.3 `10.00×`，不外推到其他账户。
 - **[Max 与 Ultra 计划停售](https://x.com/OpenKodo/status/2132486061305831505)**：官方称现有订户不受影响，部分模型暂不可用；[定价页](https://openkodo.ai/pricing)本次仅见 Lite / Go / Pro 购买卡。下列 Ultra 和 Astra 锁价为此前公示，不代表仍可新购、升档或续费锁价。
 - **[状态页](https://openkodo.ai/status)与限流**：按推理档展示首 token 延迟和首 token 后生成速度的中位数，不是单模型保底速度或个人 RPM。[Ember 1.1 单并发](https://x.com/OpenKodo/status/2132175400457617774)应串行调用；Hy4 Flash 的速度反馈和账户限额分开看，见[附录 A](./openkodo-models.md)。
 - **[Ultra 上线（历史）](https://x.com/OpenKodo/status/2132033814168023445)**：[12/13 定价页](https://openkodo.ai/pricing)列 **$500/月**（税前），500 并发、250 个 API Key，5 小时 / 7 天窗口为 32% / 50%。月池最高 **$6,250 官价等值**，并非每款模型都有 Max 的 5 倍；单模型上限与混用规则见[附录 A](./openkodo-models.md)。

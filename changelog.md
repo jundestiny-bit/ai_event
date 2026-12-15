@@ -20,11 +20,12 @@
 
 <a id="review-2026-12-15"></a>
 
-## 2026-12-15 复核（10:07 北京时间起 · Flash 1214 迁移、Groq 限流与用量窗口）
+## 2026-12-15 复核（Flash 1214 迁移、Groq 限流与用量窗口）
 
 | 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
 | :---: | :--- | :--- | :--- |
-| 🆕 | **OpenKodo** | [早间仅钱包](https://x.com/OpenKodo/status/2132540763829657913) → [09:00 更新](https://x.com/OpenKodo/status/2132642004568051967)：1214 已开放套餐，Lite / Go / Pro 单模型月等值 **$40 / $100 / $250**；[公开目录](https://openkodo.ai/models) 39 款 | 混用共享，不是赠金。[Max / Ultra 计划停售](https://x.com/OpenKodo/status/2132486061305831505)，现有订户据称不受影响；两档 1214 额度及实际扣费待核，不调整评分 |
+| 🆕 | **OpenKodo** | [早间仅钱包](https://x.com/OpenKodo/status/2132540763829657913) → [09:00 更新](https://x.com/OpenKodo/status/2132642004568051967)：1214 已开放套餐，Lite / Go / Pro 单模型月等值 **$40 / $100 / $250**；较早的[公开目录](https://openkodo.ai/models)快照为 39 款 | 混用共享，不是赠金。[Max / Ultra 计划停售](https://x.com/OpenKodo/status/2132486061305831505)，现有订户据称不受影响；两档续订规则及跨账户适用性待核，不调整评分 |
+| ⚠️ | **OpenKodo（`46 → 47` 款 · 维持 `42 / 2.1★`）** | `12/15 10:35` 实测：① **`08:52` 新上 `deepseek-v4.1-flash-1214`**（`$0.30 / $1.20`，谷时 `$0.15/$0.60`，实测非谷时 `0.98×`）；② **`gpt-6.3-astra` 从 `5.24×` 翻倍涨回 `10.00×`**（等效 `$80/$400`）；③ **`plan_promo`（原 Max 20% off）接口变为 `None`** | 同步两仓 [openkodo-models.md](./openkodo-models.md)，维持 `42 / 2.1★` 避坑观察 |
 | ✅ | **DeepSeek / OpenCode** | [官方 API](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update) 同名同价升级 1214。[Go 普通版](https://models.opencode.ai/providers/opencode-go/) 和 [Console Fast](https://models.opencode.ai/providers/opencode/) 指向 1214，后者每百万输入 / 缓存读 / 输出 **$0.60 / $0.012 / $2.40** | 基础 Go 月等值 $100；Console 普通、Free、Ultra Fast 仍标 1017 |
 | 🆕 | **OpenDesign** | [额度规则](https://open-design.ai/model-credits/)确认 1214 标准版按 **0.5×**，含在符合条件的年末限时不限量活动中 | Eco **0.27×** 不等于已升级；[API 2 折](https://go.open-design.ai/models/deepseek-v4-1-flash-1214/)单列，实扣待核 |
 | ✅ | **腾讯云 / 千帆** | [TokenHub 原厂直供](https://cloud.tencent.com/document/product/1823/130051)已列 1214，托管 1017 另列；[千帆](https://cloud.baidu.com/doc/qianfan/s/Kmh4stnjp)公布 1214 文本生成 API V2 | 不将腾讯云托管 1017 的 3 折套到原厂；不推定千帆订阅同步 |
