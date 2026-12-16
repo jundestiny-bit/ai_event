@@ -4,8 +4,8 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--15-2563eb?style=flat-square)](./changelog.md#review-2026-12-15)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F15%20上午补核-16a34a?style=flat-square)](#review-2026-12-15)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--16-2563eb?style=flat-square)](./changelog.md#review-2026-12-16)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F16%20上午补核-16a34a?style=flat-square)](#review-2026-12-16)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -15,6 +15,24 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="review-2026-12-16"></a>
+
+## 2026-12-16 上午复核（Flash 1214 路由、套餐窗口与限免）
+
+| 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
+| :---: | :--- | :--- | :--- |
+| ⚠️ | **OpenKodo** | [套餐新规](https://openkodo.ai/announcements/plan-upgrade-2026-12)：Lite / Go / Pro 月上限 $60 / $120 / $250；Go 的 5h / 7d 上限 $25 / $50 → **$20 / $30**。Max / Ultra 停新购，老客可续费，含到期后 7 天宽限 | 前三档旧订户可提前整体切换，否则下次月度重置生效。[10:12 公开接口](./openkodo-models.md#openkodo-catalog-2026-12-16) 47 → 46 款，Ember 1.1 已标仅钱包，实扣待核 |
+| 🆕 | **OpenCode Go** | [展示页](https://opencode.ai/console/go) 30 → 31 款；[接口](https://opencode.ai/inference/go/v1/models)另列 Flash 1214 Fast。普通 / Fast 月等值：Go **$100 / $20**，Plus **$200 / $80**，Teams 每人 **$105 / $25** | Fast 同时段单价为普通版 2 倍。相同用量下，三档消耗的共享额度占比分别约为普通版的 10 / 5 / 8.4 倍 |
+| ✅ | **OpenCode Console** | [映射](https://models.opencode.ai/providers/opencode/)和[价目](https://opencode.ai/docs/console/models/#pricing)已列 1214 普通、Fast、Ultra Fast 与 Free | 普通 4 折，Free 仅限客户端；按量路由不与 Go 叠加。Ember / SubQ 仍标限地区、限时，另有每日请求上限 |
+| ✅ | **OpenDesign** | [计费说明](https://open-design.ai/help/billing/#when-do-credit-limits-reset)明确 Go 标准 Flash **$10 / 5h、$30 / 7d**，Eco **$18 / 5h、$55 / 7d** | $220 取 Eco 上限；Plus、Pro、Max 在 Coding Plan 耗尽后自动使用剩余旗舰额度。[年末活动](https://open-design.ai/model-credits/)补续订资格、旗舰折扣与 API 充值赠额 |
+| ⏰ | **腾讯云** | [个人版活动](https://cloud.tencent.com/document/product/1823/140042)托管 1017 的 3 折改至 **12/16 12:00**；托管 1214 的 3 折与 Kimi K2.8 Preview 的 8 折至 **12/31 12:00**（北京） | [峰谷表](https://cloud.tencent.com/document/product/1823/133811)分列两版托管与原厂直供；原厂直供无此 3 折。原 12/15 切换示例不再适用 |
+| 🆕 | **阿里云百炼** | [Token Plan 个人及团队版](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)均已上架独立 1214，限时 22:00–次日 08:00 五折 | [个人版](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview) Lite / Essential 新客价 ¥19.5 / ¥39.5 至北京 2027/01/01 00:00，关联账号均须未购过个人版 |
+| ⏰ | **CommandCode** | [活动表](https://commandcode.ai/docs/resources/pricing-limits)：SubQ 1,000 次/日，至北京 12/17 16:00；Crux Alpha 500 次/日，至北京 12/22 08:00。Ember 原限免日期已过 | [Go 不含 Provider API](https://commandcode.ai/docs/provider#errors)，额外点数也不解锁。[1214 卡片](https://commandcode.ai/models/deepseek-v4-1-flash-1214)显示的仍是无版本后缀 ID |
+| 🆕 | **ClinePass** | [官方说明](https://docs.cline.bot/getting-started/clinepass)列 $9.99/月，支持 IDE、CLI 和外部 API，限额按滚动 5 小时、自然周、自然月计算 | 与免费客户端、按量和 BYOK 分开，未公布固定美元额度，1017 和无版本 ID 并列，不推定已切 1214 |
+| ✅ | **Flash 1214 按量 API** | 每百万输入 / 缓存读 / 输出：[Together](https://www.together.ai/pricing) $0.24 / $0.0048 / $0.96；[Fireworks](https://fireworks.ai/models/deepseek-ai/deepseek-v4p1-flash-1214) $0.15 / $0.003 / $0.60；[Modal](https://modal.com/library/deepseek/deepseek-v4-1-flash-1214) $0.25 / $0.005 / $1，[Fast](https://modal.com/library/deepseek/deepseek-v4-1-flash-1214-fast) 翻倍 | [Perplexity](https://docs.perplexity.ai/docs/orchestrator/models)独立 1214 收 $0.30 / $0.006 / $1.20，不能套用旧 ID 限免。均为公布价格，非实扣 |
 
 ---
 

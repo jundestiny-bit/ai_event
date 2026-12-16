@@ -4,23 +4,40 @@
 
 **OpenKodo 接口历史价格快照与当前目录差异记录**
 
-[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--15-2563eb?style=flat-square)](./openkodo-models.md)
-[![API Updated](https://img.shields.io/badge/接口更新-2026--12--15%2010%3A35-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
-[![Models](https://img.shields.io/badge/在售模型-47%20款-16a34a?style=flat-square)](#openkodo-live-snapshot)
+[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--16-2563eb?style=flat-square)](./openkodo-models.md)
+[![API Updated](https://img.shields.io/badge/接口复核-2026--12--16%2010%3A12-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
+[![Models](https://img.shields.io/badge/接口模型-46%20款-16a34a?style=flat-square)](#openkodo-catalog-2026-12-16)
 [![Status](https://img.shields.io/badge/推荐状态-⚠️%2042%20避坑观察-dc2626?style=flat-square)](#openkodo-live-snapshot)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./AI_PRICING_MASTER.md#openkodo-review)
 
 ---
 
-**本页目录**：[1. 聊天模型（19）](#1-聊天模型19-款1201-接口历史快照) · [2. 图像模型（0→3）](#2-图像模型0-款1201-已全部下架) · [3. 视频模型（18）](#3-视频模型18-款1201-接口历史快照) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示) · [12/07–12/15 实测快照](#openkodo-live-snapshot)
+**本页目录**：[1. 聊天模型（19）](#1-聊天模型19-款1201-接口历史快照) · [2. 图像模型（0→3）](#2-图像模型0-款1201-已全部下架) · [3. 视频模型（18）](#3-视频模型18-款1201-接口历史快照) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示) · [12/16 套餐新规](#openkodo-catalog-2026-12-16) · [12/07–12/15 实测快照](#openkodo-live-snapshot)
 
 </div>
+
+<a id="openkodo-catalog-2026-12-16"></a>
+
+> [!IMPORTANT]
+> **2026-12-16 10:12 套餐与目录复核（北京时间）**
+> - [公开接口](https://api.openkodo.dev/api/public/plans)列 **46 款**（19 聊天 + 3 图像 + 24 视频），较 12/15 少 1 款；[官方公告](https://openkodo.ai/announcements/plan-upgrade-2026-12)确认 GLM-5.3 FlashX 退役。下表按新规列示，美元额度按模型官价折算，混用共享，不是现金。
+> - **Ember 1.1**：公告称限免结束后转 1:1 钱包。接口已标 `wallet_only: true`、`usage_promo: null`，三档均未列内含额度。每百万输入 / 缓存读 / 输出列价 **$0.07 / $0.002 / $0.35**。本次未发起推理，不能由字段更新时间推断准确切换时刻或实扣。
+
+| 套餐 | 月费 | 月上限（旧 → 新） | 5 小时 | 7 天 | 并发 | API Key |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Lite | $4.99 | $40 → $60 | $10 | $20 → $15 | 5 | 1 → 5 |
+| Go | $9.90 | $100 → $120 | $25 → $20 | $50 → $30 | 20 → 15 | 3 → 10 |
+| Pro | $19.90 | $250 | $50 → $40 | $100 → $60 | 40 → 30 | 20 |
+
+- **单模型上限**：1017 或 1214 均可单独用满各档月上限。Go / Pro 的 Flash Eco 降至 $20 / $40，MiniMax M4 升至 $40 / $80。Pro 的 GPT-6.3 / 6.2 Astra 各 $45，不能相加或外推到 Go。
+- **[切换与续费](https://openkodo.ai/announcements/plan-upgrade-2026-12)**：老 Lite / Go / Pro 不操作则本期沿用旧规，下次月度重置（含年付）自动切换。也可立即整体切换，收紧的限制同步生效。Max / Ultra 停止公开新购，现有有效订户保留正常续费和到期后 7 天续费宽限期；不代表首发锁价延续。
+- **[1:1 钱包](https://openkodo.ai/docs/billing)**：充值费 0%，余额不过期，60 并发、20 个 Key，无 5 小时 / 7 天窗口。可启用超限转钱包，图像、视频仅扣钱包。以下按日期保留旧版公示与实测。
 
 <a id="openkodo-catalog-2026-12-15"></a>
 
 > [!IMPORTANT]
-> **2026-12-15 公开目录与套餐复核（北京时间）**
+> **2026-12-15 公开目录与套餐复核（历史快照，北京时间）**
 > - [模型目录](https://openkodo.ai/models) 较早网页快照为 **39 款**（12 聊天 + 3 图像 + 24 视频），较 12/13 网页多出 `deepseek-v4.1-flash-1214`；与 1017 分列，每百万输入 / 输出均为常规 **$0.15 / $0.60**、峰时 **$0.30 / $1.20**。与下方 10:35 套餐接口快照的 47 款覆盖范围不同。
 > - **1214**：[02:18 仅限钱包](https://x.com/OpenKodo/status/2132540763829657913) → [09:00 官宣全套餐](https://x.com/OpenKodo/status/2132642004568051967)。Lite / Go / Pro 月费 **$4.99 / $9.90 / $19.90**，仅用该模型的月等值上限 **$40 / $100 / $250**。[混用按比例分摊](https://openkodo.ai/docs/billing)，不能与其他模型相加。较早定价页单模型表仅见 1017 与 Eco；后续接口及单账户实测见[下方快照](#openkodo-live-snapshot)。
 > - **[Max / Ultra 计划停售](https://x.com/OpenKodo/status/2132486061305831505)**：官方称现有订户不受影响，部分模型暂不可用。[定价页](https://openkodo.ai/pricing)说明仍提两档，但购买卡仅见 Lite / Go / Pro。停售生效时间、老客续费、Astra 锁价办理及两档 1214 额度的跨账户适用性待核。
@@ -187,8 +204,8 @@
 > **巡检边界（2026-12-03）**
 > - **快捷巡检**：定时巡检直接拉取 `api.openkodo.dev/api/public/plans`，比对 `plans[].updated_at`、`models[].updated_at` 与 `models[].code` 集合即可。
 
-> - **当前时间戳**：`12/06 09:53` API 中 Go `updated_at = 2026-12-03T08:46:03Z`、Pro `2026-12-03T07:23:50Z`（`max_api_keys=20`）、Max `2026-12-03T10:27:25Z`（`coming_soon: true`），最新模型更新 **`2026-12-05T09:04:25Z`**；`12/01` 历史表基准为 `2026-12-01T23:15:44Z`。
-> - **计划档位**：Go `$9.9/月`（`$99/年`，pool `$100`，5h `$25`，周 `$50`，**20 并发**，70k req/5h，3 Key）；Pro `$19.9/月`（`$199/年`，pool `$250`，5h `$50`，周 `$100`，**40 并发**，140k req/5h，**20 Key**）；Max `$99/月`（`$990/年`，pool `$1,250`，**100 并发**，`coming_soon`）。
+> - **12/06 历史时间戳**：`12/06 09:53` API 中 Go `updated_at = 2026-12-03T08:46:03Z`、Pro `2026-12-03T07:23:50Z`（`max_api_keys=20`）、Max `2026-12-03T10:27:25Z`（`coming_soon: true`），最新模型更新 **`2026-12-05T09:04:25Z`**；`12/01` 历史表基准为 `2026-12-01T23:15:44Z`。
+> - **12/06 历史档位**：Go `$9.9/月`（`$99/年`，pool `$100`，5h `$25`，周 `$50`，**20 并发**，70k req/5h，3 Key）；Pro `$19.9/月`（`$199/年`，pool `$250`，5h `$50`，周 `$100`，**40 并发**，140k req/5h，**20 Key**）；Max `$99/月`（`$990/年`，pool `$1,250`，**100 并发**，`coming_soon`）。
 
 <details>
 <summary><b>🗂️ 展开查看：11/26–12/02 历史下架与调价记录（含残留在 0 用量列表中的旧模型）</b></summary>
@@ -209,7 +226,7 @@
 
 > **`2026-12-11 10:08` 价格与实测复核**：① **`subq-savant-1.4`** 接口标价已从 `0/0/0` 改为 **`$0.10 / $0.50 / $0.01`**（实测 `123 tokens` 暂仍 `used=0`）；② **`gpt-6-luna`** 从 `404` 恢复可用，实测 `4,392` 入（`4,224` 缓存）+ `9` 出，理论 `63.54 μ$` 实扣 **`315 μ$`（`4.96×` 暗倍率）**；③ **`muse-ember-1.1`** 实测仍 `0 micros`。
 
-> **官方生效口径（不覆盖实测快照）**：据 [12 月计费条款](https://openkodo.ai/docs/billing#changes-in-december-2026)，视频自 **12/06** 起所有账户仅扣钱包余额；图像改扣钱包，以及 DeepSeek V4 Pro、GLM-5.3 FlashX、GPT / Claude 旗舰的月上限下调，对老订户在 **12/12（含）以后第一次续费**时才生效。条款未给具体时刻或时区；实际目录和扣费快照另计。
+> **旧版生效口径（历史快照）**：据 [12 月计费条款](https://openkodo.ai/docs/billing#changes-in-december-2026)，视频自 **12/06** 起所有账户仅扣钱包余额；图像改扣钱包，以及 DeepSeek V4 Pro、GLM-5.3 FlashX、GPT / Claude 旗舰的月上限下调，对老订户在 **12/12（含）以后第一次续费**时才生效。条款未给具体时刻或时区；实际目录和扣费快照另计。
 
 > **`2026-12-10 18:01` GPT 下放 Go + 阴阳账单复发实测**：`gpt-6.2-astra`（Go `$10 / 70次`）与 `gpt-6.2-sol`（Go `$15 / 440次`）下放至 Go，但控制台对账实锤**阴阳账单复发**：`astra` 后台显示 `$0.003731`，实扣 `remaining-micros` 却达 **`37,310 μ$`（`10.00×` / 标价 `10.57×`）**；`sol` 后台显示 `$0.001058`，实扣 **`6,223 μ$`（`5.88×` / 标价 `6.32×`）**；`gpt-6.1-terra` 仍 `402`；`gpt-6-luna` 回架目录但实测 `404`。
 
