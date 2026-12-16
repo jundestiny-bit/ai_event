@@ -29,7 +29,7 @@
 
 ## 〇、本次变更（2026-12-16 增量复核）
 
-> [12/16 变更记录](./changelog.md#review-2026-12-16)：更新 OpenKodo 套餐、OpenCode Go Fast 和 OpenDesign 标准版 / Eco 窗口；补录腾讯云、百炼、CommandCode 的活动与 Flash 1214 各路由价格。保留历史实测与评分。
+> [12/16 变更记录](./changelog.md#review-2026-12-16)：晚间更新 OpenKodo 5 小时 / 7 天上限、OpenDesign 1214 月等值与活动周，区分 Ember 直连和第三方路由，补入 Vercel Token Pass 与 B.AI；上午复核 OpenCode Go Fast；补录腾讯云、百炼、CommandCode 的活动与 Flash 1214 各路由价格。保留历史实测与评分。
 
 <a id="latest-change-2026-12-15"></a>
 
@@ -103,8 +103,8 @@
 | **API / 模型费用侧少数折扣延续至 12 月** | 付费 GitHub Copilot 方案使用 Fusion 模型费 **30% off**（`🟢 至 2026/12/31`）；Gemini Developer API 的 Argon 按计划于 **`12/15` 自动路由至 Carbon**（各服务档单价不变）；Google Cloud 3.8/3.7/3.6 Flash 合格 **PT 支出** 50% 返积分 `🟢 至 12/31`，非 Developer API 折扣；**Perplexity Orchestrator** 旧版 DS V4.1 Flash / GLM-5.3 Flash 原限免至 `12/15`，1214 另计费；**Deepgram Flux TTS** `$1` 赠 `$1`（上限 `$500`）至 `12/31`。 |
 | **第三方黑五归档 & 常态优惠** | HiAPI / AppSumo / LinkModel / Swarms / CometAPI / **DeepAI `BLACKFRIDAY`**（`12/04 07:59`）/ **OpenDesign 黑五**（`12/05 00:00`）均已 `⚫ 结束归档`；DeepAI 回归标准年付 **75 折**（省 25%）；**TypingMind** BYOK 客户端仍标买断 50% off / `BLACKFRIDAY2026` 6 折约 `$79`（以结账页为准）。 |
 | **Coding Plan 最新动态 & 6 维度梯队** | **6 维重评梯队**：`OpenCode Go` 领跑；**OpenKodo** 于 `2026-12-14` **中立恢复量化评分 `42 / 2.1★`（⚠️ 避坑观察）**，与 `FreeBuff / DeepAI / Charm Hyper` 同列避坑区，更多订阅见 [ai-subscription](https://github.com/jundestiny-bit/ai-subscription)（**Chutes.ai** 停订阅移出）。 |
-| **⚠️ OpenKodo 中立恢复 `42 / 2.1★`（仍列避坑观察）** | [套餐新规](https://openkodo.ai/announcements/plan-upgrade-2026-12)：Flash 1017 / 1214 单独使用时，Lite / Go / Pro 月等值上限 `$60 / $120 / $250`，混用共享。Go 7 天上限 `$50 → $30`；Max / Ultra 停止新购、可续费。⚠️ **核心风险未撤**：`12/14` 实测 `gpt-6.2-astra 10.00×` / `gpt-6.3-astra 5.24×` / `sol 5.88×`，12/15 的 6.3 样本为 `10.00×`，`gpt-6-luna 404`，老订户 `12/12` 砍额，主体未公开。见 **[openkodo-models.md](./openkodo-models.md)**。 |
-| **国内平台转战双 12 与迁移节点** | **腾讯云**个人 Token Plan [12 月积分折扣](https://cloud.tencent.com/document/product/1823/140042)（Hy4 5 折、Hy4 Flash 8.8 折及托管 1017 的 3 折至北京 `12/16 12:00`；托管 1214 的 3 折至 `12/31 12:00`，原厂直供不参与），`Hy4-preview` `12/07` 下线、**旧版 DS V4 Flash 4 个 ID `12/10 00:00` 下线**，TokenHub `hy4` 按量 5 折至 `12/31`；千帆双十二新客 5 折 / 老客首续 6 折（`🟢 至 12/21`）、Mini ¥4.9 5 折（`🟢 至 12/31`）；智谱 GLM-5.3-Flash 5 折（`🟢 至 12/24`）；火山个人 [Coding Plan GLM-5.4 等效 8 折](https://console.volcengine.com/ark/region:cn-beijing/docs/coding-plan-personal-model-discount)延至 `2027-01-31`；[个人 Agent Plan M4 AFP 8 折](https://docs.volcengine.com/docs/ark/agent-plan-personal-model-discount?lang=zh)至 `12/21`。 |
+| **⚠️ OpenKodo 中立恢复 `42 / 2.1★`（仍列避坑观察）** | [套餐新规](https://openkodo.ai/announcements/plan-upgrade-2026-12)：Flash 1017 / 1214 单独使用时，Lite / Go / Pro 月等值上限 `$60 / $120 / $250`，混用共享。Go 5 小时 / 7 天上限 `$18 / $36`；Max / Ultra 停止新购、可续费。⚠️ **核心风险未撤**：`12/14` 实测 `gpt-6.2-astra 10.00×` / `gpt-6.3-astra 5.24×` / `sol 5.88×`，12/15 的 6.3 样本为 `10.00×`，`gpt-6-luna 404`，老订户 `12/12` 砍额，主体未公开。见 **[openkodo-models.md](./openkodo-models.md)**。 |
+| **国内平台转战双 12 与迁移节点** | **腾讯云**个人 Token Plan [12 月积分折扣](https://cloud.tencent.com/document/product/1823/140042)（Hy4 5 折、Hy4 Flash 8.8 折及托管 1017 的 3 折已于北京 `12/16 12:00` 结束；托管 1214 的 3 折至 `12/31 12:00`，原厂直供不参与），`Hy4-preview` `12/07` 下线、**旧版 DS V4 Flash 4 个 ID `12/10 00:00` 下线**，TokenHub `hy4` 按量 5 折至 `12/31`；千帆双十二新客 5 折 / 老客首续 6 折（`🟢 至 12/21`）、Mini ¥4.9 5 折（`🟢 至 12/31`）；智谱 GLM-5.3-Flash 5 折（`🟢 至 12/24`）；火山个人 [Coding Plan GLM-5.4 等效 8 折](https://console.volcengine.com/ark/region:cn-beijing/docs/coding-plan-personal-model-discount)延至 `2027-01-31`；[个人 Agent Plan M4 AFP 8 折](https://docs.volcengine.com/docs/ark/agent-plan-personal-model-discount?lang=zh)至 `12/21`。 |
 
 ---
 
@@ -118,11 +118,11 @@
 
 仅支持升档 / 月转年，不可降档。[官方年末活动价](https://go.open-design.ai/#faq)按账期列示。Go / Go Plus / Go Pro / Go Max 四档首月折扣结束按常规月价续费，年付一次预付全年；Go Ultra 三档另列。
 
-- **[Flash 1214 标准版](https://go.open-design.ai/models/deepseek-v4-1-flash-1214/)**：`deepseek-v4.1-flash-1214`，Go / Plus / Pro / Max / Ultra 按 **0.5×** 抵扣额度。模型页另列 API 标准时段每百万未缓存输入 / 缓存读 / 输出 **$0.06 / $0.0012 / $0.24**（官价 2 折），错峰输入 / 输出 **$0.03 / $0.12**；[官方公告](https://x.com/OpenDesignHQ/status/2132536131841671541)称折扣将上线，生效时间与实扣待核。Eco 尚未确认升级，套餐倍率和 API 折扣分开。
-- **Coding Plan 使用窗口**（[官方计费说明](https://open-design.ai/help/billing/#when-do-credit-limits-reset) · [额度规则](https://open-design.ai/model-credits/)）：Go 用 **1214 标准版**（0.5×）最高 **$10 / 5h、$30 / 7d**，用 **Eco**（0.27×）最高 **$18 / 5h、$55 / 7d**，标称 $220/月按 Eco 计算。Go Plus 两者分别为 **$40 / $74 每 7 天**。这些是同一池的不同用法，不能相加。
+- **[Flash 1214 标准版](https://go.open-design.ai/models/deepseek-v4-1-flash-1214/)**：`deepseek-v4.1-flash-1214`，Go / Plus / Pro / Max / Ultra 按 **0.5×** 抵扣额度。模型页另列 API 标准时段每百万未缓存输入 / 缓存读 / 输出 **$0.06 / $0.0012 / $0.24**（官价 2 折），错峰输入 / 输出 **$0.03 / $0.12**。这是 API 报价，不可与套餐抵扣倍率相乘。定价表的 Eco 单列，未标为 1214。
+- **Coding Plan 使用窗口**（[官方计费说明](https://open-design.ai/help/billing/#when-do-credit-limits-reset) · [额度规则](https://open-design.ai/model-credits/)）：帮助页按常规 Flash 列示，未单列 1214 活动周：Go 用 **标准版**最高 **$10 / 5h、$30 / 7d**，用 **Eco**（0.27×）最高 **$18 / 5h、$55 / 7d**，标称 $220/月按 Eco 计算。Go Plus 两者分别为 **$40 / $74 每 7 天**。不要用 7 天上限乘 4 推算月额度，月等值和活动周另见下表。
 - **触限后**：Go 等待窗口重置；Plus / Pro / Max 无 5 小时窗口，Coding Plan 额度用完后自动消耗剩余 Top Model Credits。后者不受 5 小时或 7 天窗口限制。新订阅的 7 天窗口从激活时刻起算；站内和外部 API 共用额度与窗口。
 
-| 档位 | 月付 | 首月 | 年付（首年 → 续费） | 总额度 | 构成 | 并发 |
+| 档位 | 月付 | 首月 | 年付（首年 → 续费） | 总额度（Coding 按 Eco） | 构成 | 并发 |
 | :--- | ---: | ---: | ---: | ---: | :--- | ---: |
 | **Go** | $10 | $8 | $84 → $120 | **$220** | 仅 Coding Plan（无旗舰） | 10 |
 | **Plus** | $20 | $16 | $168 → $240 | $310 | Coding $290 + 旗舰 $20 | 20 |
@@ -144,21 +144,23 @@
 
 | 档级 | 代表模型 | 额度（四档） |
 | :--- | :--- | :--- |
-| 主力 | DeepSeek V4.1 Flash 1214 | $120 / $160 / $360 / $600（旧版 Go 估算约 145,600 次 / 7 天，见 [官方价目](https://open-design.ai/pricing/#coding-plan-usage)） |
+| 主力 | [DeepSeek V4.1 Flash 1214](https://open-design.ai/zh/pricing/) | **$140 / $190 / $425 / $710**（月等值） |
 | 次档 | V4 Pro、Kimi K2.7 Code、GLM-5.3 Flash、MiniMax M3.1 Flash、Hy4 Preview、DS V4 Flash、V4 Flash Vision Exp | $60 / $80 / $180 / $300 |
 | 小档 | MiMo V2.6 Pro / Flash、新增 Claude Haiku 5.5、新增 GPT-6 Luna | $15 / $20 / $45 / $75 |
 | Eco | DeepSeek V4.1 Flash Eco | $220 / $290 / **$660** / **$1,110** |
 | 新增 | **MiniMax M4**（12/05 新增） | $60 / $80 / $180 / $300 |
-| 活动 | DS V4.1 Flash Off-peak promo（历史活动，不叠共享额度） | $60 / $80 / $180 / $300（Go 活动估算 291,200 次 / 7 天） |
+| 活动 | Flash 1214 限时谷价 | **$71.43 / $95.24 / $214.29 / $357.14**（活动周等值） |
+
+[定价页](https://open-design.ai/zh/pricing/)的谷价行是同一份 Coding Plan 额度按活动价折算的一周用量，**不额外赠送、不改变重置时间**。例如 Go 的 $71.43 不能加到月等值 $140 上。未核到活动准确起止时间，不作为常规周上限。
 
 **旗舰 22 款**（「View all 22」口径，12/05 实采）：GPT-6 Astra、Claude Fable 5.2/5.1、Opus 5.5、GPT-6 Sol、GPT-6.1 Terra、**GPT-6.2 Astra / GPT-6.2 Sol**（12/05 新增）、Kimi K3.1 Pro、Muse Ember、Muse Spark 1.3、Gemini 4 Neon/Hydrogen/Argon/Carbon、Kimi K3、Grok 4.7、Gemini 3.8 Flash、Claude Sonnet 5.5、Muse Wonder、GLM-5.3 Flash-X、**Hunyuan 4 Flash**（12/05 新增）。
 
 - **Nano Banana 3 上线活动（12/09 北京时间）**：[官宣](https://x.com/OpenDesignHQ/status/2130353214386246079)新注册赠 **100 张 Lite**，不是完整版。[活动页](https://banana3.live/)首年年付折算：Plus **$168**（列完整版访问，未列不限量）、Pro **$720**（7 天 1K 不限量）、Max **$1,200**（30 天 2K 不限量；月付卡面列 7 天 2K）。普通 Go 资格、活动截止、实际结账 / 续费及不限量限制待核；不替代标准价表。 [后续官宣](https://x.com/OpenDesignHQ/status/2130610822896562319)：Plus / Pro / Max 可通过 API 调用；Plus 按积分，已有 Pro（月付或年付）也享 7 天 1K，已有 Max 月付 / 年付分别享 7 天 / 30 天 2K。不限量活动是否覆盖 API 未获确认。
 
 > [!WARNING]
-> - **口径自相矛盾与额度注水（`12/08` 实查核实）**：① `corouter` 模型页（`deepseek-v4-1-flash`）写明 *“闲时美元单价再降 50%（折后 `$0.033/$0.132`）”*，但官方 [FAQ](https://open-design.ai/zh/help/faq/) 明写 *“日常采用**全天统一固定费率**，不区分高峰与闲时”*，仅活动周降倍率；② Go `$220/月` 仅限低速 `Flash Eco`（`$55/7d`），常规 `DeepSeek V4.1 Flash` 每周上限仅 **`$30`（`5h $10`，全月 `$120`）**；③ 子域仍挂黑五假倒计时条幅，社区曝光 4 位小数向上进一（待核）。
+> - **口径自相矛盾与额度注水（`12/08` 实查核实）**：① `corouter` 模型页（`deepseek-v4-1-flash`）写明 *“闲时美元单价再降 50%（折后 `$0.033/$0.132`）”*，但官方 [FAQ](https://open-design.ai/zh/help/faq/) 明写 *“日常采用**全天统一固定费率**，不区分高峰与闲时”*，仅活动周降倍率；② Go `$220/月` 仅限低速 `Flash Eco`（`$55/7d`），常规 `DeepSeek V4.1 Flash` 每周上限仅 **`$30`（`5h $10`，当时全月 `$120`，现见上表）**；③ 子域仍挂黑五假倒计时条幅，社区曝光 4 位小数向上进一（待核）。
 > - 旗舰款数在 **18 / 20 / 24** 之间反复（11.25 标准页 20 款、黑五模板 24 条；11.28 回 18 款），但**价格 / 额度 / 并发三轮完全一致**，按款数做决策不可靠。
-> - **旧价与活动分开看**：`12/06` 卡面显示 $84/$168/$840/$1,680（7 折），不再作为本轮 Pro / Max 首年价；[活动条款](https://open-design.ai/model-credits/)所列 Motion Week 为 **10/20 18:00 至 10/27 18:00（北京）**，活动倍率 `0.25×` 后恢复 `0.5×`；价目页仍展示活动估算，未核实 12 月重开。
+> - **旧价与活动分开看**：`12/06` 卡面显示 $84/$168/$840/$1,680（7 折），不再作为本轮 Pro / Max 首年价；[活动条款](https://open-design.ai/model-credits/)所列 Motion Week 为 **10/20 18:00 至 10/27 18:00（北京）**，活动倍率 `0.25×` 后恢复 `0.5×`；不能把本次 1214 谷价展示当作 Motion Week 重开。
 > - **黑五窗口正式结束（12/05 实采）**：官方 HTML 常量已清空为 `blackFridayEnd=""`（`start=2026-11-21T18:00+08:00` 保留），黑五倒计时已下线。
 
 ### 2.2 OpenCode Console Go（opencode.ai）—「最透明的额度矩阵」🥈 85 / 4.3★
@@ -182,7 +184,7 @@
 - **Go 赠送（逐步开放）**：[官方赠送条款](https://opencode.ai/docs/console/go/#gift-go)仅限基础 Go，送他人 **1 / 3 / 6 / 12 个月**，一次预付 **$10 / $28.50 / $55.50 / $108**（未税），赠送方不自动续费。可选期限取决于账号及付款记录；Go Plus、Teams 或发票结算工作区不能领取。符合条件的现有 Go 可在付费期满后接续；未领取 30 天自动退款。
 - **Step 5 限时加量**：[Go 额度表](https://opencode.ai/console/go)：Step 5 的 Go / Plus 单模型月等价上限 **$60 / $180**，5h 估算 **1,700 / 5,110 次**，仍扣共享池。[StepFun 公告](https://x.com/StepFun_ai/status/2129999710362718286)窗口为 **12/08 00:00–12/22 00:00（北京时间）**，活动后额度未公布。
 - **Muse Ember 1.1 / SubQ Savant 1.4 Free**：[Go 页面](https://opencode.ai/console/go)仍标限地区、限时；[Console 文档](https://opencode.ai/docs/console/models/#free-models)列 `muse-ember-1.1-free` 与 `subq-savant-1.4-free`，各有每日请求上限，不能把 `∞` 当作不限次。Ember 免费路由不用于训练，但数据留存 **30 天**。此前 [Ember 公告](https://x.com/opencode/status/2130354508513657010)写 12/15 午夜，未标时区；实际可用性待核。
-- **Meta 直连与合作方活动**：[Meta 公告](https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1)明确截止 **12/15 23:59 PST（北京 12/16 15:59）**，列入 OpenCode 等合作方；具体路由和限额以平台为准。[Meta Model API](https://dev.meta.ai/docs/pricing-rate-limits.md) 限免期间 `muse-ember-1.1` 按 **150 RPM / 3M TPM** 限流，期满常规输入 / 缓存读 / 输出为 **$0.07 / $0.002 / $0.35** 每百万 tokens，无长上下文加价；不能据此推断其他平台收费。
+- **Meta 直连与合作方活动**：[Meta 公告](https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1)限免已于 **12/15 23:59 PST（北京 12/16 15:59）** 结束，公告列出了 OpenCode 等合作方；具体路由和限额以平台为准。[Meta Model API](https://dev.meta.ai/docs/pricing-rate-limits.md) 限免期间 `muse-ember-1.1` 按 **150 RPM / 3M TPM** 限流，期满常规输入 / 缓存读 / 输出为 **$0.07 / $0.002 / $0.35** 每百万 tokens，无长上下文加价；不能据此推断其他平台收费。
 - **Flash 1214（Console 按量）**：[模型目录](https://models.opencode.ai/providers/opencode/)和[价格表](https://opencode.ai/docs/console/models/#pricing)显示普通、Fast、Ultra Fast 均为 1214。每百万未缓存输入 / 缓存读 / 输出：普通 **$0.12 / $0.0024 / $0.48**（4 折），Fast **$0.60 / $0.012 / $2.40**，Ultra Fast **$1.20 / $0.024 / $4.80**。两条加速路由限时提供，未公布截止日；与 Go 共享池分开计费。
 - **Flash 1214 Free**：[`deepseek-v4.1-flash-free`](https://models.opencode.ai/providers/opencode/) 上下文 / 最大输出 **200K / 32K**，仅限 OpenCode 客户端。[限免说明](https://opencode.ai/docs/console/models/#free-models)称供应方零留存、不训练；未给截止日。
 - **GPT-6.3 Astra（Console 按量）**：[价格表](https://opencode.ai/docs/console/models/#pricing)列 `gpt-6.3-astra`（Responses），每百万 token 输入 / 缓存读 / 缓存写 / 输出为 **$8 / $0.40 / $10 / $40**，输入超过 272K 时为 **$16 / $0.80 / $20 / $60**。未列入 Go 目录。
@@ -439,7 +441,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 🥈 **A 级** | [**Atlas Cloud**](#25-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品-82--41) | **82 / 4.1★** | `Atlas Cloud AI Inc.`（纽约实体） | Lite `$20/月` | **全站唯一公开全部 token 倍率表**、20+ 客户端；BF 已下线、周一 `00:00 UTC` 双帽、算式未列 cache 价 |
 | 🥈 **A 级** | [**Kilo Pass**](#212-kilo-passkiloai无速率限制--续订加赠-82--41) | **82 / 4.1★** | `Kilo Code Inc.`（海外实体） | Starter `$19/月` | **无速率限制** + 续订最高赠 40–50%、500+ 模型；`5%` 手续费、赠额月过期、本金 `12` 个月期 |
 | 🥈 **A 级** | [**Synthetic**](#210-syntheticsyntheticnew周再生--慢恢复--14-天日志-80--40) | **80 / 4.0★** | 实体未披露（海外独立团队） | Go `$9/月` / Standard `$30/月` | 周再生 + **5× 并发** + Web Search；⚠️ **隐私页最长 `14 天`日志留存**（非 0s ZDR）、`~3.4h +2%` 慢恢复 |
-| 🥉 **B 级** | [**OpenDesign**](#21-opendesignopen-designai设计-agent--编码混合-78--39) | **78 / 3.9★** | `Powerformer, Inc.`（上海 VC 背书） | Go `$10/月`（年付 `$7/月`） | 不限人数 + 上海实体；⚠️ **模型页“闲时再降 50%”与 FAQ“全天固定费率”冲突、$220 靠 Eco、标准 Flash 仅 `$30/7d`** |
+| 🥉 **B 级** | [**OpenDesign**](#21-opendesignopen-designai设计-agent--编码混合-78--39) | **78 / 3.9★** | `Powerformer, Inc.`（上海 VC 背书） | Go `$10/月`（年付 `$7/月`） | 不限人数 + 上海实体；⚠️ **模型页“闲时再降 50%”与 FAQ“全天固定费率”冲突、$220 靠 Eco、常规标准 Flash `$30/7d`、1214 活动周另计价** |
 | 🥉 **B 级** | [**NanoGPT Pro**](#211-nanogpt-pronano-gptcom60m周开源池含缓存--17-款-2-76--38) | **76 / 3.8★** | `NanoGPT LLC`（海外实体） | Pro `$12/月` | **60M/周**开源池 + 100 图/天；⚠️ **缓存全额计数、`17` 款模型 `2×`、指定节点切换 PAYG** |
 | 🥉 **B 级** | [**CodingPass**](#23-codingpasscodingpassaiclaude-旗舰中心-73--37) | **73 / 3.7★** | 未公开注册实体（官网 `Company` 空白） | Plus 早鸟 `$30/月`（`12.25` 截止） | 含部分 Gemini 4 / Grok 4.7 / Kimi K3；⚠️ **`SOC 2: not yet`、默认 OpenAI 广告像素传邮箱哈希/金额、Go 开源 `$40` 帽、并发含 Subagent、无个人 PAYG** |
 | 🟡 **C 级** | [**CommandCode**](#24-commandcodecommandcodeai激进低价--充值结转-63--32) | **63 / 3.2★** | `Langbase, Inc.`（美国 VC 支持） | GO `$1` / GOAT `$10` / Pro `$20` | 免费模型 500 或 1,000 次/天；⚠️ **Terms 仅保 `1:1`/赠额可无通知撤销/不结转/不退款/JAMS 仲裁、`/internal/usage` 失真、`#392` 缓存暴扣、售后数周、加手续费** |
@@ -477,7 +479,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **Qoder International（Service Accounts）** | [旧档与模型下线](https://docs.qoder.com/release-notes/model-retirement-notice)：2026-12-11 停止提供 Performance、Qwen3.7-Max / Flash / Plus、GLM-5.2、MiniMax-M2.7 / M3（客户端已先行下线） | 不自动切换集成。可按公告将 Qwen3.7-Max 改为 Qwen4-Max、GLM-5.2 改为 GLM-5.3、MiniMax-M2.7/M3 改为 MiniMax-M3.1-Flash；其余改用可用选项。未公布具体时刻。 |
 | **Qoder International（MiniMax M4）** | [官方活动](https://docs.qoder.com/zh/events/minimax-m4-discount)：北京时间 `12/08 01:00` 至 `12/13 00:00`，新注册用户及现有个人 Lite / Pro / Pro+ / Ultra 每日共享一份 **0×** 额度（`⚫ 已于 12/13 00:00 结束`） | 活动期间用完免费额按 8 折 `0.16×` 扣积分，期后倍率待核；非新注册普通 Free 及 Teams / Enterprise 不享免费额 |
 | **文心快码 Comate** | 标准版**永久免费**；专业版 ¥59–100/月；旗舰 ¥299/月 | 常规定价 |
-| **腾讯云 Token Plan / CodeBuddy & WorkBuddy** | 通用版 `¥39/¥99/¥299/¥599`（`35M–650M` Tokens，多厂聚合）；Hy 版 `¥28/¥78/¥238/¥468`（混元自研）；IDE/WorkBuddy 统一积分共享（Pro 国际 `$10`/国内约 `¥58–¥140`，IDE 连包 `¥70/¥140/¥700`，SaaS 企业 `¥198/人·月`） | **Token Plan 个人版仅限 1 个 API Key**；`CodeBuddy + WorkBuddy` 双向协同工作台加分；个人通用版托管 Flash 1017、1214 的 3 折分别至北京 `12/16 12:00`、`12/31 12:00`（见 §五） |
+| **腾讯云 Token Plan / CodeBuddy & WorkBuddy** | 通用版 `¥39/¥99/¥299/¥599`（`35M–650M` Tokens，多厂聚合）；Hy 版 `¥28/¥78/¥238/¥468`（混元自研）；IDE/WorkBuddy 统一积分共享（Pro 国际 `$10`/国内约 `¥58–¥140`，IDE 连包 `¥70/¥140/¥700`，SaaS 企业 `¥198/人·月`） | **Token Plan 个人版仅限 1 个 API Key**；`CodeBuddy + WorkBuddy` 双向协同工作台加分；个人通用版托管 Flash 1017 的 3 折已结束，1214 的 3 折至北京 `12/31 12:00`（见 §五） |
 | **阿里云百炼 Token Plan（Coding）** | [个人版](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview)月价 / Credits：`Lite ¥39 (20K)` · `Essential ¥79 (45K)` · `Standard ¥139 (80K)` · `Pro ¥312 (200K)` | 个人版及团队版已支持 `deepseek-v4.1-flash-1214`，夜间限时 5 折；新用户价另见 §五 |
 | **小米 MiMo Token Plan** | `Lite ¥39 (41亿)` · `Standard ¥99 (110亿)` · `Pro ¥329 (380亿)` · `Max ¥659 (820亿)` Credits/自然月（年包 `¥408–¥6,948`） | **不设 5h 限流**；首购/包年 **88 折**、0–8 点 `0.8×`、用尽暂停不扣费；`ultraspeed` 仅 Pro/Max 档可用（10× Pro） |
 | **火山引擎方舟 Coding Plan（豆包）** | `Lite ¥49（首月 ¥9.9，5h 1,200 / 月 18,000 次）` · `Pro ¥200（首月 ¥49.9，5h 6,000 / 周 45K / 月 90K 次）` | 聚合 Doubao-Seed + DS/Kimi/GLM/MiniMax + Auto；**实测倍率：Doubao `1×` · DS `2×` · 第三方旗舰 `5×`** |
@@ -543,8 +545,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **硅基流动（SiliconFlow）** | 国际站 DS V4.1-Flash ¥2/¥8（2–8 点 ¥1/¥4）、GLM-5.3 ¥8/¥28、Kimi K2.7-Code ¥6.5/¥27；国内站 DS V4.1-Flash 忙 2/闲 1（输出 8/4） | 无黑五；新人实名活动中心领通用代金券（¥16 起，`🟢 至 12/31`） | 免费：GLM-Z1-9B、Hunyuan-MT-7B、SenseVoiceSmall、bge、Kolors 等；TokenPlus 4.2 折起；**[Xing4.1-Preview](https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91) 国内站限免已于 12/15 截止，12/16–12/20 两折**（折扣基准价及具体切换时刻未公布）；**[生图](https://www.siliconflow.cn/pricing)：Qwen-Image / Qwen-Image-Edit / Qwen-Image-Edit-2509 / MOSS-Image ¥0.30/张，Z-Image-Turbo ¥0.10/张** |
 | **百度千帆 Token Plan** | 新客首购 5 折 + 叠赠积分（最高 74%）；老客首续 6 折；闲时 22:00–08:00 DeepSeek/GLM 2 折**非长期**；Mini ¥4.9/月、Lite ¥19.9/月（首月 5 折）；ERNIE Lite 免费、Speed ¥0.3/¥0.6、4.5 ¥6/¥14 | 闲时券 10/12–11/30 `⚫ 已到期`；双十二新客 5 折 + 老客首续 6 折 `🟢 11/23–12/21`；Mini ¥4.9 5 折 `🟢 至 12/31 23:59` | 闲时 2 折不可按长期价预算 |
 | **百度千帆 API V2** | [更新记录](https://cloud.baidu.com/doc/qianfan/s/Kmh4stnjp)列出 `DeepSeek-V4.1-Flash-1214` 文本生成 | **12/15**，具体时刻未列 | 仅确认 API V2 公告，不据此认定 Token Plan 切换或享受同等折扣 |
-| **腾讯云 Token Plan** | 通用版 `¥39/¥99/¥299/¥599`（`35M–650M` Tokens，聚合多厂）；Hy 版 `¥28/¥78/¥238/¥468`（自研混元）；[积分活动](https://cloud.tencent.com/document/product/1823/140042)：Hy4 **5 折**、Hy4 Flash **8.8 折**；通用版托管 `deepseek-v4.1-flash-1017` **3 折**、Kimi K3.1 Pro **6.5 折**、Step 5 **5.5 折**；**Hy4-preview `⚫ 12/07 下线`** | 上述积分活动 `🔴 12/04 00:00–12/16 12:00（北京）`；[TokenHub 按量](https://cloud.tencent.com/document/product/1823/130055/)仅旗舰 `hy4` 5 折至 `12/31` | **个人版仅限 1 个 API Key**；配套 **CodeBuddy + WorkBuddy** 共享积分（个人加量包 `¥38/1,000 Credits`）；[原厂直供](https://cloud.tencent.com/document/product/1823/130051) `deepseek/deepseek-flash` 现列 **1214**，不参与托管 1017 / 1214 的 3 折；⚠️ `12/10` 下线 4 个旧 DS Flash ID |
-| **腾讯云个人通用 Token Plan · 托管 1017 / 1214** | [`deepseek-v4.1-flash-1017` / `deepseek-v4.1-flash-1214`](https://cloud.tencent.com/document/product/1823/133811) 均有 3 折，按每百万未命中输入 / 命中输入 / 输出，空闲 **6 / 0.12 / 24**、高峰 **12 / 0.24 / 48** 积分；原价分别 **20 / 0.4 / 80**、**40 / 0.8 / 160** | [活动](https://cloud.tencent.com/document/product/1823/140042)按请求发起时间：1017 改至 **12/16 12:00**，1214 自 **12/15** 至 **12/31 12:00**（北京）；另有 `kimi-k2.8-preview` 自 12/14 至 12/31 12:00 享 8 折 | 周一至周五北京 09–12 时、14–18 时为高峰，看服务端接收时间。按 95M 未命中输入、855M 命中输入、50M 输出，优惠空闲 / 高峰各 **1,872.6 / 3,745.2 积分**，原价 **6,242 / 12,484 积分**；非实扣，不适用于原厂直供 `deepseek/deepseek-flash` |
+| **腾讯云 Token Plan** | 通用版 `¥39/¥99/¥299/¥599`（`35M–650M` Tokens，聚合多厂）；Hy 版 `¥28/¥78/¥238/¥468`（自研混元）；[积分活动](https://cloud.tencent.com/document/product/1823/140042)：Hy4 **5 折**、Hy4 Flash **8.8 折**；通用版托管 `deepseek-v4.1-flash-1017` **3 折**、Kimi K3.1 Pro **6.5 折**、Step 5 **5.5 折**；**Hy4-preview `⚫ 12/07 下线`** | 上述积分活动 `⚫ 12/04 00:00–12/16 12:00（北京，已结束）`；[TokenHub 按量](https://cloud.tencent.com/document/product/1823/130055/)仅旗舰 `hy4` 5 折至 `12/31` | **个人版仅限 1 个 API Key**；配套 **CodeBuddy + WorkBuddy** 共享积分（个人加量包 `¥38/1,000 Credits`）；[原厂直供](https://cloud.tencent.com/document/product/1823/130051) `deepseek/deepseek-flash` 现列 **1214**，不参与托管 1017 / 1214 的 3 折；⚠️ `12/10` 下线 4 个旧 DS Flash ID |
+| **腾讯云个人通用 Token Plan · 托管 1017 / 1214** | [`deepseek-v4.1-flash-1017` / `deepseek-v4.1-flash-1214`](https://cloud.tencent.com/document/product/1823/133811) 各自活动期内为 3 折，按每百万未命中输入 / 命中输入 / 输出，空闲 **6 / 0.12 / 24**、高峰 **12 / 0.24 / 48** 积分；原价分别 **20 / 0.4 / 80**、**40 / 0.8 / 160** | [活动](https://cloud.tencent.com/document/product/1823/140042)按请求发起时间：1017 已于 **12/16 12:00** 结束，1214 自 **12/15** 至 **12/31 12:00**（北京）；另有 `kimi-k2.8-preview` 自 12/14 至 12/31 12:00 享 8 折 | 周一至周五北京 09–12 时、14–18 时为高峰，看服务端接收时间。按 95M 未命中输入、855M 命中输入、50M 输出，优惠空闲 / 高峰各 **1,872.6 / 3,745.2 积分**，原价 **6,242 / 12,484 积分**；非实扣，不适用于原厂直供 `deepseek/deepseek-flash` |
 | **小米 MiMo** | Token Plan 自然月包：`Lite ¥39 (41亿)` · `Standard ¥99 (110亿)` · `Pro ¥329 (380亿)` · `Max ¥659 (820亿)` Credits；`flash` 系数 `2/100/200`、`pro` `2.5/300/600`、`ultraspeed` `25/3000/6000` | 首购 88 折 / 包年 88 折；夜间 `00:00–08:00` **`0.8×`**；TTS 限时免费 | **无 5 小时强制限流**；`ultraspeed` 仅 Pro/Max 档可用；耗尽即停不自动扣余额，支持差价升级 |
 | **腾讯云 TokenHub / CloudBase 旧版 Flash 下线** | [腾讯云公告](https://cloud.tencent.com/announce/detail/2568)：北京时间 `2026-12-10 00:00`（UTC `12-09 16:00`）起，TokenHub / CloudBase 下线 `deepseek-v4-flash-202605`、`deepseek/deepseek-v4-flash-0731`、`deepseek/deepseek-v4-flash`、`deepseek/deepseek-v4-flash-vision-exp` 四个原厂直供 ID；推荐迁移至 `deepseek/deepseek-flash`（公告时为 1017，[现列 1214](https://cloud.tencent.com/document/product/1823/130051)）。 | **12/10 00:00（北京）** | TokenHub 后付费需先启用新模型按量付费；Token Plan 需用对应 API Key 调用旧模型。未满足条件的旧 ID 请求会报错；CloudBase 公告说明未完成迁移的将自动升级。<br>[个人通用 Standard 积分表](https://cloud.tencent.com/document/product/1823/133811)：三个旧文本 ID 为总 token 等值 ¥0.99 / 百万；同一原厂 ID 在积分表仍标 1017，按输入 / 输出 / 缓存读分别计，谷价 ¥1 / ¥4 / ¥0.02、峰价 ¥2 / ¥8 / ¥0.04 / 百万。为积分折算而非现金单价，不享托管 3 折；旧文本价不套用 Vision Exp |
 | **腾讯云 Kimi 旧模型下线** | [腾讯云公告](https://cloud.tencent.com/announce/detail/2607)：TokenHub / ADP / CloudBase 下线 `kimi-k2.6`、`kimi-k2.7-code`、`kimi-k2.7-code-highspeed`，不是 Moonshot 全线停服 | **2027-01-07 00:00（北京）** | TokenHub 后付费须已启用目标模型按量付费，Token Plan 须用对应 Key 调用；不符合条件会报错。各平台迁移目标不同，按实际承接模型计费。 |
@@ -596,7 +598,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 ## 七、推理云 / GPU 云 / 语音 / 图像
 
-`复核 2026-11-30；Modal 补核 2026-12-16` · `推理云 / GPU / 语音多为常规定价与免费额度，图像/视频部分含黑五窗口`
+`复核 2026-11-30；Modal、Vercel 与 B.AI 补核 2026-12-16` · `推理云 / GPU / 语音多为常规定价与免费额度，图像/视频部分含黑五窗口`
 
 ### 7.1 推理云 / GPU 云 / AI 网关 / 图像
 
@@ -623,7 +625,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **Stability AI** | 1 credit = $0.01；SDXL 从 $0.009/图；SD3.5 Flash $0.025；Medium $0.035；Large Turbo $0.04；Large $0.065；Ultra $0.08 | 25 免费 credits（$0.25）；Stable Audio 3.0 $0.08；无 ZDR |
 | **HeyGen** | Creator $29/月 600 credits；Pro $49/月 1,000；Business $149/月 1,500 | Free 3 条带水印视频；API 价格未公开；ZDR 仅 Enterprise |
 | **Leonardo AI** | 按 credit，约 $0.01–0.02/credit，标准图 $0.01–0.06/图 | 定价页 403，**API 价待核**；无 ZDR，免费内容默认公开可训练 |
-| **Vercel AI Gateway** | **0 markup**；[ZDR](https://vercel.com/docs/ai-gateway/security-and-compliance/zdr#availability) 按请求开启不另收费，团队级 $0.10/1k 请求；两者需 Pro / Enterprise 或已购网关点数，免费点数不算；有效 Token Pass 也可逐请求开启；区域端点 +5%；付费团队[关闭 Vercel 自有密钥回退](https://vercel.com/docs/ai-gateway/authentication-and-byok/byok#turn-off-fallback-to-vercel-keys)后，每千次成功 BYOK / 私有推理请求收 $0.20（上游另计，需已购买且有正额的网关余额）；仍可回退到其他可用 BYOK 提供商或备用模型，网关 Web Search 不可用 | 免费层仅部分模型；[Audited ZDR](https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway) 首批候选 Baseten / Modal / Wafer 已启动审计，未核实准入；[Token Pass](https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens) 为 Pro 团队抢先体验附加项，自 11/13 起 $30/团队/月，含 $150 指定模型额度、不结转；[用尽后普通 Key / OIDC 转扣团队余额，专用 Key 停止](https://vercel.com/changelog/token-pass-credit-now-applies-automatically-across-ai-gateway)<br>GPT-6.3 Astra 输入 ≤272K，每百万 token 输入 / 缓存读 / 缓存写 / 输出：[标准版](https://vercel.com/ai-gateway/models/openai/gpt-6.3-astra)（OpenAI / Bedrock）**$8 / $0.40 / $10 / $40** 起；[Fast](https://vercel.com/ai-gateway/models/openai/gpt-6.3-astra-fast)（OpenAI）**$16 / $0.80 / $20 / $80** 起。 |
+| **B.AI** | [Flash 1017 / 1214](https://docs.b.ai/zh-Hans/llmservice/models/deepseek-v4-1-flash/) 分别为 `deepseek-v4.1-flash` / `deepseek-v4.1-flash-1214`。按[限时 5 折](https://docs.b.ai/zh-Hans/llmservice/promotions-and-pricing-notices/)折算，API 每百万未缓存输入 / 输出：空闲 **$0.075 / $0.30**，高峰 **$0.15 / $0.60** | 北京时间周一至周五（不含中国法定节假日）09–12、14–18 时为高峰，Chat 按空闲价。适用优惠余额不足以覆盖整次请求时按常规价收费；具体限额与结束时间未确认 |
+| **Vercel AI Gateway** | **0 markup**；[ZDR](https://vercel.com/docs/ai-gateway/security-and-compliance/zdr#availability) 按请求开启不另收费，团队级 $0.10/1k 请求；两者需 Pro / Enterprise 或已购网关点数，免费点数不算；有效 Token Pass 也可逐请求开启；区域端点 +5%；付费团队[关闭 Vercel 自有密钥回退](https://vercel.com/docs/ai-gateway/authentication-and-byok/byok#turn-off-fallback-to-vercel-keys)后，每千次成功 BYOK / 私有推理请求收 $0.20（上游另计，需已购买且有正额的网关余额）；仍可回退到其他可用 BYOK 提供商或备用模型，网关 Web Search 不可用 | 免费层仅部分模型；[Audited ZDR](https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway) 首批候选 Baseten / Modal / Wafer 已启动审计，未核实准入；[Token Pass](https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens) 为 Pro 团队抢先体验附加项，自 11/13 起 $30/团队/月，含 $150 指定模型额度、不结转；[12/15 新增 Flash 1214](https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass)，`deepseek/deepseek-v4.1-flash` 从 1017 自动切换，公告的零留存承诺仅指经 Token Pass 服务的请求；[用尽后普通 Key / OIDC 转扣团队余额，专用 Key 停止](https://vercel.com/changelog/token-pass-credit-now-applies-automatically-across-ai-gateway)<br>GPT-6.3 Astra 输入 ≤272K，每百万 token 输入 / 缓存读 / 缓存写 / 输出：[标准版](https://vercel.com/ai-gateway/models/openai/gpt-6.3-astra)（OpenAI / Bedrock）**$8 / $0.40 / $10 / $40** 起；[Fast](https://vercel.com/ai-gateway/models/openai/gpt-6.3-astra-fast)（OpenAI）**$16 / $0.80 / $20 / $80** 起。 |
 | **Cloudflare AI Gateway** | 推理 **0 markup**；Unified Billing 充值收 **5%**；核心功能免费 | BYOK 不覆盖 ZDR；日志默认开启；[Unified Billing / x402 关日志仍记元数据和账单信息，不含正文](https://developers.cloudflare.com/ai-gateway/observability/logging/)；另行启用的 [Logpush 任务](https://developers.cloudflare.com/ai-gateway/observability/logging/logpush/) 仍可导出加密的请求与响应正文 |
 | **DigitalOcean GenAI** | 推理最低 **Jev $0.042/M**（$0.05 为营销口径）；GPU H100 on-demand **$4.41/GPU/hr**、12 个月 reserved **$3.26/GPU/hr**（DigitalOcean 当前 GPU Droplets 官方价页）；RTX 4000 Ada **$0.76/hr** | 自托管模型不存输入输出 |
 | **OVHcloud AI Endpoints** | **$200 免费试用**；Batch 为 Base 价 5 折（**待核**） | 未列逐模型单价；AI Assistant 聊天留 6 个月 |
@@ -671,7 +674,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 | 服务商 | 免费额度 |
 | :--- | :--- |
-| **OpenRouter** | 25+ 免费模型：20 req/min、50/天；充值 ≥$10 → 1,000/天；[Muse Ember 1.1 免费路由](https://openrouter.ai/meta/muse-ember-1.1:free)用 `meta/muse-ember-1.1:free`。[Tinsel Alpha](https://openrouter.ai/stealth/tinsel-alpha) 已披露为同款模型，旧匿名 ID 不等于当前免费 ID。 |
+| **OpenRouter** | 25+ 免费模型：20 req/min、50/天；充值 ≥$10 → 1,000/天；[Muse Ember 1.1 免费路由](https://openrouter.ai/meta/muse-ember-1.1:free) `meta/muse-ember-1.1:free`：北京 12/16 15:29 观察到 12/16 退役提示，晚间页面仍显示 Free，未复现该提示。标价为零不证明端点可用，确切停服时刻、时区待核，不能套用 Meta 直连时间。[Tinsel Alpha](https://openrouter.ai/stealth/tinsel-alpha) 已披露为同款模型，旧匿名 ID 不等于当前免费 ID。 |
 | **SubQ Savant 1.4（直连）** | [官网](https://subq.ai/)标注的 **`⚫ 12/13`** 免费日期已过（未公布时刻、时区）；[直连模型表](https://docs.subq.ai/using-the-api/models/#subq-savant-14)仍标 Free，是否延长或转付费待核。[发布公告](https://subq.ai/introducing-subq-savant#pricing)所列未缓存输入 / 缓存读 / 输出 `$0.10 / $0.01 / $0.50` 每百万 tokens 为公布基准价，非活动后实扣记录；日期不套用到 OpenCode / OpenKodo |
 | **CommandCode（SubQ / Crux）** | [SubQ](https://commandcode.ai/models/subq-savant-1-4-free) `subquadratic/subq-savant-1.4:free`：**1,000 次/日，至北京 12/17 16:00**（原 2,000 次/日窗口已过），可选 `CMD_ZDR=1`。[Crux](https://commandcode.ai/models/crux-alpha-free) `stealth/crux-alpha:free`：**500 次/日，至北京 12/22 08:00**。[活动说明](https://commandcode.ai/docs/resources/pricing-limits)：按账号每日北京 08:00 重置，启动会话须有 $1 点数，免费请求不扣点。Go 仅限自家客户端 |
 | **CommandCode（Ember）** | `meta/muse-ember-1.1:free` 原窗口至 12/15；[标准 ID](https://commandcode.ai/models/muse-ember-1-1) `meta/muse-ember-1.1` 公示每百万输入 / 缓存读 / 输出 **$0.07 / $0.002 / $0.35**，不推定原免费 ID 自动转付费 |
@@ -716,8 +719,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | ⚫ | **12/15** | [Google Lyria RealTime](https://aistudio.google.com/docs/changelog) 与 Live Music API 下线，`lyria-realtime-exp` 请求不会自动转发，与 Argon 不同 |
 | 🟢 | **12/16–12/20** | [硅基流动国内站](https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91) Xing4.1-Preview 12/15 限免截止，12/16–12/20 两折；具体切换时刻未公布 |
 | 🔍 | **12/16（公开接口复核）** | [OpenKodo](https://api.openkodo.dev/api/public/plans) Muse Ember 1.1 已标仅钱包，原目录 `Free [Dec 16, 2026]` 不是精确切换时刻，实际扣费待核 |
-| 🔴 | **12/16 12:00（北京）** | [腾讯云个人 Token Plan](https://cloud.tencent.com/document/product/1823/140042)活动 1（含托管 1017）原标注 12/15，现至 12/16 中午；活动 3 的托管 1214 继续至 12/31 中午 |
-| 🔴 | **12/16 15:59（北京）** | [Meta Model API](https://dev.meta.ai/docs/pricing-rate-limits.md) 的 `muse-ember-1.1` 限免截止，随后按标准价计费，第三方路由另核 |
+| ⚫ | **12/16 12:00（北京）** | [腾讯云个人 Token Plan](https://cloud.tencent.com/document/product/1823/140042)活动 1（含托管 1017）已结束；活动 3 的托管 1214 继续至 12/31 中午 |
+| ⚫ | **12/16 15:59（北京）** | [Meta Model API](https://dev.meta.ai/docs/pricing-rate-limits.md) 的 `muse-ember-1.1` 限免已结束，转标准价；[OpenRouter](https://openrouter.ai/meta/muse-ember-1.1:free) 免费 ID 的 12/16 退役提示未列时刻，不能套用 15:59 |
 | 🟡 | **12/17 00:00（北京）** | [Meta](https://dev.meta.ai/docs/pricing-rate-limits.md) 停用 Model API 与 Muse Code 按量的两个 Spark Contributor ID，须手动改为 Standard；订阅不受影响 |
 | 🟡 | **12/17 16:00（北京）** | [CommandCode SubQ Savant 1.4](https://commandcode.ai/models/subq-savant-1-4-free) 本轮限免截止，1,000 次/账户/日；不适用于 SubQ 直连 |
 | 🟡 | **12/18** | [Together AI](https://docs.together.ai/docs/deprecations#scheduled-deprecations) `reflection/Beam-1.0-501B-A23B` 退出 Serverless，仍支持按需专用端点，建议换 `thinkingmachines/Inkling-2-Small`；未公布具体时刻 |
@@ -935,7 +938,8 @@ flowchart LR
 
 `新规与接口复核 2026-12-16；套餐与目录复核 2026-12-15；并发与状态页补核 2026-12-14；公示复核 2026-12-13；历史接口复核 2026-12-07 01:13` · `历史数据源：api.openkodo.dev/api/public/plans`（`allowances_enforced: true`、`plan_promo: Max 20% off` 至 `12/31`）
 
-- **[12 月套餐新规](https://openkodo.ai/announcements/plan-upgrade-2026-12)**：Lite / Go / Pro 月等值上限 **$60 / $120 / $250**，5 小时分别 **$10 / $20 / $40**，7 天分别 **$15 / $30 / $60**。1017 或 1214 各可单独用满，混用按比例共享。Go 的 Flash Eco 月上限从 $100 降至 $20，并发从 20 降至 15。老订户不选则本期沿旧规，下次月度重置自动切换（含年付）；可提前整套切换。
+- **[12 月套餐新规](https://openkodo.ai/announcements/plan-upgrade-2026-12)**：Lite / Go / Pro 月等值上限 **$60 / $120 / $250**，[5 小时 15%、7 天 30%](https://openkodo.ai/docs/billing)，分别为 **$9 / $18 / $37.50** 和 **$18 / $36 / $75**。1017 或 1214 各可单独用满，混用按比例共享。Go 的 Flash Eco 月上限从 $100 降至 $20，并发从 20 降至 15。老订户不选则本期沿旧规，下次月度重置自动切换（含年付）；可提前整套切换，短窗口在当月剩余额度内重新起算。
+- **[Flash 留存声明](https://openkodo.ai/docs/privacy)**：1017 和 `deepseek-v4.1-flash-1214` 均列平台及上游内容留存 0 天、不用于训练，仍留计费元数据。这是公开条款，不是具体账户的路由实测。
 - **[12/15 早间快照](https://x.com/OpenKodo/status/2132642004568051967)**：Flash 1214 从仅钱包改为全套餐可用；该次列出 Lite / Go / Pro 各 **$40 / $100 / $250** 月官价等值上限，混用共享。较早[公开目录](https://openkodo.ai/models)快照为 39 款，1017 与 1214 并列。另见[10:35 套餐接口与实测快照](./openkodo-models.md#openkodo-live-snapshot)：接口 47 款，单次样本 1214 非谷时 `0.98×`、Astra 6.3 `10.00×`，不外推到其他账户。
 - **[Max / Ultra 停新购](https://openkodo.ai/announcements/plan-upgrade-2026-12)**：现有有效订户可正常续费，到期后有 7 天续费宽限期；不能由此推定 Astra 首发锁价也延续。GLM-5.3 FlashX 已退役，Ember 1.1 在[12/16 接口快照](./openkodo-models.md#openkodo-catalog-2026-12-16)中已标仅钱包，未核实际扣款。
 - **[状态页](https://openkodo.ai/status)与限流**：按推理档展示首 token 延迟和首 token 后生成速度的中位数，不是单模型保底速度或个人 RPM。[Ember 1.1 单并发](https://x.com/OpenKodo/status/2132175400457617774)应串行调用；Hy4 Flash 的速度反馈和账户限额分开看，见[附录 A](./openkodo-models.md)。
@@ -1132,6 +1136,6 @@ flowchart LR
 | 12.13 | 晚间复核 | OpenKodo 新增 Ultra 并扩展 Astra 锁价范围；补 Factory Droid、Copilot CLI 会话预算、OpenAI 重置与 Dot 计费、Gemini 4 迁移和 Vercel 免费层边界。见 [12/13 变更记录](./changelog.md#review-2026-12-13) |
 | 12.14 | 周一实测与计费补核 | OpenKodo 恢复 `42 / 2.1★`（仍列避坑观察）；补 OpenDesign 年末活动、CodingPass 退款、腾讯云与火山方舟抵扣、Gemini 迁移；Groq 限额重新待核。见 [12/14 变更记录](./changelog.md#review-2026-12-14) |
 | 12.15 | 1214 迁移、限流与计费 | OpenKodo 套餐、OpenCode 路由与 OpenDesign 倍率分列；补 Groq、Meta、ChatGPT / Codex 与 Cloudflare。见 [12/15 变更记录](./changelog.md#review-2026-12-15) |
-| 12.16 | 1214 新路由与额度窗口 | OpenKodo 升级与 Ember 钱包、OpenCode Go Fast、OpenDesign、CommandCode、腾讯云、百炼及按量 API 对照。见 [12/16 变更记录](./changelog.md#review-2026-12-16) |
+| 12.16 | 1214 新路由与额度窗口 | OpenKodo 短窗口、Ember 分渠道、OpenDesign 月等值与活动周、Vercel、B.AI、OpenCode Go Fast、CommandCode、腾讯云与百炼。见 [12/16 变更记录](./changelog.md#review-2026-12-16) |
 
 </details>

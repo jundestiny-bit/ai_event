@@ -5,7 +5,7 @@
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
 [![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--16-2563eb?style=flat-square)](./changelog.md#review-2026-12-16)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F16%20上午补核-16a34a?style=flat-square)](#review-2026-12-16)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F16%20晚间补核-16a34a?style=flat-square)](#review-2026-12-16)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -20,7 +20,19 @@
 
 <a id="review-2026-12-16"></a>
 
-## 2026-12-16 上午复核（Flash 1214 路由、套餐窗口与限免）
+## 2026-12-16 增量复核（北京时间）
+
+### 晚间补核
+
+| 平台 | 新口径 | 影响 |
+| :--- | :--- | :--- |
+| [OpenKodo](https://openkodo.ai/docs/billing) | [套餐公告](https://openkodo.ai/announcements/plan-upgrade-2026-12)与计费文档现统一为 5 小时 15%、7 天 30%。Lite、Go、Pro 分别为 $9 / $18、**$18 / $36**、$37.50 / $75 | Go 上午的 $20 / $30 已被替代。1017、1214 共享 $120 月等值，切换时短窗口仅在剩余月额度内重算；[隐私条款](https://openkodo.ai/docs/privacy)已分别列明两版内容零留存 |
+| [OpenDesign](https://open-design.ai/zh/pricing/) | Flash 1214 的 Go / Go Plus 月等值 **$140 / $190**，谷价活动周 **$71.43 / $95.24** | 非赠额，不改变重置时间。常规窗口见下方上午记录，Eco 不代指 1214 |
+| Ember 1.1 | [Meta 直连](https://dev.meta.ai/docs/pricing-rate-limits.md)北京 15:59 限免结束；[OpenRouter 免费 ID](https://openrouter.ai/meta/muse-ember-1.1:free)下午曾提示 12/16 退役，晚间只见免费标价，实际可用性未核 | 不共用截止时刻。[OpenKodo](./openkodo-models.md#openkodo-catalog-2026-12-16) 期后按钱包计费，未作付费调用 |
+| [Vercel Token Pass](https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass) · [B.AI](https://docs.b.ai/zh-Hans/llmservice/models/deepseek-v4-1-flash/) | 补录 12/15 Vercel Flash 别名已转 1214；B.AI 无后缀仍为 1017，两版均列[限时 5 折](https://docs.b.ai/zh-Hans/llmservice/promotions-and-pricing-notices/) | 同一模型别名不可跨平台推断版本；B.AI 优惠余额不足可按原价计费 |
+| [腾讯云个人版](https://cloud.tencent.com/document/product/1823/140042) | 托管 1017 三折已于 12:00 结束 | 托管 1214 三折至 12/31 12:00 |
+
+### 上午复核（历史快照，OpenKodo 短窗口以晚间为准）
 
 | 状态 | 平台 / 模块 | 本轮变动与官方口径 | 对选型与预算的影响 |
 | :---: | :--- | :--- | :--- |
