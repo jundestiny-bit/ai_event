@@ -25,7 +25,7 @@
   <rect width="1280" height="516" rx="14" fill="url(#bgM)"/>
   <rect x="1" y="1" width="1278" height="514" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
 
-  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">💰 四档预算 × 全栈 AI 选型 Bento 速查矩阵（2026-12-06 六维评分与实测口径）</text>
+  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">💰 四档预算 × 全栈 AI 选型 Bento 速查矩阵（2026-12-16 额度与活动补核）</text>
   <text x="28" y="58" fill="#94a3b8" font-size="12.5">覆盖 6 维评分 Coding Plan · 文本推理 · 语音 · 图像 · GPU · AI 网关 · 一图直达高性价比与 ZDR 方案</text>
 
   <!-- Column 1: $0 -->
@@ -37,7 +37,7 @@
   <text x="44" y="180" font-size="12.2" font-weight="600" fill="#f1f5f9">AWS Kiro Free (50 credits/月)</text>
   <text x="44" y="206" font-size="11" font-weight="700" fill="#6ee7b7">免费 API 池（12 月）</text>
   <text x="44" y="224" font-size="12.2" font-weight="600" fill="#f1f5f9">OpenRouter (25+ 模型 50/天)</text>
-  <text x="44" y="246" font-size="12.2" font-weight="600" fill="#f1f5f9">Perplexity DS/GLM 免费 (至12/15)</text>
+  <text x="44" y="246" font-size="12.2" font-weight="600" fill="#f1f5f9">Groq GPT OSS (各 100 次/日)</text>
   <text x="44" y="268" font-size="12.2" font-weight="600" fill="#f1f5f9">智谱 Flash / 硅基免费推理</text>
   <text x="44" y="294" font-size="11" font-weight="700" fill="#6ee7b7">新客体验金 / 免费云</text>
   <text x="44" y="312" font-size="12.2" font-weight="600" fill="#f1f5f9">阿里百炼 (每模型 100 万) · SCNet</text>
@@ -48,15 +48,15 @@
   <rect x="339" y="80" width="291" height="312" rx="12" fill="url(#gLow)" stroke="#3b82f6" stroke-width="1.2"/>
   <rect x="339" y="80" width="291" height="38" rx="12" fill="#3b82f6" fill-opacity="0.18"/>
   <text x="355" y="105" font-size="14.5" font-weight="700" fill="#60a5fa">💎 $0–$50/月 个人极客</text>
-  <text x="355" y="140" font-size="11" font-weight="700" fill="#93c5fd">S/A 级高杠杆 Coding</text>
-  <text x="355" y="158" font-size="12.2" font-weight="600" fill="#f1f5f9">OpenCode Go ($10 · 88分 · 31款)</text>
-  <text x="355" y="180" font-size="12.2" font-weight="600" fill="#f1f5f9">OpenDesign Go ($10→$220 · 87分)</text>
+  <text x="355" y="140" font-size="11" font-weight="700" fill="#93c5fd">A/B 级 Coding Plan</text>
+  <text x="355" y="158" font-size="12.2" font-weight="600" fill="#f1f5f9">OpenCode Go ($10 · 85分 · 31款)</text>
+  <text x="355" y="180" font-size="12.2" font-weight="600" fill="#f1f5f9">OpenDesign Go ($10·Eco $220·78分)</text>
   <text x="355" y="206" font-size="11" font-weight="700" fill="#93c5fd">高流量 / 隐私 / 观察</text>
-  <text x="355" y="224" font-size="12.2" font-weight="600" fill="#f1f5f9">Synthetic ($9·83) / NanoGPT ($12·81)</text>
+  <text x="355" y="224" font-size="12.2" font-weight="600" fill="#f1f5f9">Synthetic ($9·80) / NanoGPT ($12·76)</text>
   <text x="355" y="246" font-size="12.2" font-weight="600" fill="#fbbf24">OpenKodo Go ($9.9·42分·避坑观察)</text>
   <text x="355" y="272" font-size="11" font-weight="700" fill="#93c5fd">超低价文本 &amp; 国内 12 月折扣</text>
   <text x="355" y="290" font-size="12.2" font-weight="600" fill="#f1f5f9">DeepInfra 8B ($0.02/$0.04)</text>
-  <text x="355" y="312" font-size="12.2" font-weight="600" fill="#f1f5f9">腾讯云折抵(至12/15) / 千帆(至12/21)</text>
+  <text x="355" y="312" font-size="12.2" font-weight="600" fill="#f1f5f9">腾讯云托管 1214：三折至 12/31 中午</text>
   <text x="355" y="338" font-size="11" font-weight="700" fill="#93c5fd">语音 / 图像 / 入门 GPU</text>
   <text x="355" y="356" font-size="12.2" font-weight="600" fill="#f1f5f9">Soniox ($0.10/hr) / FLUX ($0.003)</text>
   <text x="355" y="376" font-size="12.2" font-weight="600" fill="#f1f5f9">RunPod 3090 ($0.22/hr)</text>

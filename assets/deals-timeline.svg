@@ -26,7 +26,7 @@
   <rect x="1" y="1" width="1118" height="463" rx="13" fill="none" stroke="#334155" stroke-width="1"/>
 
   <text x="32" y="38" fill="#f8fafc" font-size="19" font-weight="700">2026 年 12 月 AI 优惠、迁移与涨价时间轴（截止日预警）</text>
-  <text x="32" y="60" fill="#94a3b8" font-size="12.5">复核时间：2026-12-14 午后（北京时间）· 12/11 为已生效记录 · 12/13–15 集中截止与年底收官 · 详细条款见正文</text>
+  <text x="32" y="60" fill="#94a3b8" font-size="12.5">复核时间：2026-12-16 上午（北京时间）· 12/11–15 历史节点 · 12/16–18 近期窗口与年底收官 · 详细条款见正文</text>
 
   <!-- Legend -->
   <g transform="translate(32, 76)">
@@ -41,12 +41,12 @@
   </g>
 
   <!-- Exact scale: x=260 (12/11) to x=1060 (12/31), span=800px / 20 days = 40px/day -->
-  <!-- 12/11: 260 | 12/13: 340 | 12/14: 380 | 12/15: 420 | 12/18: 540 | 12/21: 660 | 12/25: 820 | 12/31: 1060 -->
+  <!-- 12/11: 260 | 12/13: 340 | 12/14: 380 | 12/16: 460 | 12/18: 540 | 12/21: 660 | 12/25: 820 | 12/31: 1060 -->
   <g stroke="#334155" stroke-width="1" stroke-dasharray="4,4">
     <line x1="260" y1="104" x2="260" y2="416"/>
     <line x1="300" y1="104" x2="300" y2="416"/>
     <line x1="340" y1="104" x2="340" y2="416"/>
-    <line x1="420" y1="104" x2="420" y2="416"/>
+    <line x1="460" y1="104" x2="460" y2="416"/>
     <line x1="540" y1="104" x2="540" y2="416"/>
     <line x1="660" y1="104" x2="660" y2="416"/>
     <line x1="820" y1="104" x2="820" y2="416"/>
@@ -57,7 +57,7 @@
     <text x="256" y="438" fill="#38bdf8" text-anchor="end">12/11</text>
     <text x="300" y="438" fill="#38bdf8">12/12</text>
     <text x="340" y="438" fill="#f87171">12/13</text>
-    <text x="420" y="438" fill="#fb923c">12/15</text>
+    <text x="460" y="438" fill="#fb923c">12/16</text>
     <text x="540" y="438">12/18</text>
     <text x="660" y="438">12/21</text>
     <text x="820" y="438">12/25</text>
@@ -72,17 +72,17 @@
   <!-- Row 2: 12/13 (260 -> 340, w=80) -->
   <text x="246" y="168" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Qoder M4 / SubQ / EvoLink</text>
   <rect x="260" y="152" width="80" height="22" rx="5" fill="#64748b"/>
-  <text x="350" y="167" fill="#fca5a5" font-size="11.5" font-weight="600">12/13：Qoder M4、CommandCode SubQ、EvoLink 已结束 · SubQ 直连标注日期已过，实扣待核</text>
+  <text x="350" y="167" fill="#fca5a5" font-size="11.5" font-weight="600">12/13：Qoder M4、EvoLink 及 CommandCode SubQ 原窗口结束 · SubQ 新窗口至 12/17 16:00</text>
 
   <!-- Row 3: 12/14 (260 -> 380, w=120) -->
-  <text x="246" y="206" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Groq / Copilot / Together</text>
+  <text x="246" y="206" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Copilot / Together / Argon</text>
   <rect x="260" y="190" width="120" height="22" rx="5" fill="url(#urgentGrad)"/>
-  <text x="390" y="205" fill="#fdba74" font-size="11.5" font-weight="600">12/14：Groq 限额调整待核 · Copilot 计划下线 6 款模型（含 Argon）· Together B200 后训练 $9/h 截止</text>
+  <text x="390" y="205" fill="#fdba74" font-size="11.5" font-weight="600">12/14：Copilot 计划下线 6 款模型 · Together B200 后训练 $9/h 截止 · 12/15 Argon 转 Carbon</text>
 
-  <!-- Row 4: 12/15 (260 -> 420, w=160) -->
-  <text x="246" y="244" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">腾讯云 / Argon / 限时优惠</text>
-  <rect x="260" y="228" width="160" height="22" rx="5" fill="url(#warnGrad)"/>
-  <text x="430" y="243" fill="#fde047" font-size="11.5" font-weight="600">12/15：腾讯云(12:00) · Argon 同价转 Carbon · 自助微调与 Lyria 退役 · Vercel Ember 限免、OpenKodo Astra 锁价截止</text>
+  <!-- Row 4: 12/16 (260 -> 460, w=200) -->
+  <text x="246" y="244" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">腾讯云 / Meta 限时优惠</text>
+  <rect x="260" y="228" width="200" height="22" rx="5" fill="url(#warnGrad)"/>
+  <text x="470" y="243" fill="#fde047" font-size="11.5" font-weight="600">12/16：腾讯云托管 1017 三折至 12:00 · Meta 直连 Ember 1.1 限免至 15:59</text>
 
   <!-- Row 5: 12/18 (260 -> 540, w=280) -->
   <text x="246" y="282" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Together Beam / OpenCode</text>
@@ -102,5 +102,5 @@
   <!-- Row 8: 12/31 (260 -> 1060, w=800) -->
   <text x="246" y="396" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">年底收官活动集群</text>
   <rect x="260" y="380" width="800" height="22" rx="5" fill="url(#stableGrad)"/>
-  <text x="660" y="395" fill="#0f172a" font-size="11.5" font-weight="700" text-anchor="middle">12/31 截止：Copilot Fusion 7 折 · OpenAI Fast mode · 腾讯云 Hy4 5 折 · SCNet MaaS · 百度 Mini 5 折</text>
+  <text x="660" y="395" fill="#0f172a" font-size="11.5" font-weight="700" text-anchor="middle">12/31：腾讯云托管 1214 三折至 12:00 · Copilot Fusion 7 折 · OpenAI Fast mode · Hy4 5 折 · SCNet · 百度 Mini</text>
 </svg>
