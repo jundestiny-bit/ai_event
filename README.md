@@ -16,11 +16,13 @@
 > [!IMPORTANT]
 > **2026-12-16 增量复核**（详情见 [12/16 变更记录](./changelog.md#review-2026-12-16)）
 > - 🆕 **[OpenCode Go](https://opencode.ai/inference/go/v1/models)**：Flash 1214 普通 / Fast 共用额度，基础 Go 分别折合 `$100 / $20` 每月。Fast 同时段单价翻倍，同样用量消耗的额度占比约为普通版的 **10 倍**。
-> - ⚠️ **[OpenKodo](./openkodo-models.md#openkodo-catalog-2026-12-16)**：Go 月上限 `$100 → $120`，但 5 小时 / 7 天上限降至 `$20 / $30`。Max / Ultra 已停新购，老订户可正常续费。Ember 1.1 公开接口已标仅钱包。
-> - ✅ **[腾讯云个人通用 Token Plan](https://cloud.tencent.com/document/product/1823/140042)**：托管 Flash 1017 / 1214 均为 3 折，分别至北京时间 **12/16、12/31 中午 12:00**；原厂直供不享此折扣。[百炼](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)个人版、团队版均已上线 1214，夜间限时 5 折。
+> - ⚠️ **[OpenKodo](./openkodo-models.md#openkodo-catalog-2026-12-16)**：新规下 Go 的 Flash 1017 / 1214 共享月等值上限 `$120`，5 小时 / 7 天改为 **`$18 / $36`**。旧订户未主动切换则本期沿用旧规。Max / Ultra 停新购，老订户可续费。
+> - **[OpenDesign](https://open-design.ai/zh/pricing/)**：Flash 1214 的 Go / Go Plus 月等值为 **`$140 / $190`**；活动周谷价折合 `$71.43 / $95.24`，不另赠、不重置。Go 的 `$220` 是 Eco 口径。
+> - **Ember 1.1**：[Meta 直连](https://dev.meta.ai/docs/pricing-rate-limits.md)限免已于北京 `12/16 15:59` 结束；[OpenRouter](https://openrouter.ai/meta/muse-ember-1.1:free) 免费 ID 有 12/16 退役提示，时刻待核；[OpenKodo](https://openkodo.ai/announcements/plan-upgrade-2026-12) 限免后只扣钱包。
+> - ✅ **[腾讯云个人通用 Token Plan](https://cloud.tencent.com/document/product/1823/140042)**：托管 Flash 1017 的 3 折已于北京 12/16 中午结束，1214 的 3 折持续至 **12/31 12:00**；原厂直供不享此折扣。[百炼](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)个人版、团队版均已上线 1214，夜间限时 5 折。
 > - 🌍 **海外 Coding Plan（暂无 S 级）**：`OpenCode Go (85, 31 款)` > `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B)` > `NanoGPT (76, B)` > `CodingPass (73, B · 扩容至 15/22/28 款)` > `CommandCode (63, C)`；**OpenKodo（42 / 2.1★ · ⚠️ 避坑观察）** 历史实测出现 **`4.96×–10.00×` 阴阳账单**。
 > - 🇨🇳 **国内 9 家独立体系（含 IDE 配套加分）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `腾讯云 (79)` = `阶跃 Step (79)` > `Kimi Code (78)` > `火山方舟 (77)` > `MiniMax (75)` > `百度千帆 (70)`。
-> - ⏰ **近期关键节点（北京）**：🔴 `12/16 15:59` Meta 直连 Ember 1.1 限免截止 · `12/17 00:00` Spark Contributor 按量 ID 停用 · CommandCode 限免：`12/17 16:00` SubQ、`12/22 08:00` Crux Alpha · `12/20` 硅基 Xing4.1 两折 · `12/21` 千帆及火山 M4 AFP · `12/24` 智谱 Flash · `12/25` CodingPass。更多见[活动时间线](./AI_PRICING_MASTER.md#91-近期截止与活跃窗口)。
+> - ⏰ **近期关键节点（北京）**：🔴 `12/17 00:00` Spark Contributor 按量 ID 停用 · CommandCode 限免：`12/17 16:00` SubQ、`12/22 08:00` Crux Alpha · `12/20` 硅基 Xing4.1 两折 · `12/21` 千帆及火山 M4 AFP · `12/24` 智谱 Flash · `12/25` CodingPass。更多见[活动时间线](./AI_PRICING_MASTER.md#91-近期截止与活跃窗口)。
 
 <details>
 <summary><b>🔎 展开查看：12/05 补充核验、12/03 技术细节 &amp; 已截止归档</b></summary>
@@ -44,7 +46,7 @@
 | 文档 | 最后复核 | 核心内容 |
 | :--- | :---: | :--- |
 | **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-16（1214 路由与优惠窗口）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
-| **[📝 changelog.md](./changelog.md)** | `2026-12-16（周三上午补核）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
+| **[📝 changelog.md](./changelog.md)** | `2026-12-16（周三晚间补核）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
 | **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-16（套餐新规与续费 · ⚠️ 避坑观察）` | **附录 A**：46 款接口目录、各档月与短时上限、Max / Ultra 续费及 Ember 钱包规则；保留 `12/11–12/15` 接口快照与实测倍率表 |
 
 ### 🏆 12 家在售 Coding Plan 6 维度评分 & 主体合规象限（+ 2 家停售/避坑）
