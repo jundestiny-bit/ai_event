@@ -4,8 +4,8 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--16-2563eb?style=flat-square)](./changelog.md#review-2026-12-16)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F16%20晚间补核-16a34a?style=flat-square)](#review-2026-12-16)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--17-2563eb?style=flat-square)](./changelog.md#review-2026-12-17)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F17%20上午补核-16a34a?style=flat-square)](#review-2026-12-17)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -15,6 +15,26 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="review-2026-12-17"></a>
+
+## 2026-12-17 增量复核（北京时间上午）
+
+| 平台 | 新口径 | 影响 |
+| :--- | :--- | :--- |
+| [Cline](https://cline.bot/) · [Replit 收购公告](https://x.com/pirroh/status/2133232238393503949) | 12/16 停止新注册，下月不自动续费；已有 Credits / ClinePass 可用至 **2027/01/15**，未公布具体时刻与时区 | 原 $9.99/月不再作为新订阅推荐。退款按控制台政策；ClinePass 用户将获 1 个月 Replit Pro 免费券，开源本地客户端仍可用 |
+| [Codex 桌面版](https://x.com/OpenAIDevs/status/2133268232807358505) | 未指定审批设置时默认 **Approve for me**；保留用户及 Business / Enterprise 管理员已选设置 | 使用 ChatGPT 登录时，不占用量的是自动审核本身，不是整个任务 |
+| [Claude Code 2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) / [2.1.350](https://github.com/anthropics/claude-code/releases/tag/v2.1.350) | 2.1.349 向 Pro / Max / Ultra 开放 MCP 事件订阅测试，须主动启用；支持单独指定搜索模型。2.1.350 修复可靠性问题 | 权限与版本更新，未见加量公告 |
+| [Gemini Live 发布](https://x.com/OfficialLoganK/status/2133291819282886742) | [Live 1](https://aistudio.google.com/docs/pricing#gemini-live-1) 音频按输入 / 输出 token 计；[Duplex 1](https://aistudio.google.com/docs/pricing#gemini-live-duplex-1) 纯音频 $0.09/分、带视频 $0.105/分，思考 token 另计 | Duplex 连接后静音也计时。两款均有免费层，不能据此推定零留存。另：[Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) 仅向获批的 Fairwind Beacon 防御合作伙伴开放 |
+| [OpenDesign TV 发布](https://x.com/OpenDesignHQ/status/2133171311048589313) | [开源工作流](https://github.com/nexu-io/opendesign-tv) 的 HappyWan / MAGI-2 标准组合，60 秒示例预算约 $3.00–5.10 | 不等于远程生成免费，也不等于订阅包含全部模型 |
+| [OpenRouter · Meta](https://openrouter.ai/meta/) | Muse Image 2 为 $0.01/张，Muse Video 2 为 $0.08/秒起 | 单独按图像与视频计费；与 Ember 文字模型不同 |
+| [OpenRouter · Raven 1](https://openrouter.ai/langchain/raven-1:free) | OpenRouter 在 X 宣布免费至 **12/31**，未公布截止时刻 / 时区 | 使用 `langchain/raven-1:free` 评估代理记录，不是免费聊天模型 |
+| [Vercel AI Gateway](https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free) | [Arrow 2.5](https://vercel.com/ai-gateway/models/quiverai/arrow-2.5) 限免至 **12/18**，未列时区；[Telos](https://vercel.com/ai-gateway/models/quiverai/arrow-2.5-telos) 价目页显示 $6 / $30 每百万输入 / 输出 token | 只将普通版纳入免费预算 |
+| [Meta 直连](https://dev.meta.ai/docs/pricing-rate-limits.md) · [CommandCode](https://commandcode.ai/models/subq-savant-1-4-free) | 北京 00:00 Spark 1.2 / 1.3 Contributor 按量 ID 已停用；16:00 SubQ Savant 1.4 本轮限免到期 | 前者需手动迁移至标准 ID，后者仅适用 CommandCode。本轮未发起付费调用 |
+
+[返回总纲](./AI_PRICING_MASTER.md#latest-change-2026-12-17) · [查看截止时间线](./AI_PRICING_MASTER.md#91-近期截止与活跃窗口)
 
 ---
 
