@@ -29,7 +29,9 @@
 
 ## 〇、本次变更（2026-12-17 增量复核）
 
-> [12/17 变更记录](./changelog.md#review-2026-12-17)：Cline 托管服务进入过渡期；更新 Codex 桌面审批、Claude Code 套餐权限、Gemini 实时语音计费、OpenDesign TV 与 Muse 图像视频成本，补录 Arrow 和 Raven 的限免窗口。北京时间上午复核，未调整订阅评分。
+> [12/17 下午补核](./changelog.md#review-2026-12-17)：[OpenKodo 注册与支付限制](#openkodo-review)、[OpenScale 旧 ID 迁移和决策模型价格](#71-推理云--gpu-云--ai-网关--图像)。
+>
+> [12/17 上午复核](./changelog.md#review-2026-12-17)：Cline 托管服务进入过渡期；更新 Codex 桌面审批、Claude Code 套餐权限、Gemini 实时语音计费、OpenDesign TV 与 Muse 图像视频成本，补录 Arrow 和 Raven 的限免窗口。未调整订阅评分。
 
 <a id="latest-change-2026-12-16"></a>
 
@@ -608,12 +610,15 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 ## 七、推理云 / GPU 云 / 语音 / 图像
 
-`复核 2026-11-30；Modal、Vercel 与 B.AI 补核 2026-12-16；OpenDesign TV、OpenRouter 与 Google 实时语音补核 2026-12-17` · `推理云 / GPU / 语音多为常规定价与免费额度，图像/视频部分含黑五窗口`
+`复核 2026-11-30；Modal、Vercel 与 B.AI 补核 2026-12-16；OpenScale、OpenDesign TV、OpenRouter、Vercel 与 Google 实时语音补核 2026-12-17` · `推理云 / GPU / 语音多为常规定价与免费额度，图像/视频部分含黑五窗口`
 
 ### 7.1 推理云 / GPU 云 / AI 网关 / 图像
 
 | 服务商 | 性价比款 / 公开价 | 备注 |
 | :--- | :--- | :--- |
+| **OpenScale · DeepSeek V4.1 Flash** | [每百万输入 / 缓存读 / 输出](https://openscale.so/models/deepseek-v4.1-flash)：普通版 **$0.06 / $0.003 / $0.24**，Fast **$0.28 / $0.028 / $1.10** | [12/16 14:30 北京时间](https://openscale.so/changelog) 退役 0910、1017 固定 ID，普通请求转至 `deepseek/deepseek-v4.1-flash`（1214），快速请求转至同名加 `:fast`（版本表仍标 1017）。两者都会滚动更新，复现实验需另记实际版本 |
+| **TypeSafe · Jev 1.16** | [Vercel](https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway) `typesafe-ai/jev-1.16.0` 输入半价至 **12/31**，每百万输入 **$0.021**、输出免费；[OpenRouter](https://openrouter.ai/typesafe/jev-1.16) `typesafe/jev-1.16` 首页同价，服务商表仍列输入 $0.042，实扣与截止时间待核 | 用于分类、路由和图像定位。升级后同一输入的概率可能变化，应重新验证旧阈值；两个平台的活动期限和留存条款分别核对 |
+| **OpenRouter · Sage 2** | [`levanto/sage2`](https://openrouter.ai/levanto/sage2) 每百万输入 / 输出 **$0.10 / $1** | 文本决策模型，返回选项、概率或分数，不生成聊天回复 |
 | **OpenDesign TV** | [开源项目](https://github.com/nexu-io/opendesign-tv)可配合 Codex / Claude Code；项目列出的标准组合 HappyWan / MAGI-2 分别为 **$0.045 / $0.080 每秒**，60 秒样片估算约 **$3.00–5.10** | 这是项目方的示例预算，不是包价。开源工作流不等于远程生成免费；重试和其他素材另核，不据此推定 OpenDesign Go 包含这些调用 |
 | **OpenRouter · Muse Image 2 / Video 2** | [Meta 模型目录](https://openrouter.ai/meta/)：图像生成与编辑 **$0.01/张**，视频 **$0.08/秒起** | 按起价估算，10 秒视频约 $0.80 起；这是聚合路由报价，与 Muse Ember 文本限免无关 |
 | **Cerebras** | 公开价表现：GPT OSS 120B **$0.35 / $0.75**、Qwen 3.8 27B **$0.99 / $1.49**；**删除 Llama 3.1 8B / 70B 旧价** | 价目页未直出表格；新用户 $5 促销信用；主打低延迟 |
@@ -750,6 +755,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 🟢 | **12/25–12/26** | **CodingPass** 早鸟 12/25 截止，12/26 起涨价生效（Go $20、Plus $40 `+33.3%`、Studio $299） |
 | 🟢 | **12/28** | [Cloudflare Workers AI](https://developers.cloudflare.com/changelog/post/2026-12-14-deepseek-v4.1-flash-1214-workers-ai/) 将 Flash 1017 旧 ID 自动指向 1214，单价不变；需复现旧版时不能再靠该 ID 固定版本 |
 | 🟢 | **12/31 12:00（北京）** | [腾讯云个人通用 Token Plan](https://cloud.tencent.com/document/product/1823/140042) 托管 Flash 1214 的 3 折、Kimi K2.8 Preview 的 8 折截止 |
+| 🟢 | **12/31** | [Vercel AI Gateway · Jev 1.16](https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway) 输入半价截止，未列时刻或时区；不是 OpenRouter 的截止公告 |
 | 🟢 | **12/31** | [OpenRouter Raven 1 免费 ID](https://openrouter.ai/langchain/raven-1:free) 评估代理运行记录；X 公告未列截止时刻，见 §8.2 |
 | 🟢 | **12/31** | 已建 ChatGPT Business 每周加量及全工作区 Fast mode 优惠结束；**Anthropic Claude Security 企业促销**（连续 2 月最高 `$25K/月`）结束；**Google AI 学生 12 个月免费计划**（美区 AI Pro / 海外 140+ 市场 AI Plus）申领截止；**Copilot Fusion 30% off 结束**；**Runway** 合作码 `MORNINGBREW` 首月 75 折结束；**APIXO**（07:59 PT）、**SCNet MaaS**、**硅基流动新人实名代金券**、**腾讯云 TokenHub 旗舰 Hy4 按量 5 折（23:59:59 北京）**、**百度 Mini ¥4.9 5 折**（23:59）结束；**Google Cloud Gemini 3.8/3.7/3.6 Flash** 合格 PT 支出 50% 返积分、**七牛云 Conatus**（23:59 北京）及 **Deepgram Flux TTS** 1:1 credits 活动结束 |
 | 🟢 | **2027/01/01 00:00（北京，跨年）** | [百炼 Token Plan 个人版](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview) Lite / Essential 新用户限时价截止，关联账号均须未购过个人版 |
@@ -955,6 +961,8 @@ flowchart LR
 <a id="openkodo-risk"></a>
 
 ### 11.1 OpenKodo（openkodo.dev）—「⚠️ 避坑观察：恢复评分 `42 / 2.1★`（中立定性 + 风险提示）」
+
+> **12/17 注册与支付**：[OpenKodo](https://x.com/OpenKodo/status/2133449284045713689) 预告将暂停接收来自中国的新用户，未说明具体生效时间，现有用户不受这项限制。[Amex 支付](https://x.com/OpenKodo/status/2133426976715325825) 已临时暂停；使用该卡续费需另核支付方式。见[附录 A](./openkodo-models.md#openkodo-access-2026-12-17)。
 
 > **⚖️ `2026-12-14` 中立恢复评分：`42 / 100`（`2.1★` · `杠杆 20/35 + 透明 2/18 + 稳定 2/13 + 覆盖 8/12 + 生态 7/12 + 合规 3/10`）**：鉴于目录稳于 `46` 款、新增 `Lite/Ultra` 档且开源 Flash 系（周一 `0.98×–1.27×`）及 `muse-ember-1.1`（`0 micros`）趋稳，恢复量化评分；但 `12/14 09:32` 实测 **`6.2-astra 10.00×` / `6.3-astra 5.24×` / `sol 5.88×` 阴阳账单未修**、`gpt-6-luna 404`、老订户 `12/12` 砍额与实体空白风险仍在，继续列于避坑警示区。
 
