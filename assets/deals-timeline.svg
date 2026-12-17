@@ -26,7 +26,7 @@
   <rect x="1" y="1" width="1118" height="463" rx="13" fill="none" stroke="#334155" stroke-width="1"/>
 
   <text x="32" y="38" fill="#f8fafc" font-size="19" font-weight="700">2026 年 12 月 AI 优惠、迁移与涨价时间轴（截止日预警）</text>
-  <text x="32" y="60" fill="#94a3b8" font-size="12.5">复核时间：2026-12-16 晚间（北京时间）· 12/11–15 历史节点 · 12/16–18 近期窗口与年底收官 · 详细条款见正文</text>
+  <text x="32" y="60" fill="#94a3b8" font-size="12.5">复核时间：2026-12-17 上午（北京时间）· 12/11–15 历史节点 · 12/16–18 近期窗口与年底收官 · 详细条款见正文</text>
 
   <!-- Legend -->
   <g transform="translate(32, 76)">
@@ -72,22 +72,22 @@
   <!-- Row 2: 12/13 (260 -> 340, w=80) -->
   <text x="246" y="168" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Qoder M4 / SubQ / EvoLink</text>
   <rect x="260" y="152" width="80" height="22" rx="5" fill="#64748b"/>
-  <text x="350" y="167" fill="#fca5a5" font-size="11.5" font-weight="600">12/13：Qoder M4、EvoLink 及 CommandCode SubQ 原窗口结束 · SubQ 新窗口至 12/17 16:00</text>
+  <text x="350" y="167" fill="#fca5a5" font-size="11.5" font-weight="600">12/13：Qoder M4、EvoLink 及 CommandCode SubQ 原窗口结束</text>
 
   <!-- Row 3: 12/14 (260 -> 380, w=120) -->
   <text x="246" y="206" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Copilot / Together / Argon</text>
-  <rect x="260" y="190" width="120" height="22" rx="5" fill="url(#urgentGrad)"/>
+  <rect x="260" y="190" width="120" height="22" rx="5" fill="#64748b"/>
   <text x="390" y="205" fill="#fdba74" font-size="11.5" font-weight="600">12/14：Copilot 计划下线 6 款模型 · Together B200 后训练 $9/h 截止 · 12/15 Argon 转 Carbon</text>
 
-  <!-- Row 4: 12/16 (260 -> 460, w=200) -->
-  <text x="246" y="244" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">腾讯云 / Meta 限时优惠</text>
-  <rect x="260" y="228" width="200" height="22" rx="5" fill="url(#warnGrad)"/>
-  <text x="470" y="243" fill="#fde047" font-size="11.5" font-weight="600">12/16 已结束：腾讯云托管 1017 三折（12:00）· Meta 直连 Ember 1.1 限免（15:59）</text>
+  <!-- Row 4: 12/17 (260 -> 500, w=240) -->
+  <text x="246" y="244" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Meta / CommandCode</text>
+  <rect x="260" y="228" width="240" height="22" rx="5" fill="url(#urgentGrad)"/>
+  <text x="510" y="243" fill="#fde047" font-size="11.5" font-weight="600">12/17：00:00 Spark Contributor 按量 ID 已停用 · 16:00 SubQ 限免截止</text>
 
   <!-- Row 5: 12/18 (260 -> 540, w=280) -->
-  <text x="246" y="282" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Together Beam / OpenCode</text>
+  <text x="246" y="282" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">Vercel / Together / Kimi</text>
   <rect x="260" y="266" width="280" height="22" rx="5" fill="url(#warnGrad)"/>
-  <text x="550" y="281" fill="#fde68a" font-size="11.5" font-weight="600">12/18：Together Beam-1.0 退出 Serverless · 12/22 OpenCode Step 5 加量止</text>
+  <text x="550" y="281" fill="#fde68a" font-size="11.5" font-weight="600">12/18：Arrow 2.5 限免止 · Beam 退出 Serverless · 20:00 Kimi k3 旧 ID 下线</text>
 
   <!-- Row 6: 12/21 (260 -> 660, w=400) -->
   <text x="246" y="320" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="end">百度千帆双十二专场</text>
