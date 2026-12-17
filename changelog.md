@@ -5,7 +5,7 @@
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
 [![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--17-2563eb?style=flat-square)](./changelog.md#review-2026-12-17)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F17%20上午补核-16a34a?style=flat-square)](#review-2026-12-17)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F17%20下午补核-16a34a?style=flat-square)](#review-2026-12-17)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -20,7 +20,18 @@
 
 <a id="review-2026-12-17"></a>
 
-## 2026-12-17 增量复核（北京时间上午）
+## 2026-12-17 增量复核（北京时间）
+
+### 下午补核
+
+| 平台 | 新口径 | 影响 |
+| :--- | :--- | :--- |
+| OpenKodo | [13:00 暂停 Amex 支付](https://x.com/OpenKodo/status/2133426976715325825)；[14:28 预告将暂停接收来自中国的新用户](https://x.com/OpenKodo/status/2133449284045713689) | 新用户限制未列生效时刻，官方称现有用户不受该限制；支付暂停另计。[附录](./openkodo-models.md#openkodo-access-2026-12-17)另列延迟反馈与钱包实测 |
+| [OpenScale](https://openscale.so/changelog) | 补录 12/16 14:30 的 Flash 0910 / 1017 固定 ID 退役。普通版、Fast 分别转至各自的滚动 ID | [版本表](https://openscale.so/models/deepseek-v4.1-flash)分别标为 1214、1017。旧配置即使调用成功，也不能保证复现旧版本 |
+| Jev 1.16 | [Vercel](https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway) 半价至 12/31；[OpenRouter](https://openrouter.ai/typesafe/jev-1.16) 同样展示半价，但服务商表仍列原价 | 两站活动标价均为每百万输入 $0.021、输出 $0；截止日期不跨平台套用 |
+| [OpenRouter · Sage 2](https://openrouter.ai/levanto/sage2) | 12/17 上架文本决策模型，每百万输入 / 输出 $0.10 / $1 | 返回选项、概率或分数，不用于生成聊天回复 |
+
+### 上午复核
 
 | 平台 | 新口径 | 影响 |
 | :--- | :--- | :--- |
