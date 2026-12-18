@@ -4,7 +4,7 @@
 
 **全面追踪大模型订阅、Coding Plan、API 中转与推理云的真实定价、额度矩阵与窗口状态**
 
-[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--17-2563eb?style=flat-square)](#latest-change-2026-12-17)
+[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--18-2563eb?style=flat-square)](#latest-change-2026-12-18)
 [![Black Friday](https://img.shields.io/badge/黑五-2026--11--27-111827?style=flat-square)](#九黑五--网一活动时间线)
 [![Cyber Monday](https://img.shields.io/badge/网一-2026--11--30%20已收官-64748b?style=flat-square)](#九黑五--网一活动时间线)
 [![Coding Plans](https://img.shields.io/badge/Coding%20Plan-12%2B2%20家对比-16a34a?style=flat-square)](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)
@@ -13,7 +13,7 @@
 
 ---
 
-**快速直达**：[〇、本次变更](#latest-change-2026-12-17) · [一、TL;DR](#一快速结论tldr) · [二、12+2 家 Coding Plan](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)（[评分总表](#214-订阅制横向推荐与-6-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
+**快速直达**：[〇、本次变更](#latest-change-2026-12-18) · [一、TL;DR](#一快速结论tldr) · [二、12+2 家 Coding Plan](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)（[评分总表](#214-订阅制横向推荐与-6-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
 
 </div>
 
@@ -25,9 +25,15 @@
 
 ---
 
+<a id="latest-change-2026-12-18"></a>
+
+## 〇、本次变更（2026-12-18 上午复核）
+
+> 对照[原厂与 OpenRouter 的 Mistral 5 预览价](#mistral-5-preview)，归档 CommandCode SubQ 免费窗口，区分 Vercel Audited ZDR 的两档路由。Antigravity、OpenCode、Claude Code 和可移植 hooks 的适用范围见[变更记录](./changelog.md#review-2026-12-18)；不据此改订阅评分或额度。
+
 <a id="latest-change-2026-12-17"></a>
 
-## 〇、本次变更（2026-12-17 增量复核）
+### 前次变更（2026-12-17 增量复核）
 
 > [12/17 下午补核](./changelog.md#review-2026-12-17)：[OpenKodo 注册与支付限制](#openkodo-review)、[OpenScale 旧 ID 迁移和决策模型价格](#71-推理云--gpu-云--ai-网关--图像)。
 >
@@ -260,7 +266,7 @@
 
 - **[订阅窗口](https://commandcode.ai/docs/resources/pricing-limits)**：5h / 周上限按首次使用起算，Go **$3 / $6**，GOAT 最高 **$20 / $50**，Pro 最高 **$22 / $55**，Max 10× **$45 / $90**，Max 20× **$90 / $180**。仅限制订阅内赠额，不是额外额度。
 - **[Flash 1214](https://commandcode.ai/models/deepseek-v4-1-flash-1214)** 与 [Latest](https://commandcode.ai/models/deepseek-v4-1-flash) 模型卡共用 `deepseek/deepseek-v4.1-flash`，并非锁版 ID。Go / GOAT / Pro 此模型的[月用量上限](https://commandcode.ai/docs/resources/pricing-limits)分别为 **$10 / $100 / $110**，不据此推定 Ultra Fast 也已升级。
-- **[限免](https://commandcode.ai/docs/provider)**：SubQ Savant 1.4 至北京 `12/17 16:00`，Crux Alpha 至 `12/22 08:00`。免费 ID、余额和次数见 §8.2；不改变 Go 的 API 权限。
+- **[限免](https://commandcode.ai/docs/provider)**：SubQ Savant 1.4 已于北京 `12/17 16:00` 截止，Crux Alpha 至 `12/22 08:00`。免费 ID、余额和次数见 §8.2；不改变 Go 的 API 权限。
 - ⚠️ 实测与工程异常提醒：**下午延迟 10–40 秒；控制台 `/internal/usage` 存在统计不同步；Agent 长循环或恢复会话因 TTL（10–60 分钟）/前缀变动频繁失效暴扣输入 token（GitHub `#392`）；社区反馈账单/退款工单处理耗时数周**。
 
 ### 2.5 Atlas Cloud Coding Plan（atlascloud.ai）—「机制最像主打四家的竞品」🥈 82 / 4.1★
@@ -616,6 +622,9 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 | 服务商 | 性价比款 / 公开价 | 备注 |
 | :--- | :--- | :--- |
+| <a id="mistral-5-preview"></a>**Mistral 5 预览 · 原厂** | [Flash / Nano](https://mistral.ai/news/mistral-5/) 每百万 token 按输入 / 缓存读取 / 输出分别为 **$0.21 / $0.025 / $0.60**、**$0.105 / $0.0125 / $0.30** | 12/17 发布；这是两个独立模型的预览 API 价，并非订阅额度 |
+| **OpenRouter · Mistral 5 Flash** | [标准路由](https://openrouter.ai/mistralai/mistral-5-flash)首发五折：**$0.105 / $0.0125 / $0.30**；欧洲区域路由 **$0.1155 / $0.01375 / $0.33**（同上顺序） | 折扣截止未公布。标准路由与原厂 Nano 价格相同，不代表同一模型 |
+| **Vercel · Audited ZDR** | [Standard 可含未经独立审计的指定 ZDR 服务商；Strict 只走已公开独立审计的服务商](https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway) | 正常路由和故障转移均受 Strict 约束；首批 Baseten、Modal，不代表每款模型或账户都可用 |
 | **OpenScale · DeepSeek V4.1 Flash** | [每百万输入 / 缓存读 / 输出](https://openscale.so/models/deepseek-v4.1-flash)：普通版 **$0.06 / $0.003 / $0.24**，Fast **$0.28 / $0.028 / $1.10** | [12/16 14:30 北京时间](https://openscale.so/changelog) 退役 0910、1017 固定 ID，普通请求转至 `deepseek/deepseek-v4.1-flash`（1214），快速请求转至同名加 `:fast`（版本表仍标 1017）。两者都会滚动更新，复现实验需另记实际版本 |
 | **TypeSafe · Jev 1.16** | [Vercel](https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway) `typesafe-ai/jev-1.16.0` 输入半价至 **12/31**，每百万输入 **$0.021**、输出免费；[OpenRouter](https://openrouter.ai/typesafe/jev-1.16) `typesafe/jev-1.16` 首页同价，服务商表仍列输入 $0.042，实扣与截止时间待核 | 用于分类、路由和图像定位。升级后同一输入的概率可能变化，应重新验证旧阈值；两个平台的活动期限和留存条款分别核对 |
 | **OpenRouter · Sage 2** | [`levanto/sage2`](https://openrouter.ai/levanto/sage2) 每百万输入 / 输出 **$0.10 / $1** | 文本决策模型，返回选项、概率或分数，不生成聊天回复 |
@@ -697,7 +706,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **OpenRouter · Raven 1** | [`langchain/raven-1:free`](https://openrouter.ai/langchain/raven-1:free) 对代理运行记录（消息、工具调用与结果）评分、分类，不生成聊天回复。OpenRouter 在 X 宣布免费至 **12/31**，未列时刻 / 时区。仅指免费 ID；先脱敏工具结果，不把限免视为零留存承诺 |
 | **OpenRouter** | 25+ 免费模型：20 req/min、50/天；充值 ≥$10 → 1,000/天；[Muse Ember 1.1 免费路由](https://openrouter.ai/meta/muse-ember-1.1:free) `meta/muse-ember-1.1:free`：北京 12/16 15:29 观察到 12/16 退役提示，晚间页面仍显示 Free，未复现该提示。标价为零不证明端点可用，确切停服时刻、时区待核，不能套用 Meta 直连时间。[Tinsel Alpha](https://openrouter.ai/stealth/tinsel-alpha) 已披露为同款模型，旧匿名 ID 不等于当前免费 ID。 |
 | **SubQ Savant 1.4（直连）** | [官网](https://subq.ai/)标注的 **`⚫ 12/13`** 免费日期已过（未公布时刻、时区）；[直连模型表](https://docs.subq.ai/using-the-api/models/#subq-savant-14)仍标 Free，是否延长或转付费待核。[发布公告](https://subq.ai/introducing-subq-savant#pricing)所列未缓存输入 / 缓存读 / 输出 `$0.10 / $0.01 / $0.50` 每百万 tokens 为公布基准价，非活动后实扣记录；日期不套用到 OpenCode / OpenKodo |
-| **CommandCode（SubQ / Crux）** | [SubQ](https://commandcode.ai/models/subq-savant-1-4-free) `subquadratic/subq-savant-1.4:free`：**1,000 次/日，至北京 12/17 16:00**（原 2,000 次/日窗口已过），可选 `CMD_ZDR=1`。[Crux](https://commandcode.ai/models/crux-alpha-free) `stealth/crux-alpha:free`：**500 次/日，至北京 12/22 08:00**。[活动说明](https://commandcode.ai/docs/resources/pricing-limits)：按账号每日北京 08:00 重置，启动会话须有 $1 点数，免费请求不扣点。Go 仅限自家客户端 |
+| **CommandCode（SubQ / Crux）** | SubQ 原免费窗口已于北京 **12/17 16:00** 结束；[当前目录](https://commandcode.ai/models)中常规版输入 / 输出为 **$0.10 / $0.50** 每百万 token，不将旧免费 ID 视为自动转付费。[Crux](https://commandcode.ai/models/crux-alpha-free) `stealth/crux-alpha:free`：**500 次/日，至北京 12/22 08:00**。[活动说明](https://commandcode.ai/docs/resources/pricing-limits)：按账号每日北京 08:00 重置，启动会话须有 $1 点数，免费请求不扣点。Go 仅限自家客户端 |
 | **CommandCode（Ember）** | `meta/muse-ember-1.1:free` 原窗口至 12/15；[标准 ID](https://commandcode.ai/models/muse-ember-1-1) `meta/muse-ember-1.1` 公示每百万输入 / 缓存读 / 输出 **$0.07 / $0.002 / $0.35**，不推定原免费 ID 自动转付费 |
 | **Vercel AI Gateway** | [Muse Ember 1.1](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free) 使用 `meta/muse-ember-1.1`（无 `:free`），**原限免至 12/15，按公告随后自动转标准计费**，未公布时刻、时区。[网页搜索](https://vercel.com/ai-gateway/models/meta/muse-ember-1.1)另计 $2.50/千次；ZDR 资格见 §7.1。另据模型 FAQ，[DeepSeek V4.1 Flash 1017](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1017)、[1214](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1214) 与 [1017 Fast](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1017-fast) 均不适用每 30 天 `$5` 的免费点数，须用已购额度 |
 | **[MoonMath Zro](https://zro.moonmath.ai/pricing)** | DeepSeek V4.1 Flash 有每日免费额度，每天重置；未公布具体用量或重置时刻。[隐私说明](https://zro.moonmath.ai/privacy)明确免费日额度请求的内容与日志可能留存，不能按付费请求的零留存口径使用 |
@@ -744,10 +753,10 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | ⚫ | **12/16 15:59（北京）** | [Meta Model API](https://dev.meta.ai/docs/pricing-rate-limits.md) 的 `muse-ember-1.1` 限免已结束，转标准价；[OpenRouter](https://openrouter.ai/meta/muse-ember-1.1:free) 免费 ID 的 12/16 退役提示未列时刻，不能套用 15:59 |
 | ⚫ | **12/16** | [Cline](https://cline.bot/) 已停止新注册，托管余额与订阅过渡期见 2027/01/15 |
 | ⚫ | **12/17 00:00（北京）** | [Meta](https://dev.meta.ai/docs/pricing-rate-limits.md) 已停用 Model API 与 Muse Code 按量的两个 Spark Contributor ID，须手动改为 Standard；订阅不受影响 |
-| 🔴 | **12/17 16:00（北京）** | [CommandCode SubQ Savant 1.4](https://commandcode.ai/models/subq-savant-1-4-free) 本轮限免截止，1,000 次/账户/日；不适用于 SubQ 直连 |
-| 🟡 | **12/18** | [Vercel AI Gateway](https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free) Arrow 2.5 限免截止，时区未公布；Telos 口径见 §8.2 |
-| 🟡 | **12/18** | [Together AI](https://docs.together.ai/docs/deprecations#scheduled-deprecations) `reflection/Beam-1.0-501B-A23B` 退出 Serverless，仍支持按需专用端点，建议换 `thinkingmachines/Inkling-2-Small`；未公布具体时刻 |
-| 🟡 | **12/18 20:00（北京）** | [Kimi Code Plan](https://www.kimi.com/code/docs/kimi-code/models.html) 下线 `k3`、`k3-256k`，需更换模型配置 |
+| ⚫ | **12/17 16:00（北京）** | [CommandCode SubQ Savant 1.4](https://commandcode.ai/models) 本轮限免已结束，原为 1,000 次/账户/日；不适用于 SubQ 直连 |
+| 🔴 | **12/18** | [Vercel AI Gateway](https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free) Arrow 2.5 限免截止，时区未公布；Telos 口径见 §8.2 |
+| 🔴 | **12/18** | [Together AI](https://docs.together.ai/docs/deprecations#scheduled-deprecations) `reflection/Beam-1.0-501B-A23B` 退出 Serverless，仍支持按需专用端点，建议换 `thinkingmachines/Inkling-2-Small`；未公布具体时刻 |
+| 🔴 | **12/18 20:00（北京）** | [Kimi Code Plan](https://www.kimi.com/code/docs/kimi-code/models.html) 下线 `k3`、`k3-256k`，需更换模型配置 |
 | 🟢 | **12/20 07:59（北京）** | [Cuddler Platform](https://platform.cuddler.ai/docs/changelog) Kling 4.0 Flash 首发半价结束；活动预算可能提前用完 |
 | 🟢 | **12/21** | **百度千帆** 双十二新客 5 折 / 老客首续 6 折结束；**火山方舟个人 Agent Plan** MiniMax M4 AFP 8 折（`12/08–12/21`）结束 |
 | 🟢 | **12/22 08:00（北京）** | [CommandCode Crux Alpha](https://commandcode.ai/models/crux-alpha-free) 限免截止，500 次/账户/日 |
@@ -1168,5 +1177,6 @@ flowchart LR
 | 12.15 | 1214 迁移、限流与计费 | OpenKodo 套餐、OpenCode 路由与 OpenDesign 倍率分列；补 Groq、Meta、ChatGPT / Codex 与 Cloudflare。见 [12/15 变更记录](./changelog.md#review-2026-12-15) |
 | 12.16 | 1214 新路由与额度窗口 | OpenKodo 短窗口、Ember 分渠道、OpenDesign 月等值与活动周、Vercel、B.AI、OpenCode Go Fast、CommandCode、腾讯云与百炼。见 [12/16 变更记录](./changelog.md#review-2026-12-16) |
 | 12.17 | 托管服务过渡与新计费口径 | Cline、Codex、Claude Code、Gemini 实时语音与 Titanium、OpenDesign TV、Muse、Arrow 与 Raven。见 [12/17 变更记录](./changelog.md#review-2026-12-17) |
+| 12.18 | 预览模型与窗口到期 | Mistral 5 原厂预览价与 OpenRouter 标准 / 区域折扣；CommandCode SubQ 结束；Vercel 独立审计范围。见 [12/18 变更记录](./changelog.md#review-2026-12-18) |
 
 </details>

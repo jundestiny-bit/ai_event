@@ -4,7 +4,7 @@
 
 **定时巡检并复核 AI 大模型厂商、Coding Plan 订阅、推理云及 API 聚合平台的真实定价、优惠窗口与避坑情报**
 
-[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--17-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-17)
+[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--18-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-18)
 [![Update Cadence](https://img.shields.io/badge/更新机制-定时巡检-16a34a?style=for-the-badge)](#-定时更新与维护约定)
 [![Window](https://img.shields.io/badge/当前窗口-双12%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
 [![PRs Welcome](https://img.shields.io/badge/社区纠错-PRs%20Welcome-ea580c?style=for-the-badge)](https://github.com/jundestiny-bit/ai_event/pulls)
@@ -14,6 +14,12 @@
 </div>
 
 > [!IMPORTANT]
+> **2026-12-18 上午 · [本次复核](./changelog.md#review-2026-12-18)**
+>
+> - **Mistral 5 Flash 预览**：[OpenRouter 标准路由](https://openrouter.ai/mistralai/mistral-5-flash)输入 / 输出每百万 token 为 **$0.105 / $0.30**，比[原厂](https://mistral.ai/news/mistral-5/)低一半；未公布结束时间，区域路由另计。
+> - **限免到期**：[CommandCode](https://commandcode.ai/models) 的 SubQ 免费窗口已过，当前常规版标价 **$0.10 / $0.50**；Crux Alpha 是另一项活动，至北京 **12/22 08:00**。Arrow 2.5 的官方截止日是 **12/18**，没有精确时刻。
+> - **Vercel 网关**：[Strict](https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway) 将正常请求和故障转移都限于独立审计过的供应商；Standard 范围更广。本轮客户端更新不是订阅提额公告。
+>
 > **2026-12-17 增量复核**（北京时间下午补核 · [本次变更](./changelog.md#review-2026-12-17)）
 >
 > - **[OpenKodo](./openkodo-models.md#openkodo-access-2026-12-17)**：官方称即将暂停接收来自中国的新用户，未公布生效时间，现有用户不受这项限制。Amex 支付已临时暂停。
@@ -30,7 +36,7 @@
 > - ✅ **[腾讯云个人通用 Token Plan](https://cloud.tencent.com/document/product/1823/140042)**：托管 Flash 1017 的 3 折已于北京 12/16 中午结束，1214 的 3 折持续至 **12/31 12:00**；原厂直供不享此折扣。[百炼](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)个人版、团队版均已上线 1214，夜间限时 5 折。
 > - 🌍 **海外 Coding Plan（暂无 S 级）**：`OpenCode Go (85, 31 款)` > `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B)` > `NanoGPT (76, B)` > `CodingPass (73, B · 扩容至 15/22/28 款)` > `CommandCode (63, C)`；**OpenKodo（42 / 2.1★ · ⚠️ 避坑观察）** 历史实测出现 **`4.96×–10.00×` 阴阳账单**。
 > - 🇨🇳 **国内 9 家独立体系（含 IDE 配套加分）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `腾讯云 (79)` = `阶跃 Step (79)` > `Kimi Code (78)` > `火山方舟 (77)` > `MiniMax (75)` > `百度千帆 (70)`。
-> - ⏰ **近期关键节点（时刻按北京）**：⚫ `12/17 00:00` Spark Contributor 按量 ID 已停用 · 🔴 `12/17 16:00` CommandCode SubQ 限免截止 · `12/18` Vercel Arrow 2.5 限免截止（时区未公布） · `12/20` 硅基 Xing4.1 两折 · `12/21` 千帆及火山 M4 AFP · `12/22 08:00` Crux Alpha · `12/24` 智谱 Flash · `12/25` CodingPass。更多见[活动时间线](./AI_PRICING_MASTER.md#91-近期截止与活跃窗口)。
+> - ⏰ **近期关键节点（时刻按北京）**：⚫ `12/17 00:00` Spark Contributor 按量 ID 已停用 · ⚫ `12/17 16:00` CommandCode SubQ 限免已结束 · `12/18` Vercel Arrow 2.5 限免截止（时区未公布） · `12/20` 硅基 Xing4.1 两折 · `12/21` 千帆及火山 M4 AFP · `12/22 08:00` Crux Alpha · `12/24` 智谱 Flash · `12/25` CodingPass。更多见[活动时间线](./AI_PRICING_MASTER.md#91-近期截止与活跃窗口)。
 
 <details>
 <summary><b>🔎 展开查看：12/05 补充核验、12/03 技术细节 &amp; 已截止归档</b></summary>
@@ -53,8 +59,8 @@
 
 | 文档 | 最后复核 | 核心内容 |
 | :--- | :---: | :--- |
-| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-17（订阅、模型迁移与限时优惠）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
-| **[📝 changelog.md](./changelog.md)** | `2026-12-17（周四下午补核）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
+| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-18（预览价、限免与网关策略）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
+| **[📝 changelog.md](./changelog.md)** | `2026-12-18（周五上午复核）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
 | **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-17（注册与支付限制 · ⚠️ 避坑观察）` | **附录 A**：46 款接口目录、各档月与短时上限、Max / Ultra 续费及 Ember 钱包规则；保留 `12/11–12/15` 接口快照与实测倍率表 |
 
 ### 🏆 12 家在售 Coding Plan 6 维度评分 & 主体合规象限（+ 2 家停售/避坑）
@@ -76,7 +82,7 @@
 
 | 你的需求 | 推荐入口 |
 | :--- | :--- |
-| **只看本期变了什么** | [changelog.md · 2026-12-17 复核](./changelog.md#review-2026-12-17)（带复核时间，只列真实变动） |
+| **只看本期变了什么** | [changelog.md · 2026-12-18 复核](./changelog.md#review-2026-12-18)（带复核时间，只列真实变动） |
 | **只想看结论 / 值不值得买** | [总纲 · 一、快速结论（TL;DR）](./AI_PRICING_MASTER.md#一快速结论tldr) + [10.5 选型结论](./AI_PRICING_MASTER.md#selection-summary-105) |
 | **查 12+2 家 Coding Plan 评分与对比** | [总纲 · 二、订阅制 Coding Plan](./AI_PRICING_MASTER.md#二订阅制-coding-plan12-家在售--2-家避坑停售归档) · [2.14 6 维度评分总表](./AI_PRICING_MASTER.md#214-订阅制横向推荐与-6-维度评分总表) · [10 秒决策树](./AI_PRICING_MASTER.md#101-横向选型订阅制) |
 | **查某个官方 / 中转 / 国内平台价格** | [三、编程工具](./AI_PRICING_MASTER.md#三编程工具--国内-coding-plan) · [四、大厂官方](./AI_PRICING_MASTER.md#四大厂官方订阅与-api) · [五、国内平台](./AI_PRICING_MASTER.md#五国内大模型平台) · [六、API 中转](./AI_PRICING_MASTER.md#六api-中转--聚合平台) |
