@@ -4,8 +4,8 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--17-2563eb?style=flat-square)](./changelog.md#review-2026-12-17)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F17%20下午补核-16a34a?style=flat-square)](#review-2026-12-17)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--18-2563eb?style=flat-square)](./changelog.md#review-2026-12-18)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F18%20上午复核-16a34a?style=flat-square)](#review-2026-12-18)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -17,6 +17,20 @@
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
 
 ---
+
+<a id="review-2026-12-18"></a>
+
+## 2026-12-18 上午复核（北京时间）
+
+| 平台 | 变动 | 使用边界 |
+| :--- | :--- | :--- |
+| [Mistral](https://mistral.ai/news/mistral-5/) / [OpenRouter](https://openrouter.ai/mistralai/mistral-5-flash) | 原厂发布 Nano、Flash 预览；OpenRouter 标准路由 Flash 输入 / 输出 $0.105 / $0.30 每百万 token，为原厂 Flash 的五折 | 欧洲区域端点价格不同，促销结束日未公布。[原厂 / 聚合 / 缓存价格](./AI_PRICING_MASTER.md#mistral-5-preview) |
+| [CommandCode](https://commandcode.ai/models) | SubQ 免费窗口已结束；旧免费页现转至目录，常规版输入 / 输出 $0.10 / $0.50 | Crux Alpha 仍单列 Free 至北京 12/22 08:00；不推断旧免费 ID 的回退行为 |
+| [Vercel AI Gateway](https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway) | 12/17 上线 Audited ZDR。首批独立审计服务商为 Baseten 和 Modal；Strict 的故障转移也不能跳出已审计范围 | Standard 不是“全供应商均经独立审计”；不由公告推定账户已开启 |
+| [Google Antigravity](https://x.com/antigravity/status/2133725794681725145) | 网页远程会话新增语音、文件预览和旁问；[Remote Agents 文档](https://antigravity.google/docs/remote-agents/)列出个人 AI Pro / Ultra 等适用方案 | 个人账号分批开放；线上云会话不是对整台电脑的远程控制，不代表 Google AI Pro 重置额度 |
+| [OpenCode 2.6.0](https://github.com/anomalyco/opencode/releases/tag/v2.6.0) / [2.6.3](https://github.com/anomalyco/opencode/releases/tag/v2.6.3) | 2.6.0 支持默认两层子代理委派，终端可看子代理花费；2.6.3 恢复桌面 Home 会话列表及实验性 MCP Apps | 桌面会话数据库升级前应备份；升级客户端不增加 Go 额度 |
+| [Claude Code 2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) | 修复工作流代理在用量恢复后从头执行的问题，现可接续原进度 | 修复的是恢复行为，不是一次全体用户额度重置 |
+| [Vercel Agent Plugins 1.1](https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents) | 12/16 公布可移植 hooks，首批客户端包括 Codex、Copilot、Antigravity 等 | 仅针对兼容客户端和插件；不表示既有本地 hooks 已迁移 |
 
 <a id="review-2026-12-17"></a>
 
