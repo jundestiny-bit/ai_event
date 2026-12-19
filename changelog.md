@@ -4,8 +4,8 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--18-2563eb?style=flat-square)](./changelog.md#review-2026-12-18)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F18%20上午复核-16a34a?style=flat-square)](#review-2026-12-18)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--19-2563eb?style=flat-square)](./changelog.md#review-2026-12-19)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F19%20上午复核-16a34a?style=flat-square)](#review-2026-12-19)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -17,6 +17,20 @@
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
 
 ---
+
+<a id="review-2026-12-19"></a>
+
+## 2026-12-19 上午复核（截至北京时间 08:43）
+
+| 时间（北京） | 平台与变动 | 使用边界 |
+| :--- | :--- | :--- |
+| 12/18（官网发布日期） | [Vercel Token Pass](https://vercel.com/docs/ai-gateway/token-pass#plans-and-multipliers) 改为 Hobby / Pro 均可购买的 $5、$20 两档；普通 Flash 1214 分别折合 $50、$100 / 完整账期 | 不是每个模型各领一份。基础档每个固定 5 小时窗口可用月额的 20%，Plus 不限 5 小时；首期按比例。见[总纲](./AI_PRICING_MASTER.md#vercel-pass-2026-12-19) |
+| 12/19 00:05 | [OpenKodo](https://x.com/OpenKodo/status/2133956895669194965) 宣布 Flash 1214 Ultra Fast 已向随机选中用户开放，不另收费 | 未承诺全量上线时间或保底速度；不调整套餐计价表 |
+| 12/19 00:19 | [OpenDesign](https://x.com/OpenDesignHQ/status/2133960314031087701) 说明 Seedance 2.6 宣传的最低有效价 $0.0253/秒：Ultra 档、首发 7 天五折，且用足 $2,000 额外点数 | 不是 Go 单价、无条件现金价，也不外推给 Flash 版 |
+| 12/19 00:21 | [OpenAI 公告](https://x.com/OpenAI/status/2133960979360985268)发布 GPT-Live-1.2：支持边说边听、同时看实时画面；ChatGPT 新增 15 种语音 | [适用范围](https://openai.com/index/introducing-gpt-live-1-2/)：Plus / Pro / Business / Enterprise 默认语音模型，iOS / Android 支持摄像头和共享屏幕；Free / Go 默认 Quip。API 单独计费 |
+| 12/19 01:44 / 02:17 | [Antigravity 负责人](https://x.com/_mohansolo/status/2133981701261189459)称 Helium 相对 Hydrogen 单任务最多少耗 30% 配额；[官方账号](https://x.com/antigravity/status/2133990061561553301)确认向全部用户逐步开放 | [官方模型文档](https://antigravity.google/docs/models/)列为全档可用。30% 不是保证每次节省，更不是增加或重置账户配额 |
+| 12/19 04:55 | [ChatGPT](https://x.com/ChatGPT/status/2134029835479499198) 宣布 Windows 版 Skydive 与桌面节日试用。合资格 Plus、Business Standard 默认速度每周最多 60 分钟 | [活动条款](https://help.openai.com/en/articles/20001753-skydive-holiday-promo)：从首次使用起每 7 天重置，与 Codex 额度独立；Plus 不含 EEA、英国、瑞士，Business Standard 以服务地区为准。分批开放，北京 2027/01/03 02:00 截止 |
+| 12/19 05:30 起 | [Vercel 节日组合](https://vercel.com/docs/plans/pro-plan/holiday-bundle)：符合条件的团队首月 Pro + 基础 Token Pass 合计 $10；保持两项订阅会自动续费 $25/月，另计用量与税 | 每个用户一次；已付费 Pro 的现有团队、已有 Token Pass 的 Hobby 团队不合格。北京 2027/01/04 15:59 截止；Hobby 可单买 $5 Token Pass，无须升级 Pro |
 
 <a id="review-2026-12-18"></a>
 

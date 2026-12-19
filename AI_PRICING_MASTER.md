@@ -4,7 +4,7 @@
 
 **全面追踪大模型订阅、Coding Plan、API 中转与推理云的真实定价、额度矩阵与窗口状态**
 
-[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--18-2563eb?style=flat-square)](#latest-change-2026-12-18)
+[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--19-2563eb?style=flat-square)](#latest-change-2026-12-19)
 [![Black Friday](https://img.shields.io/badge/黑五-2026--11--27-111827?style=flat-square)](#九黑五--网一活动时间线)
 [![Cyber Monday](https://img.shields.io/badge/网一-2026--11--30%20已收官-64748b?style=flat-square)](#九黑五--网一活动时间线)
 [![Coding Plans](https://img.shields.io/badge/Coding%20Plan-12%2B2%20家对比-16a34a?style=flat-square)](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)
@@ -13,7 +13,7 @@
 
 ---
 
-**快速直达**：[〇、本次变更](#latest-change-2026-12-18) · [一、TL;DR](#一快速结论tldr) · [二、12+2 家 Coding Plan](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)（[评分总表](#214-订阅制横向推荐与-6-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
+**快速直达**：[〇、本次变更](#latest-change-2026-12-19) · [一、TL;DR](#一快速结论tldr) · [二、12+2 家 Coding Plan](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)（[评分总表](#214-订阅制横向推荐与-6-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
 
 </div>
 
@@ -25,9 +25,15 @@
 
 ---
 
+<a id="latest-change-2026-12-19"></a>
+
+## 〇、本次变更（2026-12-19 上午复核）
+
+> [Vercel Token Pass 两档和节日组合](#vercel-pass-2026-12-19)；[OpenKodo 抽选 Ultra Fast](./openkodo-models.md#openkodo-2026-12-19)。[本期活动与权益](./changelog.md#review-2026-12-19)另列 Skydive、GPT-Live-1.2、Gemini Helium、Seedance 2.6 的适用范围；不调整历史评分。
+
 <a id="latest-change-2026-12-18"></a>
 
-## 〇、本次变更（2026-12-18 上午复核）
+### 前次变更（2026-12-18 上午复核）
 
 > 对照[原厂与 OpenRouter 的 Mistral 5 预览价](#mistral-5-preview)，归档 CommandCode SubQ 免费窗口，区分 Vercel Audited ZDR 的两档路由。Antigravity、OpenCode、Claude Code 和可移植 hooks 的适用范围见[变更记录](./changelog.md#review-2026-12-18)；不据此改订阅评分或额度。
 
@@ -652,7 +658,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | **HeyGen** | Creator $29/月 600 credits；Pro $49/月 1,000；Business $149/月 1,500 | Free 3 条带水印视频；API 价格未公开；ZDR 仅 Enterprise |
 | **Leonardo AI** | 按 credit，约 $0.01–0.02/credit，标准图 $0.01–0.06/图 | 定价页 403，**API 价待核**；无 ZDR，免费内容默认公开可训练 |
 | **B.AI** | [Flash 1017 / 1214](https://docs.b.ai/zh-Hans/llmservice/models/deepseek-v4-1-flash/) 分别为 `deepseek-v4.1-flash` / `deepseek-v4.1-flash-1214`。按[限时 5 折](https://docs.b.ai/zh-Hans/llmservice/promotions-and-pricing-notices/)折算，API 每百万未缓存输入 / 输出：空闲 **$0.075 / $0.30**，高峰 **$0.15 / $0.60** | 北京时间周一至周五（不含中国法定节假日）09–12、14–18 时为高峰，Chat 按空闲价。适用优惠余额不足以覆盖整次请求时按常规价收费；具体限额与结束时间未确认 |
-| **Vercel AI Gateway** | **0 markup**；[ZDR](https://vercel.com/docs/ai-gateway/security-and-compliance/zdr#availability) 按请求开启不另收费，团队级 $0.10/1k 请求；两者需 Pro / Enterprise 或已购网关点数，免费点数不算；有效 Token Pass 也可逐请求开启；区域端点 +5%；付费团队[关闭 Vercel 自有密钥回退](https://vercel.com/docs/ai-gateway/authentication-and-byok/byok#turn-off-fallback-to-vercel-keys)后，每千次成功 BYOK / 私有推理请求收 $0.20（上游另计，需已购买且有正额的网关余额）；仍可回退到其他可用 BYOK 提供商或备用模型，网关 Web Search 不可用 | 免费层仅部分模型；[Audited ZDR](https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway) 首批候选 Baseten / Modal / Wafer 已启动审计，未核实准入；[Token Pass](https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens) 为 Pro 团队抢先体验附加项，自 11/13 起 $30/团队/月，含 $150 指定模型额度、不结转；[12/15 新增 Flash 1214](https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass)，`deepseek/deepseek-v4.1-flash` 从 1017 自动切换，公告的零留存承诺仅指经 Token Pass 服务的请求；[用尽后普通 Key / OIDC 转扣团队余额，专用 Key 停止](https://vercel.com/changelog/token-pass-credit-now-applies-automatically-across-ai-gateway)<br>GPT-6.3 Astra 输入 ≤272K，每百万 token 输入 / 缓存读 / 缓存写 / 输出：[标准版](https://vercel.com/ai-gateway/models/openai/gpt-6.3-astra)（OpenAI / Bedrock）**$8 / $0.40 / $10 / $40** 起；[Fast](https://vercel.com/ai-gateway/models/openai/gpt-6.3-astra-fast)（OpenAI）**$16 / $0.80 / $20 / $80** 起。 |
+| **Vercel AI Gateway** | **0 markup**；[ZDR](https://vercel.com/docs/ai-gateway/security-and-compliance/zdr#availability) 按请求开启不另收费，团队级 $0.10/1k 请求；两者需 Pro / Enterprise 或已购网关点数，免费点数不算；有效 Token Pass 也可逐请求开启；区域端点 +5%；付费团队[关闭 Vercel 自有密钥回退](https://vercel.com/docs/ai-gateway/authentication-and-byok/byok#turn-off-fallback-to-vercel-keys)后，每千次成功 BYOK / 私有推理请求收 $0.20（上游另计，需已购买且有正额的网关余额）；仍可回退到其他可用 BYOK 提供商或备用模型，网关 Web Search 不可用 | 免费层仅部分模型；[Audited ZDR](https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway) 首批候选 Baseten / Modal / Wafer 已启动审计，未核实准入；[Token Pass 现为 $5 / $20 两档](#vercel-pass-2026-12-19)，适用 Hobby / Pro 团队；模型共享额度、不结转，旧 $30 / $150 不再作新购预算；[12/15 新增 Flash 1214](https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass)，`deepseek/deepseek-v4.1-flash` 从 1017 自动切换，公告的零留存承诺仅指经 Token Pass 服务的请求；[用尽后普通 Key / OIDC 转扣团队余额，专用 Key 停止](https://vercel.com/changelog/token-pass-credit-now-applies-automatically-across-ai-gateway)<br>GPT-6.3 Astra 输入 ≤272K，每百万 token 输入 / 缓存读 / 缓存写 / 输出：[标准版](https://vercel.com/ai-gateway/models/openai/gpt-6.3-astra)（OpenAI / Bedrock）**$8 / $0.40 / $10 / $40** 起；[Fast](https://vercel.com/ai-gateway/models/openai/gpt-6.3-astra-fast)（OpenAI）**$16 / $0.80 / $20 / $80** 起。 |
 | **Cloudflare AI Gateway** | 推理 **0 markup**；Unified Billing 充值收 **5%**；核心功能免费 | BYOK 不覆盖 ZDR；日志默认开启；[Unified Billing / x402 关日志仍记元数据和账单信息，不含正文](https://developers.cloudflare.com/ai-gateway/observability/logging/)；另行启用的 [Logpush 任务](https://developers.cloudflare.com/ai-gateway/observability/logging/logpush/) 仍可导出加密的请求与响应正文 |
 | **DigitalOcean GenAI** | 推理最低 **Jev $0.042/M**（$0.05 为营销口径）；GPU H100 on-demand **$4.41/GPU/hr**、12 个月 reserved **$3.26/GPU/hr**（DigitalOcean 当前 GPU Droplets 官方价页）；RTX 4000 Ada **$0.76/hr** | 自托管模型不存输入输出 |
 | **OVHcloud AI Endpoints** | **$200 免费试用**；Batch 为 Base 价 5 折（**待核**） | 未列逐模型单价；AI Assistant 聊天留 6 个月 |
@@ -734,9 +740,22 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 
 `时间基准：2026-12-17` · `按紧迫度分为：🔴 今日截止/生效 · 🟡 本周截止 · 🟢 12 月活跃 · ⚫ 已结束归档 · 📅 后续迁移期限`
 
+<a id="vercel-pass-2026-12-19"></a>
+
+**Vercel Token Pass：单买和节日组合是两件事。** [官方套餐表](https://vercel.com/docs/ai-gateway/token-pass#plans-and-multipliers)以完整账期、单用对应模型的目录价折算；同团队所有成员和模型共享同一份额度，首期费用和额度按本账期剩余天数折算。
+
+| 每团队月费 | 只用普通 DeepSeek Flash 1214 | 只用 GLM 5.3 | 5 小时窗口 |
+| :--- | :--- | :--- | :--- |
+| $5 基础 | $50/月 | $100/月 | 首次请求开启固定 5 小时，最多用月额 20%；完整账期只用 1214 即 $10/窗口 |
+| $20 Plus | $100/月 | $200/月 | 无 5 小时上限；仍受共享月额限制 |
+
+Hobby 可单买。标准凭证达到上限可能转扣网关余额；要限制在套餐内，选用仅限 Token Pass 的密钥。不要把普通 1214 额度套用到 Fast，也不要把 Token Pass 的零留存承诺延伸至回退路由。[路由文档](https://vercel.com/docs/ai-gateway/token-pass/models-and-routing)
+
+[节日组合条款](https://vercel.com/docs/plans/pro-plan/holiday-bundle)：首月 $10 内含 Pro 和基础 Token Pass，并非双份模型额度；两项均保留，随后 $20 + $5 = $25/月自动续费，另计用量与税。
+
 ### 9.1 近期截止与活跃窗口
 
-| 状态 | 截止时间（2026） | 平台与活动事件 |
+| 状态 | 截止时间（未标年份为 2026） | 平台与活动事件 |
 | :---: | :--- | :--- |
 | ⚫ | **12/11（已生效）** | [Qoder Service Accounts](https://docs.qoder.com/release-notes/model-retirement-notice) 旧档及模型退役，脚本和自动化须手动换型 |
 | ⚫ | **12/11（官方下线日）** | [OpenAI API 下线表](https://developers.openai.com/api/docs/deprecations#upcoming-deprecations) 原版 GPT-5、mini、nano、pro 与 o3、o3-pro 及公告所列快照；未公布具体时刻，不外推至第三方网关 |
@@ -768,6 +787,8 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 🟢 | **12/31** | [OpenRouter Raven 1 免费 ID](https://openrouter.ai/langchain/raven-1:free) 评估代理运行记录；X 公告未列截止时刻，见 §8.2 |
 | 🟢 | **12/31** | 已建 ChatGPT Business 每周加量及全工作区 Fast mode 优惠结束；**Anthropic Claude Security 企业促销**（连续 2 月最高 `$25K/月`）结束；**Google AI 学生 12 个月免费计划**（美区 AI Pro / 海外 140+ 市场 AI Plus）申领截止；**Copilot Fusion 30% off 结束**；**Runway** 合作码 `MORNINGBREW` 首月 75 折结束；**APIXO**（07:59 PT）、**SCNet MaaS**、**硅基流动新人实名代金券**、**腾讯云 TokenHub 旗舰 Hy4 按量 5 折（23:59:59 北京）**、**百度 Mini ¥4.9 5 折**（23:59）结束；**Google Cloud Gemini 3.8/3.7/3.6 Flash** 合格 PT 支出 50% 返积分、**七牛云 Conatus**（23:59 北京）及 **Deepgram Flux TTS** 1:1 credits 活动结束 |
 | 🟢 | **2027/01/01 00:00（北京，跨年）** | [百炼 Token Plan 个人版](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview) Lite / Essential 新用户限时价截止，关联账号均须未购过个人版 |
+| 🟢 | **2027/01/03 02:00（北京）** | [Skydive 节日试用](https://help.openai.com/en/articles/20001753-skydive-holiday-promo)：符合条件的 Plus / Business Standard，每周最多 60 分钟 |
+| 🟢 | **2027/01/04 15:59（北京）** | [Vercel Pro + Token Pass 首月 $10](https://vercel.com/docs/plans/pro-plan/holiday-bundle)：后续自动续费合计 $25/月，另计用量与税 |
 | 📅 | **2027/01/15** | [Cline](https://cline.bot/) 现有 Credits 与 ClinePass 使用期限；未公布截止时刻及所在时区，退款条件以控制台为准 |
 | 🟢 | **12 月持续 / 结账页为准** | [OpenDesign 年末活动](https://go.open-design.ai/#faq)（仅指定 10 模型限时不限量，期限见 §2.1，收单截止待核）；**AWS Kiro**（首升 Pro 送当月剩余免费 + 500 trial credits，12 个月内有效）；**TypingMind**（官网标买断 50% off / Cyber Week 码 `BLACKFRIDAY2026` 6 折约 $79，纯 BYOK 客户端） |
 
@@ -1178,5 +1199,6 @@ flowchart LR
 | 12.16 | 1214 新路由与额度窗口 | OpenKodo 短窗口、Ember 分渠道、OpenDesign 月等值与活动周、Vercel、B.AI、OpenCode Go Fast、CommandCode、腾讯云与百炼。见 [12/16 变更记录](./changelog.md#review-2026-12-16) |
 | 12.17 | 托管服务过渡与新计费口径 | Cline、Codex、Claude Code、Gemini 实时语音与 Titanium、OpenDesign TV、Muse、Arrow 与 Raven。见 [12/17 变更记录](./changelog.md#review-2026-12-17) |
 | 12.18 | 预览模型与窗口到期 | Mistral 5 原厂预览价与 OpenRouter 标准 / 区域折扣；CommandCode SubQ 结束；Vercel 独立审计范围。见 [12/18 变更记录](./changelog.md#review-2026-12-18) |
+| 12.19 | Token Pass 改档、Skydive 限时试用 | Vercel 基础 / Plus 为 $5 / $20，模型额度共享；单列 Pro 首月组合与续订价格。[12/19 变更记录](./changelog.md#review-2026-12-19) |
 
 </details>
