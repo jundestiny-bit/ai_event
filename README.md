@@ -4,7 +4,7 @@
 
 **定时巡检并复核 AI 大模型厂商、Coding Plan 订阅、推理云及 API 聚合平台的真实定价、优惠窗口与避坑情报**
 
-[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--18-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-18)
+[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--19-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-19)
 [![Update Cadence](https://img.shields.io/badge/更新机制-定时巡检-16a34a?style=for-the-badge)](#-定时更新与维护约定)
 [![Window](https://img.shields.io/badge/当前窗口-双12%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
 [![PRs Welcome](https://img.shields.io/badge/社区纠错-PRs%20Welcome-ea580c?style=for-the-badge)](https://github.com/jundestiny-bit/ai_event/pulls)
@@ -14,6 +14,12 @@
 </div>
 
 > [!IMPORTANT]
+> **2026-12-19 · [本次复核](./changelog.md#review-2026-12-19)**（北京时间 08:43 截止）
+>
+> - **Vercel Token Pass**：基础档每月 $5。只用普通 Flash 1214 时，完整账期折合 **$50/月、$10/5 小时**；“最高 $100”指 GLM 5.3，不可叠加。另有首月 $10 的 Pro 组合，次月起两项合计 $25，另计用量与税。[额度与活动截止](./AI_PRICING_MASTER.md#vercel-pass-2026-12-19)
+> - **ChatGPT Skydive**：合资格 Plus / Business Standard 可每周试用最多 60 分钟，不占常规 Codex 用量。**Antigravity** 的 Helium 是单任务最高少耗 30% 配额，不是重置。[适用条件及原文](./changelog.md#review-2026-12-19)
+> - **[OpenKodo Ultra Fast](./openkodo-models.md#openkodo-2026-12-19)** 随机开放、不加价，不保证每个账号可选。OpenDesign 的 Seedance 2.6 活动底价也不是 Go 通用单价。
+>
 > **2026-12-18 上午 · [本次复核](./changelog.md#review-2026-12-18)**
 >
 > - **Mistral 5 Flash 预览**：[OpenRouter 标准路由](https://openrouter.ai/mistralai/mistral-5-flash)输入 / 输出每百万 token 为 **$0.105 / $0.30**，比[原厂](https://mistral.ai/news/mistral-5/)低一半；未公布结束时间，区域路由另计。
@@ -59,9 +65,9 @@
 
 | 文档 | 最后复核 | 核心内容 |
 | :--- | :---: | :--- |
-| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-18（预览价、限免与网关策略）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
-| **[📝 changelog.md](./changelog.md)** | `2026-12-18（周五上午复核）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
-| **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-17（注册与支付限制 · ⚠️ 避坑观察）` | **附录 A**：46 款接口目录、各档月与短时上限、Max / Ultra 续费及 Ember 钱包规则；保留 `12/11–12/15` 接口快照与实测倍率表 |
+| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-19（Token Pass 与限时试用）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
+| **[📝 changelog.md](./changelog.md)** | `2026-12-19（周六上午复核）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
+| **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-19（Ultra Fast 随机开放 · ⚠️ 避坑观察）` | **附录 A**：46 款接口目录、各档月与短时上限、Max / Ultra 续费及 Ember 钱包规则；保留 `12/11–12/15` 接口快照与实测倍率表 |
 
 ### 🏆 12 家在售 Coding Plan 6 维度评分 & 主体合规象限（+ 2 家停售/避坑）
 
@@ -82,7 +88,7 @@
 
 | 你的需求 | 推荐入口 |
 | :--- | :--- |
-| **只看本期变了什么** | [changelog.md · 2026-12-18 复核](./changelog.md#review-2026-12-18)（带复核时间，只列真实变动） |
+| **只看本期变了什么** | [changelog.md · 2026-12-19 复核](./changelog.md#review-2026-12-19)（带复核时间，只列真实变动） |
 | **只想看结论 / 值不值得买** | [总纲 · 一、快速结论（TL;DR）](./AI_PRICING_MASTER.md#一快速结论tldr) + [10.5 选型结论](./AI_PRICING_MASTER.md#selection-summary-105) |
 | **查 12+2 家 Coding Plan 评分与对比** | [总纲 · 二、订阅制 Coding Plan](./AI_PRICING_MASTER.md#二订阅制-coding-plan12-家在售--2-家避坑停售归档) · [2.14 6 维度评分总表](./AI_PRICING_MASTER.md#214-订阅制横向推荐与-6-维度评分总表) · [10 秒决策树](./AI_PRICING_MASTER.md#101-横向选型订阅制) |
 | **查某个官方 / 中转 / 国内平台价格** | [三、编程工具](./AI_PRICING_MASTER.md#三编程工具--国内-coding-plan) · [四、大厂官方](./AI_PRICING_MASTER.md#四大厂官方订阅与-api) · [五、国内平台](./AI_PRICING_MASTER.md#五国内大模型平台) · [六、API 中转](./AI_PRICING_MASTER.md#六api-中转--聚合平台) |
