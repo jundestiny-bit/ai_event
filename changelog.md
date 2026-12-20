@@ -4,7 +4,7 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--19-2563eb?style=flat-square)](./changelog.md#review-2026-12-19)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--20-2563eb?style=flat-square)](./changelog.md#review-2026-12-19)
 [![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F19%20上午复核-16a34a?style=flat-square)](#review-2026-12-19)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
@@ -15,6 +15,22 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="review-2026-12-20"></a>
+
+## 2026-12-20 定向复核
+
+| 平台 | 变动与证据 | 边界 |
+| :--- | :--- | :--- |
+| [OpenCode 2.6.4](https://github.com/anomalyco/opencode/releases/tag/v2.6.4) | 桌面恢复会话侧栏，Web 支持 iOS 17.4+ Safari，CLI 默认保留长工具输出头尾 | 客户端更新，不是 Go 额度扩容；不要求改现有 RTK/hooks |
+| [Command Code Session ID](https://commandcode.ai/docs/provider#session-id) | GOAT/Pro/Max 自北京时间 12/23 08:00 起缺少 Session ID 返回 400 | Decision 与图片生成例外；未接入其自定义网关则不影响现有路由 |
+| [OpenKodo](https://x.com/OpenKodo/status/2134276856732143948) | 12/19 DDoS 中断后官方宣布恢复 | 未逐模型确认恢复，不推断 Go/Ultra Fast 权益 |
+| [NextReset](https://nextreset.org/) | 12/20 06:21 标记 Codex 公开重置完成 | 不是账户级证明，仍需 Codex Usage 实测 |
+| [OpenAI Developers](https://x.com/OpenAIDevs/status/213404880952961449) | 展示 Mac 菜单栏呼出 Dot 的快捷操作 | 客户端能力展示，不涉及额度重置 |
+
+详细证据与未证实项见 [定向审计](./audits/2026-12-20-targeted-audit.md)。
 
 ---
 
