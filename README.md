@@ -70,9 +70,9 @@
 
 | 文档 | 最后复核 | 核心内容 |
 | :--- | :---: | :--- |
-| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-19（Token Pass 与限时试用）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
-| **[📝 changelog.md](./changelog.md)** | `2026-12-19（周六上午复核）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
-| **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-19（Ultra Fast 随机开放 · ⚠️ 避坑观察）` | **附录 A**：46 款接口目录、各档月与短时上限、Max / Ultra 续费及 Ember 钱包规则；保留 `12/11–12/15` 接口快照与实测倍率表 |
+| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-21（OpenKodo 目录计数与 OpenCode v2.6.6）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
+| **[📝 changelog.md](./changelog.md)** | `2026-12-21（定向复核）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
+| **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-21（官网 48 款 vs 接口 46 款 · 🔍 待核）` | **附录 A**：46 款接口目录、各档月与短时上限、Max / Ultra 续费及 Ember 钱包规则；保留 `12/11–12/15` 接口快照与实测倍率表 |
 
 ### 🏆 12 家在售 Coding Plan 6 维度评分 & 主体合规象限（+ 2 家停售/避坑）
 
@@ -93,7 +93,7 @@
 
 | 你的需求 | 推荐入口 |
 | :--- | :--- |
-| **只看本期变了什么** | [changelog.md · 2026-12-19 复核](./changelog.md#review-2026-12-19)（带复核时间，只列真实变动） |
+| **只看本期变了什么** | [changelog.md · 2026-12-21 复核](./changelog.md#review-2026-12-21)（带复核时间，只列真实变动） |
 | **只想看结论 / 值不值得买** | [总纲 · 一、快速结论（TL;DR）](./AI_PRICING_MASTER.md#一快速结论tldr) + [10.5 选型结论](./AI_PRICING_MASTER.md#selection-summary-105) |
 | **查 12+2 家 Coding Plan 评分与对比** | [总纲 · 二、订阅制 Coding Plan](./AI_PRICING_MASTER.md#二订阅制-coding-plan12-家在售--2-家避坑停售归档) · [2.14 6 维度评分总表](./AI_PRICING_MASTER.md#214-订阅制横向推荐与-6-维度评分总表) · [10 秒决策树](./AI_PRICING_MASTER.md#101-横向选型订阅制) |
 | **查某个官方 / 中转 / 国内平台价格** | [三、编程工具](./AI_PRICING_MASTER.md#三编程工具--国内-coding-plan) · [四、大厂官方](./AI_PRICING_MASTER.md#四大厂官方订阅与-api) · [五、国内平台](./AI_PRICING_MASTER.md#五国内大模型平台) · [六、API 中转](./AI_PRICING_MASTER.md#六api-中转--聚合平台) |
