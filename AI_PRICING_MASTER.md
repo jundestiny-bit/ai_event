@@ -4,7 +4,7 @@
 
 **全面追踪大模型订阅、Coding Plan、API 中转与推理云的真实定价、额度矩阵与窗口状态**
 
-[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--19-2563eb?style=flat-square)](#latest-change-2026-12-19)
+[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--21-2563eb?style=flat-square)](#latest-change-2026-12-21)
 [![Black Friday](https://img.shields.io/badge/黑五-2026--11--27-111827?style=flat-square)](#九黑五--网一活动时间线)
 [![Cyber Monday](https://img.shields.io/badge/网一-2026--11--30%20已收官-64748b?style=flat-square)](#九黑五--网一活动时间线)
 [![Coding Plans](https://img.shields.io/badge/Coding%20Plan-12%2B2%20家对比-16a34a?style=flat-square)](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)
@@ -13,7 +13,7 @@
 
 ---
 
-**快速直达**：[〇、本次变更](#latest-change-2026-12-19) · [一、TL;DR](#一快速结论tldr) · [二、12+2 家 Coding Plan](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)（[评分总表](#214-订阅制横向推荐与-6-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
+**快速直达**：[〇、本次变更](#latest-change-2026-12-21) · [一、TL;DR](#一快速结论tldr) · [二、12+2 家 Coding Plan](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)（[评分总表](#214-订阅制横向推荐与-6-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
 
 </div>
 
@@ -25,9 +25,15 @@
 
 ---
 
+<a id="latest-change-2026-12-21"></a>
+
+## 〇、本次变更（2026-12-21 定向复核）
+
+> [CodingPass 套餐与 Flash 1214](#23-codingpasscodingpassaiclaude-旗舰中心-73--37)：更正首月价、续费、限时锁价和单模型额度口径。详见[变更记录](./changelog.md#review-2026-12-21)，不调整历史评分。
+
 <a id="latest-change-2026-12-19"></a>
 
-## 〇、本次变更（2026-12-19 上午复核）
+### 前次变更（2026-12-19 上午复核）
 
 > [Vercel Token Pass 两档和节日组合](#vercel-pass-2026-12-19)；[OpenKodo 抽选 Ultra Fast](./openkodo-models.md#openkodo-2026-12-19)。[本期活动与权益](./changelog.md#review-2026-12-19)另列 Skydive、GPT-Live-1.2、Gemini Helium、Seedance 2.6 的适用范围；不调整历史评分。
 
@@ -219,25 +225,27 @@
 
 ### 2.3 CodingPass（codingpass.ai）—「Claude 旗舰中心」🥉 73 / 3.7★
 
-> 官网条款复核 `2026-12-09`（Go/Plus/Pro 扩至 **`15 / 22 / 27` 款**；`12/26` Plus 涨幅 `+33.3%`）：**通篇官网（`about`/`terms`/`privacy`/`security`）Company 栏空白、`SOC 2: not yet`、无大陆 `fapiao`；非欧盟区默认启 `oaiq.min.js` 向 OpenAI 广告像素回传购买套餐/金额及邮箱/账户 ID 的 SHA-256 哈希；[12/08 官网日志](https://codingpass.ai/changelog)新增 `GLM-5.4 / MiniMax-M4 / Qwen4 Max`；既有 `Qwen3.8 Flash` [改列较低子上限](https://codingpass.ai/zh/usage-limits)。四款按月 / 周 / 5h 分别为 Go `$24/$24/$4`、Plus `$75/$75/$12.50`、Pro `$180/$180/$30`，仍扣共享池；既有账号实际生效时点待核。DeepSeek Flash 1017 等另列 Go `$40/$30/$6.66`；`2/4/10` 并发计入 Subagent**。
+> [隐私政策](https://codingpass.ai/privacy)现列运营方为 **NewRate LLC（美国怀俄明州）**。此前 12/09 目录与额度快照见[历史复核](./changelog.md#review-2026-12-09)；`2/4/10` 并发计入子任务。
 
-`Flash 版本核对 2026-12-16；退款条款复核 2026-12-14；目录及额度复核 2026-12-12` · `计量：共用月度美元额度（按 CodingPass 公布费率计）+ 5h / 周限额` · `不结转、无超额扣费`
+`价格、Flash 版本及额度复核 2026-12-21；退款条款复核 2026-12-14` · `计量：共用月度美元额度（按 CodingPass 公布费率计）+ 5h / 周限额` · `不结转、无超额扣费`
 
 > [CodingPass 公布](https://codingpass.ai/changelog) GLM-5.4 每百万输入 / 缓存读 / 输出 `$1.20/$0.30/$4.18`，与 [Z.ai 直连表](https://docs.z.ai/guides/overview/pricing)的 `$1.40/$0.26/$4.40` 不同；未核实际账单。
 
 年付 = 10 倍月价（送 2 个月）。[退款规则](https://codingpass.ai/refund-policy)：每笔订阅付款后 **14 天内申请**，且用量 **≤ 该笔付款覆盖首月额度的 5%**，符合条件可全退该笔。年付也只按一个月计算，续订、促销及付费试用逐笔判断；重置卡和团队额外用量不适用。取消续订不等于退款；计费错误、违规及法定权利另按条款处理。
 
-- **Go 的 Flash 1017 用量**：[官方模型卡](https://codingpass.ai/models/deepseek-v4-1-flash)仍将 `deepseek-v4.1-flash` 标为 DeepSeek V4.1 Flash 1017；[额度表](https://codingpass.ai/usage-limits)列明 Go 此模型最多 **$40/月、$30/周、$6.66/5h**，仍受全模型共享 **$60/月、$30/周、$10/5h** 约束，两者不可叠加。目录示例 **$125/月** 对应 Plus。周窗口从账单日起每 7 天重置，最后一个不足 7 天的窗口于下个账单日结束；5h 窗口从首次请求起算。
-- [1214 评测](https://codingpass.ai/blog/deepseek-v4-1-flash-1214-benchmarks)讨论新版能力，12/16 复核时额度表仍为 1017，不能据评测认定切换。
+- **Go 的 Flash 1214 用量**：[12/18 官方公告](https://codingpass.ai/changelog)确认 Go / Plus / Pro / Team 的 `deepseek-v4.1-flash` 已运行 1214，无需更换 ID；公告日期不等于实际切换时刻。[额度表](https://codingpass.ai/usage-limits)列 Go 单模型 **$40/月、$30/周、$6.66/5h**，共享池 **$60/月、$30/周、$10/5h**，不可叠加；$125/月对应 Plus。周窗口从账单日起每 7 天重置，5h 从首次请求起算。
+- [模型详情页](https://codingpass.ai/models/deepseek-v4-1-flash)仍引用 1017 跑分及 Playground 文案，不代表 1214 性能。
 - **GPT-6.3 Astra**：[12/12 公告](https://codingpass.ai/changelog)新增至个人 Pro 和团队方案，Go / Plus 不含。[模型目录](https://codingpass.ai/models)按最低档累计 **15 / 22 / 28 款**。个人 Pro [共享上限](https://codingpass.ai/usage-limits) **$500/月、$250/周、$83.33/5h**；[每百万 token 输入 / 缓存读 / 输出](https://codingpass.ai/models/gpt-6-3-astra) **$8 / $0.40 / $40**，输入超过 272K 时 **$16 / $0.80 / $60**。
 
-| 档位 | 早鸟月付 | 12.26 后 | 旗舰主打 | 旗舰月额度 | 模型数 | 并发 |
+| 档位 | 当前公开月付 / 优惠 | 常规定价 / 续费 | 旗舰主打 | 旗舰月额度 | 模型数 | 并发 |
 | :--- | ---: | ---: | :--- | ---: | ---: | ---: |
-| **Go** | $10 | **$20** | Claude Sonnet 5.5 | $60（≈2,050 次） | 15 | 2 |
-| **Plus（推荐）** | $30 | **$40** | Claude Opus 5.5 | $200（≈3,420 次） | 22 | 4 |
-| **Pro** | $100 | $100 | Claude Fable 5.2 | $500（≈5,090 次） | 28 | 10 |
+| **Go** | 首月 $10 | **$20/月** | Claude Sonnet 5.5 | $60（≈2,050 次） | 17 | 2 |
+| **Plus（推荐）** | 限时 $30 | **$50/月常规定价** | Claude Opus 5.5 | $200（≈3,420 次） | 25 | 4 |
+| **Pro** | 限时 $100 | **$130/月常规定价** | Claude Fable 5.2 | $500（≈5,090 次） | 31 | 10 |
 | **Team** | $200 | — | 5 席共享 $800，**无 5 小时上限** | — | — | — |
 | **Business** | $500 | — | 10 席共享 $2,000 | — | — | — |
+
+[官方定价](https://codingpass.ai/pricing)：原早鸟已结束，老订阅不断订保价；现行 Plus / Pro 限时价不断订保留，未公布活动截止日。[12/21 更新](https://codingpass.ai/changelog)新增 Ember 1.1、Hy4 Flash（Go 起）与 Gemini Helium（Plus 起）。实际权益和扣费以账户为准。
 
 **Claude plans（纯 Claude 线）**：
 
@@ -464,7 +472,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 🥈 **A 级** | [**Synthetic**](#210-syntheticsyntheticnew周再生--慢恢复--14-天日志-80--40) | **80 / 4.0★** | 实体未披露（海外独立团队） | Go `$9/月` / Standard `$30/月` | 周再生 + **5× 并发** + Web Search；⚠️ **隐私页最长 `14 天`日志留存**（非 0s ZDR）、`~3.4h +2%` 慢恢复 |
 | 🥉 **B 级** | [**OpenDesign**](#21-opendesignopen-designai设计-agent--编码混合-78--39) | **78 / 3.9★** | `Powerformer, Inc.`（上海 VC 背书） | Go `$10/月`（年付 `$7/月`） | 不限人数 + 上海实体；⚠️ **模型页“闲时再降 50%”与 FAQ“全天固定费率”冲突、$220 靠 Eco、常规标准 Flash `$30/7d`、1214 活动周另计价** |
 | 🥉 **B 级** | [**NanoGPT Pro**](#211-nanogpt-pronano-gptcom60m周开源池含缓存--17-款-2-76--38) | **76 / 3.8★** | `NanoGPT LLC`（海外实体） | Pro `$12/月` | **60M/周**开源池 + 100 图/天；⚠️ **缓存全额计数、`17` 款模型 `2×`、指定节点切换 PAYG** |
-| 🥉 **B 级** | [**CodingPass**](#23-codingpasscodingpassaiclaude-旗舰中心-73--37) | **73 / 3.7★** | 未公开注册实体（官网 `Company` 空白） | Plus 早鸟 `$30/月`（`12.25` 截止） | 含部分 Gemini 4 / Grok 4.7 / Kimi K3；⚠️ **`SOC 2: not yet`、默认 OpenAI 广告像素传邮箱哈希/金额、Go 开源 `$40` 帽、并发含 Subagent、无个人 PAYG** |
+| 🥉 **B 级** | [**CodingPass**](#23-codingpasscodingpassaiclaude-旗舰中心-73--37) | **73 / 3.7★** | NewRate LLC（美国怀俄明州） | Plus 限时 `$30/月`，常规定价 `$50/月` | 含部分 Gemini 4 / Grok 4.7 / Kimi K3；⚠️ **`SOC 2: not yet`、默认 OpenAI 广告像素传邮箱哈希/金额、Go 开源 `$40` 帽、并发含 Subagent、无个人 PAYG** |
 | 🟡 **C 级** | [**CommandCode**](#24-commandcodecommandcodeai激进低价--充值结转-63--32) | **63 / 3.2★** | `Langbase, Inc.`（美国 VC 支持） | GO `$1` / GOAT `$10` / Pro `$20` | 免费模型 500 或 1,000 次/天；⚠️ **Terms 仅保 `1:1`/赠额可无通知撤销/不结转/不退款/JAMS 仲裁、`/internal/usage` 失真、`#392` 缓存暴扣、售后数周、加手续费** |
 | ⚠️ **避坑** | [**FreeBuff**](#27-freebufffreebuffcom无-zdr--广告画像--人工审查--数据可售卖-58--29) | **58 / 2.9★** | `Freebuff, Inc.`（YC 孵化） | Free `$0` / Starter `$8` | **30 小时/天**免费层；⚠️ **Prompt+击键广告画像、`GitHub` 人工审查、VPN 切训练且数据可授权/出售第三方、人脸锁** |
 | ⚠️ **避坑** | [**DeepAI**](#28-deepaideepaicom数据可售卖训练-ai--code-无-api--不退款-56--28) | **56 / 2.8★** | `Deep AI, Inc.`（美国实体） | Pro `$9.99/月`（年付 75 折） | 免费可碰旗舰；⚠️ **数据可授权第三方训练 AI 与定向广告/出售、`Code` 不含 API、超额计费且不退款** |
@@ -780,7 +788,7 @@ Hobby 可单买。标准凭证达到上限可能转扣网关余额；要限制�
 | 🟢 | **12/21** | **百度千帆** 双十二新客 5 折 / 老客首续 6 折结束；**火山方舟个人 Agent Plan** MiniMax M4 AFP 8 折（`12/08–12/21`）结束 |
 | 🟢 | **12/22 08:00（北京）** | [CommandCode Crux Alpha](https://commandcode.ai/models/crux-alpha-free) 限免截止，500 次/账户/日 |
 | 🟢 | **12/24** | **智谱 / Z.ai** Coding Plan GLM-5.3-Flash 抵扣 5 折结束 |
-| 🟢 | **12/25–12/26** | **CodingPass** 早鸟 12/25 截止，12/26 起涨价生效（Go $20、Plus $40 `+33.3%`、Studio $299） |
+| ⚫ | **12/18** | **CodingPass** 原早鸟已结束，原 12/25 截止安排已被取代；现行价格见 [§2.3](#23-codingpasscodingpassaiclaude-旗舰中心-73--37) |
 | 🟢 | **12/28** | [Cloudflare Workers AI](https://developers.cloudflare.com/changelog/post/2026-12-14-deepseek-v4.1-flash-1214-workers-ai/) 将 Flash 1017 旧 ID 自动指向 1214，单价不变；需复现旧版时不能再靠该 ID 固定版本 |
 | 🟢 | **12/31 12:00（北京）** | [腾讯云个人通用 Token Plan](https://cloud.tencent.com/document/product/1823/140042) 托管 Flash 1214 的 3 折、Kimi K2.8 Preview 的 8 折截止 |
 | 🟢 | **12/31** | [Vercel AI Gateway · Jev 1.16](https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway) 输入半价截止，未列时刻或时区；不是 OpenRouter 的截止公告 |

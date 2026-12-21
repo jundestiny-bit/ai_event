@@ -26,6 +26,7 @@
 | :--- | :--- | :--- |
 | [OpenKodo 官方首页](https://openkodo.ai/) | 12/21 页面当前将目录标为 **48 models**，并列出 DeepSeek V4.1 Flash 1214 为 “New”；这是官网当前目录计数的新快照 | 仓库已有的机器可读套餐接口快照仍是 12/16 的 46 款；公开 `/models` 页由前端动态填充，无法从静态抓取取得逐模型差异。48 与 46 的采样时点/范围不同，暂不补写两个未识别模型，也不把首页计数当作账户可用性证明 |
 | [OpenCode v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6) | 12/20 发布：Web / 远程服务器支持实验性 GUI 插件，并改进桌面侧栏与工作区分组 | 客户端功能更新，不是 Go 额度、价格或模型权益扩容；不调整现有评分与额度表 |
+| [CodingPass 官方定价](https://codingpass.ai/pricing) | 12/18 原早鸟结束；新订 Go 首月 $10、随后 $20/月，Plus / Pro 分别为 $30 / $100 限时锁价、$50 / $130 常规定价。[官方更新日志](https://codingpass.ai/changelog)确认滚动 ID `deepseek-v4.1-flash` 在 Go / Plus / Pro / Team 已运行 1214；12/21 新增 Ember、Hy4 Flash 与 Helium | 12/18 是公告日，不是实际切换时刻。Go 的 $40/月单模型上限不叠加 $60 共享池；不以 1017 旧跑分推断 1214 表现 |
 
 详细边界与来源见 [OpenKodo 目录复核](./openkodo-models.md#openkodo-2026-12-21)。
 
