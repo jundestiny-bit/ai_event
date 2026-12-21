@@ -4,7 +4,7 @@
 
 **定时巡检并复核 AI 大模型厂商、Coding Plan 订阅、推理云及 API 聚合平台的真实定价、优惠窗口与避坑情报**
 
-[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--19-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-19)
+[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--21-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-21)
 [![Update Cadence](https://img.shields.io/badge/更新机制-定时巡检-16a34a?style=for-the-badge)](#-定时更新与维护约定)
 [![Window](https://img.shields.io/badge/当前窗口-双12%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
 [![PRs Welcome](https://img.shields.io/badge/社区纠错-PRs%20Welcome-ea580c?style=for-the-badge)](https://github.com/jundestiny-bit/ai_event/pulls)
@@ -14,6 +14,11 @@
 </div>
 
 > [!IMPORTANT]
+> **2026-12-21 · [本次定向复核](./changelog.md#review-2026-12-21)**（北京时间；只写官方当前可回溯口径）
+>
+> - **OpenKodo 目录计数**：官网首页当前显示 **48 models**，但仓库现有机器可读接口快照是 12/16 的 **46 款**；公开模型页动态加载，两个新增模型身份尚未得到逐模型证据。保留 46 款历史表，不用占位符推算套餐/额度。
+> - **OpenCode v2.6.6**：官方发布说明新增 Web / 远程服务器实验性 GUI 插件支持并改进桌面分组。这是客户端更新，不是 Go 额度扩容。
+
 > **2026-12-19 · [本次复核](./changelog.md#review-2026-12-19)**（北京时间 08:43 截止）
 >
 > - **Vercel Token Pass**：基础档每月 $5。只用普通 Flash 1214 时，完整账期折合 **$50/月、$10/5 小时**；“最高 $100”指 GLM 5.3，不可叠加。另有首月 $10 的 Pro 组合，次月起两项合计 $25，另计用量与税。[额度与活动截止](./AI_PRICING_MASTER.md#vercel-pass-2026-12-19)
