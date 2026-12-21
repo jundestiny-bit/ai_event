@@ -6,16 +6,25 @@
 
 [![Snapshot](https://img.shields.io/badge/快照日期-2026--12--16-2563eb?style=flat-square)](./openkodo-models.md)
 [![API Updated](https://img.shields.io/badge/接口复核-2026--12--16%2010%3A12-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
-[![Models](https://img.shields.io/badge/接口模型-46%20款-16a34a?style=flat-square)](#openkodo-catalog-2026-12-16)
+[![Models](https://img.shields.io/badge/接口模型-46%20款（12%2F16快照）-16a34a?style=flat-square)](#openkodo-catalog-2026-12-16)
+[![Homepage](https://img.shields.io/badge/官网目录-48%20款（12%2F21）-f59e0b?style=flat-square)](#openkodo-2026-12-21)
 [![Status](https://img.shields.io/badge/推荐状态-⚠️%2042%20避坑观察-dc2626?style=flat-square)](#openkodo-live-snapshot)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./AI_PRICING_MASTER.md#openkodo-review)
 
 ---
 
-**本页目录**：[1. 聊天模型（19）](#1-聊天模型19-款1201-接口历史快照) · [2. 图像模型（0→3）](#2-图像模型0-款1201-已全部下架) · [3. 视频模型（18）](#3-视频模型18-款1201-接口历史快照) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示) · [12/19 Ultra Fast 灰度](#openkodo-2026-12-19) · [12/17 注册与支付](#openkodo-access-2026-12-17) · [12/16 套餐新规](#openkodo-catalog-2026-12-16) · [12/07–12/15 实测快照](#openkodo-live-snapshot)
+**本页目录**：[1. 聊天模型（19）](#1-聊天模型19-款1201-接口历史快照) · [2. 图像模型（0→3）](#2-图像模型0-款1201-已全部下架) · [3. 视频模型（18）](#3-视频模型18-款1201-接口历史快照) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示) · [12/21 官网计数](#openkodo-2026-12-21) · [12/19 Ultra Fast 灰度](#openkodo-2026-12-19) · [12/17 注册与支付](#openkodo-access-2026-12-17) · [12/16 套餐新规](#openkodo-catalog-2026-12-16) · [12/07–12/15 实测快照](#openkodo-live-snapshot)
 
 </div>
+
+<a id="openkodo-2026-12-21"></a>
+
+**2026-12-21 官方首页目录计数复核（北京时间）**：官网首页当前显示 **48 models · GPT · Claude**，并将 DeepSeek V4.1 Flash 1214 标注为 “New”。这只是官网当前渲染出的总数与推荐标签，不等于某一账号已获得对应套餐权益。
+
+- 本附录现有可复核的机器可读接口快照为 **2026-12-16 的 46 款**（19 聊天 + 3 图像 + 24 视频），该历史快照与首页计数存在 **48 vs 46** 差异。
+- 公开 `/models` 页依赖前端动态加载；本轮静态抓取未返回逐模型行，无法识别新增的两个模型。**保留 46 款逐模型表作为历史快照，不用占位符猜测，不把 48 款写入套餐/额度计算。**
+- 待获得新的公开接口响应或逐模型目录后，再补充模型名、价格与 `wallet_only` / 套餐归属；在此之前标为 `🔍 待核`。
 
 <a id="openkodo-2026-12-19"></a>
 
