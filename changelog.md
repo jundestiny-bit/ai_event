@@ -4,7 +4,7 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--20-2563eb?style=flat-square)](./changelog.md#review-2026-12-19)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--21-2563eb?style=flat-square)](./changelog.md#review-2026-12-19)
 [![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F19%20上午复核-16a34a?style=flat-square)](#review-2026-12-19)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
@@ -15,6 +15,19 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="review-2026-12-21"></a>
+
+## 2026-12-21 定向复核
+
+| 平台 | 变动与证据 | 边界 |
+| :--- | :--- | :--- |
+| [OpenKodo 官方首页](https://openkodo.ai/) | 12/21 页面当前将目录标为 **48 models**，并列出 DeepSeek V4.1 Flash 1214 为 “New”；这是官网当前目录计数的新快照 | 仓库已有的机器可读套餐接口快照仍是 12/16 的 46 款；公开 `/models` 页由前端动态填充，无法从静态抓取取得逐模型差异。48 与 46 的采样时点/范围不同，暂不补写两个未识别模型，也不把首页计数当作账户可用性证明 |
+| [OpenCode v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6) | 12/20 发布：Web / 远程服务器支持实验性 GUI 插件，并改进桌面侧栏与工作区分组 | 客户端功能更新，不是 Go 额度、价格或模型权益扩容；不调整现有评分与额度表 |
+
+详细边界与来源见 [OpenKodo 目录复核](./openkodo-models.md#openkodo-2026-12-21)。
 
 ---
 
