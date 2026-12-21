@@ -4,7 +4,7 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--21-2563eb?style=flat-square)](./changelog.md#review-2026-12-19)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--21-2563eb?style=flat-square) ](./changelog.md#review-2026-12-21)
 [![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F19%20上午复核-16a34a?style=flat-square)](#review-2026-12-19)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
