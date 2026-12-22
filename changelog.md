@@ -4,8 +4,8 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--21-2563eb?style=flat-square)](./changelog.md#review-2026-12-21)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F19%20上午复核-16a34a?style=flat-square)](#review-2026-12-19)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--22-2563eb?style=flat-square)](./changelog.md#review-2026-12-22)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F22%20定向复核-16a34a?style=flat-square)](#review-2026-12-22)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -17,6 +17,16 @@
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
 
 ---
+
+<a id="review-2026-12-22"></a>
+
+## 2026-12-22 定向复核
+
+| 平台 | 变动与证据 | 边界 |
+| :--- | :--- | :--- |
+| [CodingPass 定价](https://codingpass.ai/pricing) | Go 首月 $10、续 $15；Plus / Pro 常规 $40 / $110。年付依次 $150 / $400 / $1,100；个人档累计 18 / 27 / 33 款 | Plus / Pro 活动价 $30 / $100：页面价格卡称首月优惠，FAQ 称连续订阅锁价；不推定个人续费 |
+| [CodingPass 公告](https://codingpass.ai/changelog)、[额度表](https://codingpass.ai/usage-limits) | Sonnet 5.6 从 Go 起，Opus 5.6 从 Plus 起；订阅与付款新增支付宝 | 公告仅列 Plus / Pro / 团队，Go 以现行目录和额度表交叉核实；是共享额度，不是额外赠送 |
+| [OpenKodo Sonnet](https://x.com/OpenKodo/status/2135290998188372368)、[Opus](https://x.com/OpenKodo/status/2135232989382803815) | Sonnet 5.6 全套餐可访问；Opus 5.6 单独八折至 12/25，输入 / 输出 $3.20 / $16 每百万 token | Sonnet 是否套餐抵扣、Opus 截止时刻及缓存价未确认；保留历史接口快照与评分 |
 
 <a id="review-2026-12-21"></a>
 
