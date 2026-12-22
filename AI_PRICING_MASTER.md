@@ -4,7 +4,7 @@
 
 **全面追踪大模型订阅、Coding Plan、API 中转与推理云的真实定价、额度矩阵与窗口状态**
 
-[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--21-2563eb?style=flat-square)](#latest-change-2026-12-21)
+[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--22-2563eb?style=flat-square)](#latest-change-2026-12-22)
 [![Black Friday](https://img.shields.io/badge/黑五-2026--11--27-111827?style=flat-square)](#九黑五--网一活动时间线)
 [![Cyber Monday](https://img.shields.io/badge/网一-2026--11--30%20已收官-64748b?style=flat-square)](#九黑五--网一活动时间线)
 [![Coding Plans](https://img.shields.io/badge/Coding%20Plan-12%2B2%20家对比-16a34a?style=flat-square)](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)
@@ -13,7 +13,7 @@
 
 ---
 
-**快速直达**：[〇、本次变更](#latest-change-2026-12-21) · [一、TL;DR](#一快速结论tldr) · [二、12+2 家 Coding Plan](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)（[评分总表](#214-订阅制横向推荐与-6-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
+**快速直达**：[〇、本次变更](#latest-change-2026-12-22) · [一、TL;DR](#一快速结论tldr) · [二、12+2 家 Coding Plan](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)（[评分总表](#214-订阅制横向推荐与-6-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
 
 </div>
 
@@ -25,9 +25,15 @@
 
 ---
 
+<a id="latest-change-2026-12-22"></a>
+
+## 〇、本次变更（2026-12-22 定向复核）
+
+> CodingPass 下调常规订阅价，新增 Claude 5.6 和支付宝；OpenKodo 公布 Sonnet 5.6 的访问范围与 Opus 5.6 独立促销。详见[当日变更与证据](./changelog.md#review-2026-12-22)。
+
 <a id="latest-change-2026-12-21"></a>
 
-## 〇、本次变更（2026-12-21 定向复核）
+### 前次变更（2026-12-21 定向复核）
 
 > [CodingPass 套餐与 Flash 1214](#23-codingpasscodingpassaiclaude-旗舰中心-73--37)：更正首月价、续费、限时锁价和单模型额度口径。详见[变更记录](./changelog.md#review-2026-12-21)，不调整历史评分。
 
@@ -227,7 +233,7 @@
 
 > [隐私政策](https://codingpass.ai/privacy)现列运营方为 **NewRate LLC（美国怀俄明州）**。此前 12/09 目录与额度快照见[历史复核](./changelog.md#review-2026-12-09)；`2/4/10` 并发计入子任务。
 
-`价格、Flash 版本及额度复核 2026-12-21；退款条款复核 2026-12-14` · `计量：共用月度美元额度（按 CodingPass 公布费率计）+ 5h / 周限额` · `不结转、无超额扣费`
+`价格、目录及额度复核 2026-12-22；Flash 版本复核 2026-12-21；退款条款复核 2026-12-14` · `计量：共用月度美元额度（按 CodingPass 公布费率计）+ 5h / 周限额` · `不结转、无超额扣费`
 
 > [CodingPass 公布](https://codingpass.ai/changelog) GLM-5.4 每百万输入 / 缓存读 / 输出 `$1.20/$0.30/$4.18`，与 [Z.ai 直连表](https://docs.z.ai/guides/overview/pricing)的 `$1.40/$0.26/$4.40` 不同；未核实际账单。
 
@@ -235,17 +241,19 @@
 
 - **Go 的 Flash 1214 用量**：[12/18 官方公告](https://codingpass.ai/changelog)确认 Go / Plus / Pro / Team 的 `deepseek-v4.1-flash` 已运行 1214，无需更换 ID；公告日期不等于实际切换时刻。[额度表](https://codingpass.ai/usage-limits)列 Go 单模型 **$40/月、$30/周、$6.66/5h**，共享池 **$60/月、$30/周、$10/5h**，不可叠加；$125/月对应 Plus。周窗口从账单日起每 7 天重置，5h 从首次请求起算。
 - [模型详情页](https://codingpass.ai/models/deepseek-v4-1-flash)仍引用 1017 跑分及 Playground 文案，不代表 1214 性能。
-- **GPT-6.3 Astra**：[12/12 公告](https://codingpass.ai/changelog)新增至个人 Pro 和团队方案，Go / Plus 不含。[模型目录](https://codingpass.ai/models)按最低档累计 **15 / 22 / 28 款**。个人 Pro [共享上限](https://codingpass.ai/usage-limits) **$500/月、$250/周、$83.33/5h**；[每百万 token 输入 / 缓存读 / 输出](https://codingpass.ai/models/gpt-6-3-astra) **$8 / $0.40 / $40**，输入超过 272K 时 **$16 / $0.80 / $60**。
+- **GPT-6.3 Astra**：[12/12 公告](https://codingpass.ai/changelog)新增至个人 Pro 和团队方案，Go / Plus 不含。[模型目录](https://codingpass.ai/models)按最低档累计 **18 / 27 / 33 款**。个人 Pro [共享上限](https://codingpass.ai/usage-limits) **$500/月、$250/周、$83.33/5h**；[每百万 token 输入 / 缓存读 / 输出](https://codingpass.ai/models/gpt-6-3-astra) **$8 / $0.40 / $40**，输入超过 272K 时 **$16 / $0.80 / $60**。
 
 | 档位 | 当前公开月付 / 优惠 | 常规定价 / 续费 | 旗舰主打 | 旗舰月额度 | 模型数 | 并发 |
 | :--- | ---: | ---: | :--- | ---: | ---: | ---: |
-| **Go** | 首月 $10 | **$20/月** | Claude Sonnet 5.5 | $60（≈2,050 次） | 17 | 2 |
-| **Plus（推荐）** | 限时 $30 | **$50/月常规定价** | Claude Opus 5.5 | $200（≈3,420 次） | 25 | 4 |
-| **Pro** | 限时 $100 | **$130/月常规定价** | Claude Fable 5.2 | $500（≈5,090 次） | 31 | 10 |
+| **Go** | 首月 $10 | **$15/月** | Claude Sonnet 5.6 | $60（≈2,050 次） | 18 | 2 |
+| **Plus（推荐）** | 限时 $30 | **$40/月常规定价** | Claude Opus 5.6 | $200（≈3,420 次） | 27 | 4 |
+| **Pro** | 限时 $100 | **$110/月常规定价** | Claude Fable 5.2 | $500（≈5,090 次） | 33 | 10 |
 | **Team** | $200 | — | 5 席共享 $800，**无 5 小时上限** | — | — | — |
 | **Business** | $500 | — | 10 席共享 $2,000 | — | — | — |
 
-[官方定价](https://codingpass.ai/pricing)：原早鸟已结束，老订阅不断订保价；现行 Plus / Pro 限时价不断订保留，未公布活动截止日。[12/21 更新](https://codingpass.ai/changelog)新增 Ember 1.1、Hy4 Flash（Go 起）与 Gemini Helium（Plus 起）。实际权益和扣费以账户为准。
+[官方定价](https://codingpass.ai/pricing)：年付 Go / Plus / Pro 为 $150 / $400 / $1,100。老早鸟不断订保价；新购 Plus / Pro 的价格卡将 $30 / $100 标为首月价，FAQ 则称持续订阅可锁价，实际续费以结账确认金额为准。[12/21 更新](https://codingpass.ai/changelog)新增 Ember 1.1、Hy4 Flash（Go 起）与 Gemini Helium（Plus 起）。实际权益和扣费以账户为准。
+
+- **Claude 5.6 与支付**：[12/22 公告](https://codingpass.ai/changelog)列出 Plus / Pro / 团队，并新增支付宝。[目录](https://codingpass.ai/models)和[额度表](https://codingpass.ai/usage-limits)另明确 **Go 包含 Sonnet 5.6**（共用 $60/月、$30/周、$10/5h）；**Opus 5.6 从 Plus 起**。每百万 token 输入 / 缓存读 / 输出：Sonnet $2 / $0.10 / $10；Opus $4 / $0.20 / $20。各模型额度不能相加，支付渠道不代表改为人民币计价。
 
 **Claude plans（纯 Claude 线）**：
 
@@ -472,7 +480,7 @@ Bundle 永不过期；只卖开源模型，含自研路由模型 Prism。目录 
 | 🥈 **A 级** | [**Synthetic**](#210-syntheticsyntheticnew周再生--慢恢复--14-天日志-80--40) | **80 / 4.0★** | 实体未披露（海外独立团队） | Go `$9/月` / Standard `$30/月` | 周再生 + **5× 并发** + Web Search；⚠️ **隐私页最长 `14 天`日志留存**（非 0s ZDR）、`~3.4h +2%` 慢恢复 |
 | 🥉 **B 级** | [**OpenDesign**](#21-opendesignopen-designai设计-agent--编码混合-78--39) | **78 / 3.9★** | `Powerformer, Inc.`（上海 VC 背书） | Go `$10/月`（年付 `$7/月`） | 不限人数 + 上海实体；⚠️ **模型页“闲时再降 50%”与 FAQ“全天固定费率”冲突、$220 靠 Eco、常规标准 Flash `$30/7d`、1214 活动周另计价** |
 | 🥉 **B 级** | [**NanoGPT Pro**](#211-nanogpt-pronano-gptcom60m周开源池含缓存--17-款-2-76--38) | **76 / 3.8★** | `NanoGPT LLC`（海外实体） | Pro `$12/月` | **60M/周**开源池 + 100 图/天；⚠️ **缓存全额计数、`17` 款模型 `2×`、指定节点切换 PAYG** |
-| 🥉 **B 级** | [**CodingPass**](#23-codingpasscodingpassaiclaude-旗舰中心-73--37) | **73 / 3.7★** | NewRate LLC（美国怀俄明州） | Plus 限时 `$30/月`，常规定价 `$50/月` | 含部分 Gemini 4 / Grok 4.7 / Kimi K3；⚠️ **`SOC 2: not yet`、默认 OpenAI 广告像素传邮箱哈希/金额、Go 开源 `$40` 帽、并发含 Subagent、无个人 PAYG** |
+| 🥉 **B 级** | [**CodingPass**](#23-codingpasscodingpassaiclaude-旗舰中心-73--37) | **73 / 3.7★** | NewRate LLC（美国怀俄明州） | Plus 优惠 `$30/月`，常规定价 `$40/月`（续费见 §2.3） | 含部分 Gemini 4 / Grok 4.7 / Kimi K3；⚠️ **`SOC 2: not yet`、默认 OpenAI 广告像素传邮箱哈希/金额、Go 开源 `$40` 帽、并发含 Subagent、无个人 PAYG** |
 | 🟡 **C 级** | [**CommandCode**](#24-commandcodecommandcodeai激进低价--充值结转-63--32) | **63 / 3.2★** | `Langbase, Inc.`（美国 VC 支持） | GO `$1` / GOAT `$10` / Pro `$20` | 免费模型 500 或 1,000 次/天；⚠️ **Terms 仅保 `1:1`/赠额可无通知撤销/不结转/不退款/JAMS 仲裁、`/internal/usage` 失真、`#392` 缓存暴扣、售后数周、加手续费** |
 | ⚠️ **避坑** | [**FreeBuff**](#27-freebufffreebuffcom无-zdr--广告画像--人工审查--数据可售卖-58--29) | **58 / 2.9★** | `Freebuff, Inc.`（YC 孵化） | Free `$0` / Starter `$8` | **30 小时/天**免费层；⚠️ **Prompt+击键广告画像、`GitHub` 人工审查、VPN 切训练且数据可授权/出售第三方、人脸锁** |
 | ⚠️ **避坑** | [**DeepAI**](#28-deepaideepaicom数据可售卖训练-ai--code-无-api--不退款-56--28) | **56 / 2.8★** | `Deep AI, Inc.`（美国实体） | Pro `$9.99/月`（年付 75 折） | 免费可碰旗舰；⚠️ **数据可授权第三方训练 AI 与定向广告/出售、`Code` 不含 API、超额计费且不退款** |
@@ -863,7 +871,7 @@ flowchart LR
         AC["🥈 Atlas Cloud Lite · 82/4.1★<br/>$20 · 倍率全公开+20+客户端"]
         KILO["🥈 Kilo Pass Starter · 82/4.1★<br/>$19 · 无速限+最高50%续订加赠"]
         ZAI["🥈 Z.ai GLM Plan<br/>年付7折 · GLM-5.4 1.5×额度"]
-        CP["🥉 CodingPass Plus · 73/3.7★<br/>$30早鸟 · Claude+Gemini4/Grok(隐实体)"]
+        CP["🥉 CodingPass Plus · 73/3.7★<br/>$30优惠 · 常规$40 · Claude+Gemini4/Grok"]
     end
 
     Low -->|"透明矩阵 + 美国实体"| OC
@@ -901,7 +909,7 @@ flowchart LR
 | 严格 ZDR / 开源托管高并发 | **Ollama Cloud Pro**（$20→$60 严格 ZDR+本地无限，82/4.1★）· **Synthetic Go**（$9/月，5× 并发但最长 `14 天`日志留存，80/4.0★）；Chutes 已停月付订阅 |
 | 高频开源超大输入流量 | **NanoGPT Pro**（$12/月，**60M/周**开源输入池 + 100 图/天，注意缓存全额计数与 17 款 2×，76/3.8★） |
 | 无速率限制 + 多模型按官价通吃 | **Kilo Pass Starter**（$19/月，续订最高赠 40%–50%，通吃 500+ 模型，注意 5% 手续费与赠额月过期，82/4.1★） |
-| 重度依赖 Claude 旗舰 | **CodingPass Plus**（早鸟 $30，Opus 5.5 $200/月，73/3.7★）；隐实体+OpenAI 像素追踪，无个人 PAYG；退款须付款后 14 天内申请且用量 ≤ 首月额度 5% |
+| 重度依赖 Claude 旗舰 | **CodingPass Plus**（优惠 $30，Opus 5.6 共用 $200/月，73/3.7★）；运营方为 NewRate LLC；注意 OpenAI 广告像素追踪，无个人 PAYG；退款须付款后 14 天内申请且用量 ≤ 首月额度 5% |
 | 需要旗舰模型 + API | **OpenDesign Pro/Max** 或 **CommandCode Pro**（$20，如需 GPT-6.3 Astra / Opus / Fable 则选 Max $100 起；63/3.2★ C 级，Terms 只保 1:1 且不结转） |
 | 多人团队 | OpenDesign（不限席位）、OpenCode Go Teams（$20/人）、CommandCode Teams（$40）、CodingPass Team（$200/5 席） |
 | 按 token 精算 | **OpenRouter**（挂牌价 + 5.5%）· DeepSeek 官方 · 阿里百炼 / 智谱 · SiliconFlow |
@@ -984,7 +992,7 @@ flowchart LR
 > 1. **限时杠杆会到期**：OpenCode Step 5 Preview 4 倍用量一个月内回落（$60→$15）；Space Bunny 免费转付费后 13 天下架。按活动价做长期预算不可靠。
 > 2. **同价缩水真实发生过**：Charm Hyper 10.16 一夜缩水 7 倍；智谱 08.11 涨价 2.3 倍；Kimi 10.13 入门档砍掉 Kimi Code。**年付前先查附录 B 历史变动记录**。
 > 3. **黑箱平台慎入**：xKiro（2★）被指降智 / 暗中路由；OpenStarry（1★）结构两周翻三次、社区差评「模型造假、额度缩水」；**Wilco**（`$59`/`$199` 每 30 天，单一共享周额度的 Claude/GPT/Grok 转售代理，实体仅 `support@wilco.run` 未披露公司主体）与 **OpusClaude**（Basic `$68`/Pro `$136`/Flagship `$211`，Claude Max/Ultra 按人头转售代理）**均不在 13 家订阅制评分口径内**，仅作 Claude/GPT 转售代理黑箱预警。
-> 4. **账单与缓存核对**：CommandCode 控制台 `/internal/usage` 不同步、Issue `#392` 暴露缓存失效暴扣输入、官网 Terms 写最多仅保 `1:1` 且不结转；OpenCode `2026-10` 曾发生 Console `1.4%` Key 泄露且 `2026-01` 遭 Anthropic OAuth 封号，缺失 `x-opencode-session` 致缓存失效并有 Go 误封自动续费反馈；CodingPass 隐实体 + 非欧盟区默认开 OpenAI 广告像素回传邮箱哈希/消费金额。
+> 4. **账单与缓存核对**：CommandCode 控制台 `/internal/usage` 不同步、Issue `#392` 暴露缓存失效暴扣输入、官网 Terms 写最多仅保 `1:1` 且不结转；OpenCode `2026-10` 曾发生 Console `1.4%` Key 泄露且 `2026-01` 遭 Anthropic OAuth 封号，缺失 `x-opencode-session` 致缓存失效并有 Go 误封自动续费反馈；CodingPass [隐私政策](https://codingpass.ai/privacy)已披露运营方为 NewRate LLC；非欧盟区默认开启 OpenAI 广告像素，回传邮箱哈希与消费金额。
 > 5. **区分三种优惠**：官方订阅折扣、官方 API 结构性折扣（Batch/Caching/年付）、第三方中转充值赠送——不可等价，第三方赠送常伴随限速、降智、封号、跑路。
 > 6. **警惕优惠码诈骗**：OpenAI / Anthropic / xAI 均不发放公开黑五优惠码；实测 8 个券站无可用码。
 > 7. **看清续费价**：很多 5 折 / 6 折仅首年或首月（Google AI Pro 次年 $199.99、Adobe Firefly 第 7 个月起原价、OpenDesign 年付仅首年）。

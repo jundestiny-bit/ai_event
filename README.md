@@ -4,7 +4,7 @@
 
 **定时巡检并复核 AI 大模型厂商、Coding Plan 订阅、推理云及 API 聚合平台的真实定价、优惠窗口与避坑情报**
 
-[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--21-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-21)
+[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--22-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-22)
 [![Update Cadence](https://img.shields.io/badge/更新机制-定时巡检-16a34a?style=for-the-badge)](#-定时更新与维护约定)
 [![Window](https://img.shields.io/badge/当前窗口-双12%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
 [![PRs Welcome](https://img.shields.io/badge/社区纠错-PRs%20Welcome-ea580c?style=for-the-badge)](https://github.com/jundestiny-bit/ai_event/pulls)
@@ -14,6 +14,11 @@
 </div>
 
 > [!IMPORTANT]
+> **2026-12-22 · [本次定向复核](./changelog.md#review-2026-12-22)**（北京时间）
+>
+> - **CodingPass**：Go 首月 $10，续费 $15/月；Go 起可用 Sonnet 5.6，Plus 起可用 Opus 5.6。Plus / Pro 优惠是否持续，定价卡和 FAQ 写法不一，付款前核对续费金额。[套餐与额度](./AI_PRICING_MASTER.md#23-codingpasscodingpassaiclaude-旗舰中心-73--37)
+> - **OpenKodo**：Sonnet 5.6 全套餐可访问，不等于费用全包。Opus 5.6 至 12/25 的八折是独立活动。[公告与适用范围](./openkodo-models.md#openkodo-2026-12-22)
+
 > **2026-12-21 · [本次定向复核](./changelog.md#review-2026-12-21)**（北京时间；只写官方当前可回溯口径）
 >
 > - **OpenKodo 目录计数**：官网首页当前显示 **48 models**，但仓库现有机器可读接口快照是 12/16 的 **46 款**；公开模型页动态加载，两个新增模型身份尚未得到逐模型证据。保留 46 款历史表，不用占位符推算套餐/额度。
@@ -45,7 +50,7 @@
 > - **[OpenDesign](https://open-design.ai/zh/pricing/)**：Flash 1214 的 Go / Go Plus 月等值为 **`$140 / $190`**；活动周谷价折合 `$71.43 / $95.24`，不另赠、不重置。Go 的 `$220` 是 Eco 口径。
 > - **Ember 1.1**：[Meta 直连](https://dev.meta.ai/docs/pricing-rate-limits.md)限免已于北京 `12/16 15:59` 结束；[OpenRouter](https://openrouter.ai/meta/muse-ember-1.1:free) 免费 ID 有 12/16 退役提示，时刻待核；[OpenKodo](https://openkodo.ai/announcements/plan-upgrade-2026-12) 限免后只扣钱包。
 > - ✅ **[腾讯云个人通用 Token Plan](https://cloud.tencent.com/document/product/1823/140042)**：托管 Flash 1017 的 3 折已于北京 12/16 中午结束，1214 的 3 折持续至 **12/31 12:00**；原厂直供不享此折扣。[百炼](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)个人版、团队版均已上线 1214，夜间限时 5 折。
-> - 🌍 **海外 Coding Plan（暂无 S 级）**：`OpenCode Go (85, 31 款)` > `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B)` > `NanoGPT (76, B)` > `CodingPass (73, B · 扩容至 15/22/28 款)` > `CommandCode (63, C)`；**OpenKodo（42 / 2.1★ · ⚠️ 避坑观察）** 历史实测出现 **`4.96×–10.00×` 阴阳账单**。
+> - 🌍 **海外 Coding Plan（暂无 S 级）**：`OpenCode Go (85, 31 款)` > `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B)` > `NanoGPT (76, B)` > `CodingPass (73, B · 18/27/33 款)` > `CommandCode (63, C)`；**OpenKodo（42 / 2.1★ · ⚠️ 避坑观察）** 历史实测出现 **`4.96×–10.00×` 阴阳账单**。
 > - 🇨🇳 **国内 9 家独立体系（含 IDE 配套加分）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `腾讯云 (79)` = `阶跃 Step (79)` > `Kimi Code (78)` > `火山方舟 (77)` > `MiniMax (75)` > `百度千帆 (70)`。
 > - ⏰ **近期关键节点（时刻按北京）**：⚫ `12/17 00:00` Spark Contributor 按量 ID 已停用 · ⚫ `12/17 16:00` CommandCode SubQ 限免已结束 · `12/18` Vercel Arrow 2.5 限免截止（时区未公布） · `12/20` 硅基 Xing4.1 两折 · `12/21` 千帆及火山 M4 AFP · `12/22 08:00` Crux Alpha · `12/24` 智谱 Flash · `12/25` CodingPass。更多见[活动时间线](./AI_PRICING_MASTER.md#91-近期截止与活跃窗口)。
 
