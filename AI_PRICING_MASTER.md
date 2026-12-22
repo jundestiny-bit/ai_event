@@ -871,7 +871,7 @@ flowchart LR
         AC["🥈 Atlas Cloud Lite · 82/4.1★<br/>$20 · 倍率全公开+20+客户端"]
         KILO["🥈 Kilo Pass Starter · 82/4.1★<br/>$19 · 无速限+最高50%续订加赠"]
         ZAI["🥈 Z.ai GLM Plan<br/>年付7折 · GLM-5.4 1.5×额度"]
-        CP["🥉 CodingPass Plus · 73/3.7★<br/>$30早鸟 · Claude+Gemini4/Grok(隐实体)"]
+        CP["🥉 CodingPass Plus · 73/3.7★<br/>$30优惠 · 常规$40 · Claude+Gemini4/Grok"]
     end
 
     Low -->|"透明矩阵 + 美国实体"| OC
@@ -909,7 +909,7 @@ flowchart LR
 | 严格 ZDR / 开源托管高并发 | **Ollama Cloud Pro**（$20→$60 严格 ZDR+本地无限，82/4.1★）· **Synthetic Go**（$9/月，5× 并发但最长 `14 天`日志留存，80/4.0★）；Chutes 已停月付订阅 |
 | 高频开源超大输入流量 | **NanoGPT Pro**（$12/月，**60M/周**开源输入池 + 100 图/天，注意缓存全额计数与 17 款 2×，76/3.8★） |
 | 无速率限制 + 多模型按官价通吃 | **Kilo Pass Starter**（$19/月，续订最高赠 40%–50%，通吃 500+ 模型，注意 5% 手续费与赠额月过期，82/4.1★） |
-| 重度依赖 Claude 旗舰 | **CodingPass Plus**（优惠 $30，Opus 5.6 共用 $200/月，73/3.7★）；隐实体+OpenAI 像素追踪，无个人 PAYG；退款须付款后 14 天内申请且用量 ≤ 首月额度 5% |
+| 重度依赖 Claude 旗舰 | **CodingPass Plus**（优惠 $30，Opus 5.6 共用 $200/月，73/3.7★）；运营方为 NewRate LLC；注意 OpenAI 广告像素追踪，无个人 PAYG；退款须付款后 14 天内申请且用量 ≤ 首月额度 5% |
 | 需要旗舰模型 + API | **OpenDesign Pro/Max** 或 **CommandCode Pro**（$20，如需 GPT-6.3 Astra / Opus / Fable 则选 Max $100 起；63/3.2★ C 级，Terms 只保 1:1 且不结转） |
 | 多人团队 | OpenDesign（不限席位）、OpenCode Go Teams（$20/人）、CommandCode Teams（$40）、CodingPass Team（$200/5 席） |
 | 按 token 精算 | **OpenRouter**（挂牌价 + 5.5%）· DeepSeek 官方 · 阿里百炼 / 智谱 · SiliconFlow |
@@ -992,7 +992,7 @@ flowchart LR
 > 1. **限时杠杆会到期**：OpenCode Step 5 Preview 4 倍用量一个月内回落（$60→$15）；Space Bunny 免费转付费后 13 天下架。按活动价做长期预算不可靠。
 > 2. **同价缩水真实发生过**：Charm Hyper 10.16 一夜缩水 7 倍；智谱 08.11 涨价 2.3 倍；Kimi 10.13 入门档砍掉 Kimi Code。**年付前先查附录 B 历史变动记录**。
 > 3. **黑箱平台慎入**：xKiro（2★）被指降智 / 暗中路由；OpenStarry（1★）结构两周翻三次、社区差评「模型造假、额度缩水」；**Wilco**（`$59`/`$199` 每 30 天，单一共享周额度的 Claude/GPT/Grok 转售代理，实体仅 `support@wilco.run` 未披露公司主体）与 **OpusClaude**（Basic `$68`/Pro `$136`/Flagship `$211`，Claude Max/Ultra 按人头转售代理）**均不在 13 家订阅制评分口径内**，仅作 Claude/GPT 转售代理黑箱预警。
-> 4. **账单与缓存核对**：CommandCode 控制台 `/internal/usage` 不同步、Issue `#392` 暴露缓存失效暴扣输入、官网 Terms 写最多仅保 `1:1` 且不结转；OpenCode `2026-10` 曾发生 Console `1.4%` Key 泄露且 `2026-01` 遭 Anthropic OAuth 封号，缺失 `x-opencode-session` 致缓存失效并有 Go 误封自动续费反馈；CodingPass 隐实体 + 非欧盟区默认开 OpenAI 广告像素回传邮箱哈希/消费金额。
+> 4. **账单与缓存核对**：CommandCode 控制台 `/internal/usage` 不同步、Issue `#392` 暴露缓存失效暴扣输入、官网 Terms 写最多仅保 `1:1` 且不结转；OpenCode `2026-10` 曾发生 Console `1.4%` Key 泄露且 `2026-01` 遭 Anthropic OAuth 封号，缺失 `x-opencode-session` 致缓存失效并有 Go 误封自动续费反馈；CodingPass [隐私政策](https://codingpass.ai/privacy)已披露运营方为 NewRate LLC；非欧盟区默认开启 OpenAI 广告像素，回传邮箱哈希与消费金额。
 > 5. **区分三种优惠**：官方订阅折扣、官方 API 结构性折扣（Batch/Caching/年付）、第三方中转充值赠送——不可等价，第三方赠送常伴随限速、降智、封号、跑路。
 > 6. **警惕优惠码诈骗**：OpenAI / Anthropic / xAI 均不发放公开黑五优惠码；实测 8 个券站无可用码。
 > 7. **看清续费价**：很多 5 折 / 6 折仅首年或首月（Google AI Pro 次年 $199.99、Adobe Firefly 第 7 个月起原价、OpenDesign 年付仅首年）。
