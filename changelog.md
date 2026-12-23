@@ -4,8 +4,8 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--22-2563eb?style=flat-square)](./changelog.md#review-2026-12-22)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F22%20定向复核-16a34a?style=flat-square)](#review-2026-12-22)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--23-2563eb?style=flat-square)](./changelog.md#review-2026-12-23)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F23%20定向复核-16a34a?style=flat-square)](#review-2026-12-23)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -17,6 +17,18 @@
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
 
 ---
+
+<a id="review-2026-12-23"></a>
+
+## 2026-12-23 定向复核
+
+| 平台 | 变动与证据 | 边界 |
+| :--- | :--- | :--- |
+| [OpenDesign Router 标准 1214](https://router.open-design.ai/models/deepseek-v4-1-flash-1214/)、[Eco 1214](https://router.open-design.ai/models/deepseek-v4-1-flash-eco-1214/)、[未标版本 Eco](https://router.open-design.ai/models/deepseek-v4-1-flash-eco/) | 每百万未缓存输入 / 缓存读 / 输出分别为 $0.06/$0.0012/$0.24、$0.30/$0.006/$1.20、$0.105/$0.0021/$0.42 | 按 95M/855M/50M 估算 $18.726/$93.63/$32.7705 每 10 亿 token；不继承套餐倍率或实扣 |
+| [OpenDesign 计费](https://open-design.ai/help/billing/#when-do-credit-limits-reset) | 适用套餐额度及赠额耗尽后自动消耗现有 API Wallet，即使 Auto top-up 关闭 | 仍受模型与接入路径资格约束；仅钱包无可用余额或模型不可用才暂停 |
+| [Kimi Code 公告](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html)、[会员规则](https://www.kimi.com/code/docs/en/kimi-code/membership.html)、[公共 API](https://platform.kimi.ai/docs/pricing/chat) | 12/21 发布 `k3.2-flash`，旧 Andante / 新 Plus 及以上可用 Kimi Code Key 接入 Codex、OpenCode；新旧档均取消周限 | 共享 5h / 月额度，新 Go 无 Code 额度；公共 `kimi-k3.2-flash` 自助按量尚未开放 |
+| [INTELLECT-4](https://openrouter.ai/prime-intellect/intellect-4)、[免费 ID](https://openrouter.ai/prime-intellect/intellect-4:free)、[公告](https://x.com/OpenRouter/status/2134146781516882116) | 12/19 上架；每百万未缓存输入 / 缓存读 / 输出 $0.10/$0.01/$0.40；免费版留存用于改进 | 付费 ZDR 选项非 Verified ZDR；非 1017 / 1214 |
+| [Tinfoil 1214](https://tinfoil.sh/models/deepseek-v4-1-flash-1214)、[OpenRouter TEE](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee) | Tinfoil 直连与 TEE Tinfoil 路由同价 $0.60/$0.01/$1.45 | 直连 SDK / Proxy 客户端验证 enclave，OpenRouter 由网关验证；勿以 TEE 等同端到端零留存 |
 
 <a id="review-2026-12-22"></a>
 
