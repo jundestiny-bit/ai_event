@@ -4,7 +4,7 @@
 
 **定时巡检并复核 AI 大模型厂商、Coding Plan 订阅、推理云及 API 聚合平台的真实定价、优惠窗口与避坑情报**
 
-[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--22-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-22)
+[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--23-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-23)
 [![Update Cadence](https://img.shields.io/badge/更新机制-定时巡检-16a34a?style=for-the-badge)](#-定时更新与维护约定)
 [![Window](https://img.shields.io/badge/当前窗口-双12%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
 [![PRs Welcome](https://img.shields.io/badge/社区纠错-PRs%20Welcome-ea580c?style=for-the-badge)](https://github.com/jundestiny-bit/ai_event/pulls)
@@ -14,6 +14,12 @@
 </div>
 
 > [!IMPORTANT]
+> **2026-12-23 · [本次定向复核](./changelog.md#review-2026-12-23)**（北京时间）
+>
+> - **OpenDesign**：Router 新 Eco 1214 牌价是标准 1214 的 5 倍，旧 Eco 分列；关闭自动充值仍会消耗现有 API Wallet。[牌价与钱包规则](./AI_PRICING_MASTER.md#21-opendesignopen-designai设计-agent--编码混合-78--39)
+> - **Kimi Code**：旧 Andante / 新 Plus 起开放 `k3.2-flash`，可接入 Codex / OpenCode 并共享会员额度；新旧档均取消周限，公共按量 API 尚未开放。
+> - **INTELLECT-4 / Tinfoil**：付费与免费的数据边界、TEE 与直连价格分列。[本次证据](./changelog.md#review-2026-12-23)
+
 > **2026-12-22 · [本次定向复核](./changelog.md#review-2026-12-22)**（北京时间）
 >
 > - **CodingPass**：Go 首月 $10，续费 $15/月；Go 起可用 Sonnet 5.6，Plus 起可用 Opus 5.6。Plus / Pro 优惠是否持续，定价卡和 FAQ 写法不一，付款前核对续费金额。[套餐与额度](./AI_PRICING_MASTER.md#23-codingpasscodingpassaiclaude-旗舰中心-73--37)
