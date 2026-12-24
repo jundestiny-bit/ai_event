@@ -4,7 +4,7 @@
 
 **定时巡检并复核 AI 大模型厂商、Coding Plan 订阅、推理云及 API 聚合平台的真实定价、优惠窗口与避坑情报**
 
-[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--23-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-23)
+[![Last Updated](https://img.shields.io/badge/数据复核-2026--12--24-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-24)
 [![Update Cadence](https://img.shields.io/badge/更新机制-定时巡检-16a34a?style=for-the-badge)](#-定时更新与维护约定)
 [![Window](https://img.shields.io/badge/当前窗口-双12%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
 [![PRs Welcome](https://img.shields.io/badge/社区纠错-PRs%20Welcome-ea580c?style=for-the-badge)](https://github.com/jundestiny-bit/ai_event/pulls)
@@ -14,6 +14,11 @@
 </div>
 
 > [!IMPORTANT]
+> **2026-12-24 · [本次定向复核](./changelog.md#review-2026-12-24)**（北京时间）
+>
+> - **语音**：OpenRouter 三款 Inworld 实时模型限免至 12/31；OpenAI 声音生成功能分批面向付费网页和桌面用户，尚无 API。
+> - **编码订阅**：OpenCode Go 两款 Savant 共用额度；OpenKodo 1214 已改道并启动自部署灰度，拟降并发尚无新数值。
+
 > **2026-12-23 · [本次定向复核](./changelog.md#review-2026-12-23)**（北京时间）
 >
 > - **OpenDesign**：Router 新 Eco 1214 牌价是标准 1214 的 5 倍，旧 Eco 分列；关闭自动充值仍会消耗现有 API Wallet。[牌价与钱包规则](./AI_PRICING_MASTER.md#21-opendesignopen-designai设计-agent--编码混合-78--39)
@@ -81,9 +86,9 @@
 
 | 文档 | 最后复核 | 核心内容 |
 | :--- | :---: | :--- |
-| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-19（Token Pass 与限时试用）` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
-| **[📝 changelog.md](./changelog.md)** | `2026-12-19（周六上午复核）` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
-| **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-19（Ultra Fast 随机开放 · ⚠️ 避坑观察）` | **附录 A**：46 款接口目录、各档月与短时上限、Max / Ultra 续费及 Ember 钱包规则；保留 `12/11–12/15` 接口快照与实测倍率表 |
+| **[📘 AI_PRICING_MASTER.md](./AI_PRICING_MASTER.md)** | `2026-12-24` | **主总纲**：本轮变更入口 · **12 家在售 + 2 家停售/避坑 Coding Plan（6 维重评 + 10 秒决策树）** · 编程工具 · 大厂官方订阅 · 国内平台 · API 中转 · 推理云 / GPU / 语音 / 图像 · 免费额度 · 活动时间线 · 选型与风控 · 待核清单 · 历史变更 |
+| **[📝 changelog.md](./changelog.md)** | `2026-12-24` | **变更记录**：每期只登记真实发生变化的数据与口径修正，标注复核时间；最新状态以总纲为准 |
+| **[📋 openkodo-models.md](./openkodo-models.md)** | `2026-12-24` | **附录 A**：46 款接口目录、各档月与短时上限、Max / Ultra 续费及 Ember 钱包规则；保留 `12/11–12/15` 接口快照与实测倍率表 |
 
 ### 🏆 12 家在售 Coding Plan 6 维度评分 & 主体合规象限（+ 2 家停售/避坑）
 
@@ -104,7 +109,7 @@
 
 | 你的需求 | 推荐入口 |
 | :--- | :--- |
-| **只看本期变了什么** | [changelog.md · 2026-12-19 复核](./changelog.md#review-2026-12-19)（带复核时间，只列真实变动） |
+| **只看本期变了什么** | [changelog.md · 2026-12-24 复核](./changelog.md#review-2026-12-24)（带复核时间，只列真实变动） |
 | **只想看结论 / 值不值得买** | [总纲 · 一、快速结论（TL;DR）](./AI_PRICING_MASTER.md#一快速结论tldr) + [10.5 选型结论](./AI_PRICING_MASTER.md#selection-summary-105) |
 | **查 12+2 家 Coding Plan 评分与对比** | [总纲 · 二、订阅制 Coding Plan](./AI_PRICING_MASTER.md#二订阅制-coding-plan12-家在售--2-家避坑停售归档) · [2.14 6 维度评分总表](./AI_PRICING_MASTER.md#214-订阅制横向推荐与-6-维度评分总表) · [10 秒决策树](./AI_PRICING_MASTER.md#101-横向选型订阅制) |
 | **查某个官方 / 中转 / 国内平台价格** | [三、编程工具](./AI_PRICING_MASTER.md#三编程工具--国内-coding-plan) · [四、大厂官方](./AI_PRICING_MASTER.md#四大厂官方订阅与-api) · [五、国内平台](./AI_PRICING_MASTER.md#五国内大模型平台) · [六、API 中转](./AI_PRICING_MASTER.md#六api-中转--聚合平台) |

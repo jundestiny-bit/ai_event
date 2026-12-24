@@ -4,8 +4,8 @@
 
 **只记录每次复核中真实发生变动的定价、额度、窗口与口径；最新状态以主总纲为准**
 
-[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--23-2563eb?style=flat-square)](./changelog.md#review-2026-12-23)
-[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F23%20定向复核-16a34a?style=flat-square)](#review-2026-12-23)
+[![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--24-2563eb?style=flat-square)](./changelog.md#review-2026-12-24)
+[![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F24%20定向复核-16a34a?style=flat-square)](#review-2026-12-24)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
@@ -17,6 +17,22 @@
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
 
 ---
+
+<a id="review-2026-12-24"></a>
+
+## 2026-12-24 定向复核：语音限免、Go 模型与服务状态
+
+下列时刻为官方账号发帖的北京时间（UTC+8），不等于每个账号收到更新的时间。
+
+| 北京时间 | 已确认的变化 | 不能据此推定 |
+| :--- | :--- | :--- |
+| 01:13、01:17；12:23:46 | OpenKodo 披露 1214 上游容量用尽，部分请求变慢；同供应商的 Eco、HY、视频等一度不可用。官方称已将 1214 改道并恢复，随后宣布自部署 1214 开始小范围灰度。[容量公告](https://x.com/OpenKodo/status/2135785774461382846) · [改道说明](https://x.com/OpenKodo/status/2135786899457679662) · [灰度公告](https://x.com/OpenKodo/status/2135954561810698272) | 降低套餐并发是计划，未给新值或生效日；[价目页](https://openkodo.ai/pricing)仍列 Lite / Go / Pro 为 5 / 15 / 30。灰度不是全量切换，也不证明所有路由现已稳定。 |
+| 04:10 | OpenRouter：Inworld 的 TTS-2、TTS-2 Flash（语音合成）及 STT-1.5（语音转写）实时路由至 12/31 限免。[活动公告](https://x.com/OpenRouter/status/2135830319697899806) · [免费端点及限制](https://openrouter.ai/inworld/inworld-tts-2-realtime:free) | 免费模型限流，实时接口仍为公开 alpha；未公布精确截止时刻或时区。不是常规付费 ID 永久降价，也不是零留存承诺。 |
+| 04:47 | OpenCode [发布说明](https://x.com/opencode/status/2135839794999496852)解释为何准备将 Code Mode 设为默认。 | 这是默认设置变更的预告，不是已经全面启用，更不代表订阅提额或用户任务已节省同样数量的 token。 |
+| 08:02 | OpenCode Go [公告](https://x.com/opencode/status/2135888736705753373)及[目录](https://opencode.ai/console/go)列出 SubQ Savant 1.4 / 1.5，均有地区限制。若整月只用其中一款，Go / Go Plus 的标价等值分别为 $30 / $120。 | 两版本和其他模型共用套餐额度，不能叠加。[隐私表](https://opencode.ai/docs/console/go/#privacy)注明不用于训练，但保留 30 天，安全审查可更久。 |
+| 08:21 | OpenAI [公告](https://x.com/OpenAIDevs/status/2135893530501685493)与[发布说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)确认 ChatGPT / Codex 可生成并叠加音效、环境声、器乐与语音。面向付费 ChatGPT 套餐的网页及桌面端分批推出；ChatGPT 需较高推理档，暂不提供 API。 | 08:24 [Tibo 的 reset button 帖](https://x.com/thsottiaux/status/2135894450614550969)是在给按钮配音，不是 Codex 重置公告。历史公开重置记录也不能证明单个账号的额度。 |
+
+**未计为新优惠**：04:14 的 [Antigravity 年度回顾](https://antigravity.google/year-in-antigravity/)及其[公告](https://x.com/antigravity/status/2135831337936265483)回顾既有手机、桌面及 CLI 产品；没有宣布新的套餐、价格或重置。
 
 <a id="review-2026-12-23"></a>
 
