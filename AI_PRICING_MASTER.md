@@ -4,7 +4,7 @@
 
 **全面追踪大模型订阅、Coding Plan、API 中转与推理云的真实定价、额度矩阵与窗口状态**
 
-[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--23-2563eb?style=flat-square)](#latest-change-2026-12-23)
+[![Snapshot](https://img.shields.io/badge/最新快照-2026--12--24-2563eb?style=flat-square)](#latest-change-2026-12-24)
 [![Black Friday](https://img.shields.io/badge/黑五-2026--11--27-111827?style=flat-square)](#九黑五--网一活动时间线)
 [![Cyber Monday](https://img.shields.io/badge/网一-2026--11--30%20已收官-64748b?style=flat-square)](#九黑五--网一活动时间线)
 [![Coding Plans](https://img.shields.io/badge/Coding%20Plan-12%2B2%20家对比-16a34a?style=flat-square)](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)
@@ -13,7 +13,7 @@
 
 ---
 
-**快速直达**：[〇、本次变更](#latest-change-2026-12-23) · [一、TL;DR](#一快速结论tldr) · [二、12+2 家 Coding Plan](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)（[评分总表](#214-订阅制横向推荐与-6-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
+**快速直达**：[〇、本次变更](#latest-change-2026-12-24) · [一、TL;DR](#一快速结论tldr) · [二、12+2 家 Coding Plan](#二订阅制-coding-plan12-家在售--2-家避坑停售归档)（[评分总表](#214-订阅制横向推荐与-6-维度评分总表)）· [三、编程工具](#三编程工具--国内-coding-plan) · [四、大厂官方](#四大厂官方订阅与-api) · [五、国内平台](#五国内大模型平台) · [六、API 中转](#六api-中转--聚合平台) · [七、推理云与多模态](#七推理云--gpu-云--语音--图像) · [八、免费额度](#八免费额度速查) · [九、活动时间线](#九黑五--网一活动时间线) · [十、预算与选型](#十按预算--用途选型) · [十一、风控避坑](#十一风险与核实建议) · [十二、待核清单](#十二待核清单) · [十三、数据来源](#十三数据来源与维护) · [附录 B](#附录-b历史变更记录)
 
 </div>
 
@@ -25,9 +25,15 @@
 
 ---
 
+<a id="latest-change-2026-12-24"></a>
+
+## 〇、本次变更（2026-12-24 定向复核）
+
+> [本次变更与证据](./changelog.md#review-2026-12-24)：OpenRouter 三款 Inworld 语音限免至 12/31；OpenCode Go 增列 Savant 1.5；OpenAI 更新付费端声音功能。另见 [OpenKodo 上游改道、拟降并发与自部署灰度](./openkodo-models.md#openkodo-2026-12-24)。
+
 <a id="latest-change-2026-12-23"></a>
 
-## 〇、本次变更（2026-12-23 定向复核）
+### 前次变更（2026-12-23 定向复核）
 
 > OpenDesign Router 分列 1214 与 Eco 价格、明确触限后钱包自动扣费；Kimi Code 开放 K3.2 Flash 并取消旧档周限；补录 INTELLECT-4 与 Tinfoil 价格和留存边界。详见[当日变更与证据](./changelog.md#review-2026-12-23)，不调整评分或历史实测。
 
