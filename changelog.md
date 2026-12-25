@@ -7,6 +7,7 @@
 [![Last Reviewed](https://img.shields.io/badge/最新复核-2026--12--24-2563eb?style=flat-square)](./changelog.md#review-2026-12-24)
 [![PR Synced](https://img.shields.io/badge/PR%20同步-12%2F24%20定向复核-16a34a?style=flat-square)](#review-2026-12-24)
 [![Archive](https://img.shields.io/badge/历史归档-附录%20B-64748b?style=flat-square)](./AI_PRICING_MASTER.md#附录-b历史变更记录)
+[![Status](https://img.shields.io/badge/维护状态-不再更新%20%2F%20停止维护-dc2626?style=flat-square)](#archive-2026-12-25)
 
 [🏠 仓库首页](./README.md) · [📘 主总纲](./AI_PRICING_MASTER.md) · [📋 OpenKodo 价目表](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
 
@@ -15,6 +16,15 @@
 > [!NOTE]
 > **记录约定**
 > 本页仅追加**真实变动或口径修正**的平台，未变动项目不刷屏。历史大版本变更见 [总纲 · 附录 B](./AI_PRICING_MASTER.md#附录-b历史变更记录)，完整历史快照可通过 Git Tag 回溯。
+
+---
+
+<a id="archive-2026-12-25"></a>
+
+## 2026-12-25 停止维护公告
+
+> [!CAUTION]
+> 本仓库自 **2026-12-25** 起**不再更新、停止维护**。最后一期数据复核停留在 `2026-12-24`，后续不再追踪或修订定价、订阅与活动变更。
 
 ---
 

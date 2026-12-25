@@ -5,13 +5,17 @@
 **定时巡检并复核 AI 大模型厂商、Coding Plan 订阅、推理云及 API 聚合平台的真实定价、优惠窗口与避坑情报**
 
 [![Last Updated](https://img.shields.io/badge/数据复核-2026--12--24-2563eb?style=for-the-badge)](./changelog.md#review-2026-12-24)
-[![Update Cadence](https://img.shields.io/badge/更新机制-定时巡检-16a34a?style=for-the-badge)](#-定时更新与维护约定)
+[![Status](https://img.shields.io/badge/维护状态-已停止维护-64748b?style=for-the-badge)](#-停止维护说明原更新与维护约定)
 [![Window](https://img.shields.io/badge/当前窗口-双12%20%2F%20年底延续-dc2626?style=for-the-badge)](./AI_PRICING_MASTER.md#九黑五--网一活动时间线)
-[![PRs Welcome](https://img.shields.io/badge/社区纠错-PRs%20Welcome-ea580c?style=for-the-badge)](https://github.com/jundestiny-bit/ai_event/pulls)
+[![Archived](https://img.shields.io/badge/仓库状态-不再更新-dc2626?style=for-the-badge)](./changelog.md#archive-2026-12-25)
 
 [📘 2026 总纲](./AI_PRICING_MASTER.md) · [📝 变更记录](./changelog.md) · [📋 OpenKodo 价目快照](./openkodo-models.md) · [🧭 活动时间线](./AI_PRICING_MASTER.md#九黑五--网一活动时间线) · [🛡️ 避坑与风控](./AI_PRICING_MASTER.md#十一风险与核实建议)
 
 </div>
+
+> [!CAUTION]
+> **停止维护公告（2026-12-25）**
+> 本仓库已正式**不再更新、停止维护**。库内所有定价、订阅额度与活动窗口数据均停留在 `2026-12-24` 快照，仅供历史参考，最新价格与条款请以各厂商官网为准。
 
 > [!IMPORTANT]
 > **2026-12-24 · [本次定向复核](./changelog.md#review-2026-12-24)**（北京时间）
@@ -123,7 +127,9 @@
 
 ---
 
-## 🔄 定时更新与维护约定
+## 🛑 停止维护说明（原更新与维护约定）
+
+> 本仓库已于 **2026-12-25** 停止维护并归档，以下为历史维护约定留档。
 
 - **增量高亮**：每期只在 [changelog.md](./changelog.md) 按复核时间追加**本轮真实发生变动**的平台，未变项目不刷屏；总纲「〇、本次变更」只保留指向入口。
 - **状态标签统一**：全库统一使用 `🟢 进行中` / `🔴 今日截止` / `🟡 即将截止` / `⚫ 已结束` / `🔍 待核` / `✅ 已确认`，方便快速扫描窗口状态。
